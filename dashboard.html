@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Dashboard CMS - TravelMeta</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="./src/css/dashboard.css" rel="stylesheet">
+    <script>
+        // Terapkan tema tersimpan sebelum halaman dirender (mencegah kedipan)
+        try { var t = localStorage.getItem('tm_cms_theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+    </script>
+</head>
+<body>
+<div class="app" id="app">
+
+    <!-- ===================== SIDEBAR ===================== -->
+    <aside class="sidebar" id="sidebar" aria-label="Navigasi utama">
+        <div class="sb-brand">
+            <span class="sb-logo"><i class="bi bi-airplane-fill"></i></span>
+            <span class="sb-brand-text">TravelMeta<small>Content Studio</small></span>
+        </div>
+
+        <nav class="sb-nav">
+            <div class="sb-label">Utama</div>
+            <a href="#dashboard" class="sb-link" data-view="dashboard"><i class="bi bi-grid-1x2-fill"></i><span>Dashboard</span></a>
+            <a href="#bookings" class="sb-link" data-view="bookings"><i class="bi bi-receipt-cutoff"></i><span>Pemesanan</span><b class="sb-badge" id="navBookingsBadge">0</b></a>
+
+            <div class="sb-label">Konten</div>
+            <a href="#tours" class="sb-link" data-view="tours"><i class="bi bi-map-fill"></i><span>Tur &amp; Atraksi</span></a>
+            <a href="#promos" class="sb-link" data-view="promos"><i class="bi bi-tags-fill"></i><span>Promo &amp; Diskon</span></a>
+            <a href="#reviews" class="sb-link" data-view="reviews"><i class="bi bi-chat-heart-fill"></i><span>Ulasan</span><b class="sb-badge sb-badge-warn" id="navReviewsBadge">0</b></a>
+
+            <div class="sb-label">Manajemen</div>
+            <a href="#users" class="sb-link" data-view="users"><i class="bi bi-people-fill"></i><span>Pengguna</span></a>
+            <a href="#settings" class="sb-link" data-view="settings"><i class="bi bi-gear-fill"></i><span>Pengaturan</span></a>
+        </nav>
+
+        <div class="sb-foot">
+            <div class="sb-status"><span class="sb-dot"></span><div><b>Semua layanan normal</b><small>API penerbangan &amp; hotel aktif</small></div></div>
+            <a href="#" class="sb-site" id="btnViewSite"><i class="bi bi-box-arrow-up-right"></i><span>Lihat website</span></a>
+        </div>
+    </aside>
+    <div class="sb-backdrop" id="sbBackdrop"></div>
+
+    <!-- ===================== MAIN ===================== -->
+    <div class="main">
+        <header class="topbar">
+            <button class="icon-btn d-lg-none" id="btnMenu" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+            <button class="icon-btn d-none d-lg-inline-flex" id="btnCollapse" aria-label="Ciutkan sidebar"><i class="bi bi-layout-sidebar-inset"></i></button>
+
+            <div class="tb-title">
+                <h1 id="pageTitle">Dashboard</h1>
+                <div class="tb-crumb" id="pageCrumb">Ringkasan performa TravelMeta</div>
+            </div>
+
+            <button class="tb-search" id="btnSearch" aria-label="Cari atau jalankan perintah">
+                <i class="bi bi-search"></i><span>Cari atau jalankan perintah…</span><kbd>Ctrl K</kbd>
+            </button>
+
+            <div class="tb-actions">
+                <button class="icon-btn" id="btnTheme" aria-label="Ganti tema"><i class="bi bi-moon-stars-fill"></i></button>
+
+                <div class="dropdown">
+                    <button class="icon-btn" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-label="Notifikasi"><i class="bi bi-bell-fill"></i><span class="icon-dot" id="notifDot"></span></button>
+                    <div class="dropdown-menu dropdown-menu-end dd-panel p-0">
+                        <div class="dd-head"><b>Notifikasi</b><button class="link-btn" id="btnReadAll">Tandai dibaca</button></div>
+                        <div class="dd-list" id="notifList"></div>
+                    </div>
+                </div>
+
+                <div class="dropdown">
+                    <button class="profile-btn" data-bs-toggle="dropdown" aria-label="Menu profil">
+                        <span class="avatar avatar-sm">AD</span>
+                        <span class="d-none d-md-block text-start"><b>Admin Utama</b><small>Super Admin</small></span>
+                        <i class="bi bi-chevron-down d-none d-md-block"></i>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end dd-menu">
+                        <li><a class="dropdown-item" href="#settings"><i class="bi bi-person-gear"></i> Profil &amp; pengaturan</a></li>
+                        <li><a class="dropdown-item" href="#users"><i class="bi bi-people"></i> Kelola pengguna</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><button class="dropdown-item text-danger" id="btnLogout"><i class="bi bi-box-arrow-right"></i> Keluar</button></li>
+                    </ul>
+                </div>
+            </div>
+        </header>
+
+        <main class="content" id="content">
+
+            <!-- ============ DASHBOARD ============ -->
+            <section class="view" id="view-dashboard" data-title="Dashboard" data-crumb="Ringkasan performa TravelMeta">
+                <div class="view-head">
+                    <div>
+                        <h2 class="greet" id="greeting">Selamat datang kembali 👋</h2>
+                        <p class="muted mb-0" id="todayText"></p>
+                    </div>
+                    <div class="head-actions">
+                        <div class="seg" id="rangeSeg" role="group" aria-label="Rentang waktu">
+                            <button data-range="7">7 hari</button><button data-range="30" class="active">30 hari</button><button data-range="90">90 hari</button>
+                        </div>
+                        <button class="btn btn-primary btn-sm" id="btnExportDash"><i class="bi bi-download"></i> Ekspor</button>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-3" id="kpiRow"></div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-xl-8">
+                        <div class="card-x h-100">
+                            <div class="card-x-head">
+                                <div><h3>Performa Penjualan</h3><p>Pendapatan dan jumlah pemesanan per hari</p></div>
+                                <div class="seg" id="metricSeg"><button data-metric="rev" class="active">Pendapatan</button><button data-metric="bk">Pemesanan</button></div>
+                            </div>
+                            <div class="chart-wrap"><canvas id="chartMain" aria-label="Grafik performa penjualan" role="img"></canvas></div>
+                        </div>
+                    </div>
+                    <div class="col-xl-4">
+                        <div class="card-x h-100">
+                            <div class="card-x-head"><div><h3>Pemesanan per Layanan</h3><p id="donutSub">30 hari terakhir</p></div></div>
+                            <div class="donut-wrap"><canvas id="chartDonut" aria-label="Grafik pemesanan per layanan" role="img"></canvas><div class="donut-center"><b id="donutTotal">0</b><small>pemesanan</small></div></div>
+                            <ul class="legend" id="donutLegend"></ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3 mb-3">
+                    <div class="col-xl-4">
+                        <div class="card-x h-100">
+                            <div class="card-x-head"><div><h3>Destinasi Terpopuler</h3><p>Berdasarkan jumlah pemesanan</p></div></div>
+                            <div id="topDest"></div>
+                        </div>
+                    </div>
+                    <div class="col-xl-8">
+                        <div class="card-x h-100">
+                            <div class="card-x-head"><div><h3>Pemesanan Terbaru</h3><p>5 transaksi terakhir</p></div><a href="#bookings" class="btn btn-light btn-sm">Lihat semua <i class="bi bi-arrow-right"></i></a></div>
+                            <div class="table-responsive"><table class="tbl" id="tblRecent"></table></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-3">
+                    <div class="col-lg-6">
+                        <div class="card-x h-100">
+                            <div class="card-x-head"><div><h3>Perlu Tindakan</h3><p>Tugas yang menunggu Anda</p></div></div>
+                            <div class="todo" id="todoList"></div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="card-x h-100">
+                            <div class="card-x-head"><div><h3>Aktivitas Terakhir</h3><p>Perubahan konten &amp; sistem</p></div></div>
+                            <ul class="feed" id="activityFeed"></ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ============ PEMESANAN ============ -->
+            <section class="view" id="view-bookings" data-title="Pemesanan" data-crumb="Kelola seluruh transaksi pelanggan" hidden>
+                <div class="view-head">
+                    <div><h2>Daftar Pemesanan</h2><p class="muted mb-0">Cari, filter, dan perbarui status transaksi.</p></div>
+                    <div class="head-actions"><button class="btn btn-light btn-sm" id="btnExportCsv"><i class="bi bi-filetype-csv"></i> Ekspor CSV</button></div>
+                </div>
+                <div class="card-x p-0">
+                    <div class="toolbar">
+                        <div class="input-icon"><i class="bi bi-search"></i><input type="search" id="bkSearch" class="form-control" placeholder="Cari ID, nama, atau layanan…"></div>
+                        <select id="bkStatus" class="form-select"><option value="">Semua status</option><option value="confirmed">Dikonfirmasi</option><option value="pending">Menunggu</option><option value="cancelled">Dibatalkan</option><option value="refunded">Dikembalikan</option></select>
+                        <select id="bkService" class="form-select"><option value="">Semua layanan</option></select>
+                    </div>
+                    <div class="table-responsive"><table class="tbl tbl-hover" id="tblBookings"></table></div>
+                    <div class="pager" id="bkPager"></div>
+                </div>
+            </section>
+
+            <!-- ============ TUR ============ -->
+            <section class="view" id="view-tours" data-title="Tur &amp; Atraksi" data-crumb="Kelola konten paket tur" hidden>
+                <div class="view-head">
+                    <div><h2>Tur &amp; Atraksi</h2><p class="muted mb-0">Tambah, ubah, dan publikasikan paket tur.</p></div>
+                    <div class="head-actions"><button class="btn btn-primary btn-sm" id="btnAddTour"><i class="bi bi-plus-lg"></i> Tambah Tur</button></div>
+                </div>
+                <div class="card-x p-0">
+                    <div class="toolbar">
+                        <div class="input-icon"><i class="bi bi-search"></i><input type="search" id="trSearch" class="form-control" placeholder="Cari nama tur atau destinasi…"></div>
+                        <div class="seg" id="trFilter"><button data-f="" class="active">Semua</button><button data-f="published">Dipublikasi</button><button data-f="draft">Draf</button></div>
+                    </div>
+                    <div class="table-responsive"><table class="tbl tbl-hover" id="tblTours"></table></div>
+                    <div class="pager" id="trCount"></div>
+                </div>
+            </section>
+
+            <!-- ============ PROMO ============ -->
+            <section class="view" id="view-promos" data-title="Promo &amp; Diskon" data-crumb="Atur kupon dan penawaran website" hidden>
+                <div class="view-head">
+                    <div><h2>Promo &amp; Diskon</h2><p class="muted mb-0">Aktifkan atau nonaktifkan promo yang tampil di website.</p></div>
+                    <div class="head-actions"><button class="btn btn-primary btn-sm" id="btnAddPromo"><i class="bi bi-plus-lg"></i> Buat Promo</button></div>
+                </div>
+                <div class="row g-3" id="promoGrid"></div>
+            </section>
+
+            <!-- ============ ULASAN ============ -->
+            <section class="view" id="view-reviews" data-title="Ulasan" data-crumb="Moderasi ulasan pelanggan" hidden>
+                <div class="view-head">
+                    <div><h2>Moderasi Ulasan</h2><p class="muted mb-0">Setujui atau tolak ulasan sebelum tampil di website.</p></div>
+                    <div class="head-actions"><div class="seg" id="rvFilter"><button data-f="pending" class="active">Menunggu <i id="rvCPending"></i></button><button data-f="approved">Disetujui <i id="rvCApproved"></i></button><button data-f="rejected">Ditolak <i id="rvCRejected"></i></button></div></div>
+                </div>
+                <div id="reviewList" class="review-list"></div>
+            </section>
+
+            <!-- ============ PENGGUNA ============ -->
+            <section class="view" id="view-users" data-title="Pengguna" data-crumb="Kelola akses tim" hidden>
+                <div class="view-head">
+                    <div><h2>Pengguna &amp; Peran</h2><p class="muted mb-0">Atur siapa yang dapat mengakses CMS.</p></div>
+                    <div class="head-actions"><button class="btn btn-primary btn-sm" id="btnAddUser"><i class="bi bi-person-plus-fill"></i> Undang Pengguna</button></div>
+                </div>
+                <div class="card-x p-0">
+                    <div class="toolbar"><div class="input-icon"><i class="bi bi-search"></i><input type="search" id="usSearch" class="form-control" placeholder="Cari nama atau email…"></div></div>
+                    <div class="table-responsive"><table class="tbl tbl-hover" id="tblUsers"></table></div>
+                </div>
+            </section>
+
+            <!-- ============ PENGATURAN ============ -->
+            <section class="view" id="view-settings" data-title="Pengaturan" data-crumb="Preferensi website dan akun" hidden>
+                <div class="view-head"><div><h2>Pengaturan</h2><p class="muted mb-0">Sesuaikan tampilan dan perilaku CMS.</p></div></div>
+                <div class="row g-3">
+                    <div class="col-lg-3">
+                        <div class="card-x p-2">
+                            <div class="set-nav nav flex-column" role="tablist">
+                                <button class="active" data-bs-toggle="pill" data-bs-target="#setGeneral"><i class="bi bi-sliders"></i> Umum</button>
+                                <button data-bs-toggle="pill" data-bs-target="#setAppearance"><i class="bi bi-palette-fill"></i> Tampilan</button>
+                                <button data-bs-toggle="pill" data-bs-target="#setNotif"><i class="bi bi-bell-fill"></i> Notifikasi</button>
+                                <button data-bs-toggle="pill" data-bs-target="#setApi"><i class="bi bi-key-fill"></i> Integrasi API</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-9">
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="setGeneral">
+                                <div class="card-x">
+                                    <div class="card-x-head"><div><h3>Informasi Website</h3><p>Data dasar yang tampil di website dan email.</p></div></div>
+                                    <form id="formGeneral" class="row g-3">
+                                        <div class="col-md-6"><label class="form-label">Nama website</label><input class="form-control" name="site" value="TravelMeta"></div>
+                                        <div class="col-md-6"><label class="form-label">Email dukungan</label><input type="email" class="form-control" name="email" value="support@travelmeta.com"></div>
+                                        <div class="col-md-6"><label class="form-label">Mata uang bawaan</label><select class="form-select" name="currency"><option>USD ($)</option><option>IDR (Rp)</option><option>EUR (€)</option><option>SGD (S$)</option></select></div>
+                                        <div class="col-md-6"><label class="form-label">Bahasa bawaan</label><select class="form-select" name="lang"><option>Indonesia</option><option>English</option></select></div>
+                                        <div class="col-12"><label class="form-label">Deskripsi singkat</label><textarea class="form-control" rows="3" name="desc">Mesin pencari perjalanan global untuk penerbangan, hotel, tur, rental, dan visa.</textarea></div>
+                                        <div class="col-12 d-flex justify-content-end"><button class="btn btn-primary" type="submit"><i class="bi bi-check2-circle"></i> Simpan perubahan</button></div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="setAppearance">
+                                <div class="card-x">
+                                    <div class="card-x-head"><div><h3>Tampilan Dashboard</h3><p>Tema dan warna aksen disimpan di peramban ini.</p></div></div>
+                                    <label class="form-label">Tema</label>
+                                    <div class="theme-pick mb-4" id="themePick">
+                                        <button data-theme-set="light"><span class="tp-prev tp-light"></span><b>Terang</b></button>
+                                        <button data-theme-set="dark"><span class="tp-prev tp-dark"></span><b>Gelap</b></button>
+                                    </div>
+                                    <label class="form-label">Warna aksen</label>
+                                    <div class="swatches" id="swatches"></div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="setNotif">
+                                <div class="card-x">
+                                    <div class="card-x-head"><div><h3>Preferensi Notifikasi</h3><p>Pilih kejadian yang ingin Anda terima.</p></div></div>
+                                    <div class="switch-list" id="notifPrefs"></div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="setApi">
+                                <div class="card-x">
+                                    <div class="card-x-head"><div><h3>Kunci API</h3><p>Jaga kerahasiaan kunci ini. Jangan dibagikan di tempat umum.</p></div></div>
+                                    <div class="api-row"><div><b>Kunci publik</b><code id="keyPub">tm_pk_live_••••••••••••••••8f2a</code></div><button class="btn btn-light btn-sm" data-copy="tm_pk_live_demo_8f2a"><i class="bi bi-clipboard"></i> Salin</button></div>
+                                    <div class="api-row"><div><b>Kunci rahasia</b><code>tm_sk_live_••••••••••••••••c91d</code></div><button class="btn btn-light btn-sm" data-copy="tm_sk_live_demo_c91d"><i class="bi bi-clipboard"></i> Salin</button></div>
+                                    <div class="api-row border-0"><div><b>Webhook</b><code>https://travelmeta.com/api/webhook</code></div><span class="badge-s b-ok">Aktif</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <footer class="foot">© 2026 TravelMeta Content Studio · Data pada dashboard ini adalah contoh.</footer>
+        </main>
+    </div>
+</div>
+
+<!-- ===================== OFFCANVAS DETAIL PEMESANAN ===================== -->
+<div class="offcanvas offcanvas-end oc-x" tabindex="-1" id="bookingCanvas" aria-labelledby="bookingCanvasTitle">
+    <div class="offcanvas-header">
+        <div><small class="muted">Detail pemesanan</small><h5 class="offcanvas-title" id="bookingCanvasTitle">—</h5></div>
+        <button class="icon-btn" data-bs-dismiss="offcanvas" aria-label="Tutup"><i class="bi bi-x-lg"></i></button>
+    </div>
+    <div class="offcanvas-body" id="bookingCanvasBody"></div>
+</div>
+
+<!-- ===================== MODAL TUR ===================== -->
+<div class="modal fade" id="tourModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+        <form class="modal-content" id="tourForm" novalidate>
+            <div class="modal-header"><h5 class="modal-title" id="tourModalTitle">Tambah Tur</h5><button type="button" class="icon-btn" data-bs-dismiss="modal" aria-label="Tutup"><i class="bi bi-x-lg"></i></button></div>
+            <div class="modal-body">
+                <input type="hidden" name="id">
+                <div class="row g-3">
+                    <div class="col-12"><label class="form-label">Nama tur</label><input class="form-control" name="name" required maxlength="80" placeholder="Cth: Ubud Temples &amp; Rice Terraces"><div class="invalid-feedback">Nama tur wajib diisi.</div></div>
+                    <div class="col-md-6"><label class="form-label">Destinasi</label><input class="form-control" name="dest" required maxlength="60" placeholder="Cth: Bali, Indonesia"><div class="invalid-feedback">Destinasi wajib diisi.</div></div>
+                    <div class="col-md-6"><label class="form-label">Kategori</label><select class="form-select" name="cat"><option>Petualangan</option><option>Budaya</option><option>Kota</option><option>Alam</option><option>Kuliner</option><option>Satwa Liar</option></select></div>
+                    <div class="col-md-4"><label class="form-label">Harga (USD)</label><input type="number" min="1" step="1" class="form-control" name="price" required><div class="invalid-feedback">Isi harga yang valid.</div></div>
+                    <div class="col-md-4"><label class="form-label">Durasi</label><input class="form-control" name="dur" placeholder="Cth: 8 Jam" maxlength="20"></div>
+                    <div class="col-md-4"><label class="form-label">Status</label><select class="form-select" name="status"><option value="published">Dipublikasi</option><option value="draft">Draf</option></select></div>
+                    <div class="col-12"><label class="form-label">Deskripsi</label><textarea class="form-control" rows="3" name="desc" maxlength="400" placeholder="Ringkasan singkat paket tur"></textarea></div>
+                    <div class="col-12"><div class="form-check form-switch"><input class="form-check-input" type="checkbox" role="switch" id="trFeatured" name="featured"><label class="form-check-label" for="trFeatured">Tampilkan sebagai tur unggulan di beranda</label></div></div>
+                </div>
+            </div>
+            <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-primary"><i class="bi bi-check2-circle"></i> Simpan</button></div>
+        </form>
+    </div>
+</div>
+
+<!-- ===================== MODAL PROMO ===================== -->
+<div class="modal fade" id="promoModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <form class="modal-content" id="promoForm" novalidate>
+            <div class="modal-header"><h5 class="modal-title">Buat Promo Baru</h5><button type="button" class="icon-btn" data-bs-dismiss="modal" aria-label="Tutup"><i class="bi bi-x-lg"></i></button></div>
+            <div class="modal-body">
+                <div class="row g-3">
+                    <div class="col-12"><label class="form-label">Judul promo</label><input class="form-control" name="title" required maxlength="60" placeholder="Cth: Flash Sale Tiket Domestik"><div class="invalid-feedback">Judul wajib diisi.</div></div>
+                    <div class="col-md-6"><label class="form-label">Kode promo</label><input class="form-control text-uppercase" name="code" required maxlength="16" placeholder="FLY25"><div class="invalid-feedback">Kode wajib diisi.</div></div>
+                    <div class="col-md-6"><label class="form-label">Diskon (%)</label><input type="number" min="1" max="90" class="form-control" name="pct" required><div class="invalid-feedback">Isi 1–90.</div></div>
+                    <div class="col-md-6"><label class="form-label">Layanan</label><select class="form-select" name="service"></select></div>
+                    <div class="col-md-6"><label class="form-label">Berlaku hingga</label><input type="date" class="form-control" name="until" required><div class="invalid-feedback">Pilih tanggal.</div></div>
+                </div>
+            </div>
+            <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-primary">Simpan promo</button></div>
+        </form>
+    </div>
+</div>
+
+<!-- ===================== MODAL PENGGUNA ===================== -->
+<div class="modal fade" id="userModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <form class="modal-content" id="userForm" novalidate>
+            <div class="modal-header"><h5 class="modal-title">Undang Pengguna</h5><button type="button" class="icon-btn" data-bs-dismiss="modal" aria-label="Tutup"><i class="bi bi-x-lg"></i></button></div>
+            <div class="modal-body">
+                <div class="row g-3">
+                    <div class="col-12"><label class="form-label">Nama lengkap</label><input class="form-control" name="name" required maxlength="60"><div class="invalid-feedback">Nama wajib diisi.</div></div>
+                    <div class="col-12"><label class="form-label">Email</label><input type="email" class="form-control" name="email" required><div class="invalid-feedback">Masukkan email yang valid.</div></div>
+                    <div class="col-12"><label class="form-label">Peran</label><select class="form-select" name="role"><option>Editor</option><option>Support</option><option>Viewer</option><option>Admin</option></select></div>
+                </div>
+            </div>
+            <div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Batal</button><button type="submit" class="btn btn-primary"><i class="bi bi-send-fill"></i> Kirim undangan</button></div>
+        </form>
+    </div>
+</div>
+
+<!-- ===================== MODAL KONFIRMASI ===================== -->
+<div class="modal fade" id="confirmModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-sm">
+        <div class="modal-content text-center p-3">
+            <div class="confirm-ico"><i class="bi bi-exclamation-triangle-fill"></i></div>
+            <h5 class="mt-3 mb-1" id="confirmTitle">Hapus data?</h5>
+            <p class="muted small mb-3" id="confirmText">Tindakan ini tidak dapat dibatalkan.</p>
+            <div class="d-flex gap-2"><button class="btn btn-light flex-fill" data-bs-dismiss="modal">Batal</button><button class="btn btn-danger flex-fill" id="confirmOk">Hapus</button></div>
+        </div>
+    </div>
+</div>
+
+<!-- ===================== PALET PERINTAH ===================== -->
+<div class="modal fade" id="cmdModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered cmd-dialog">
+        <div class="modal-content cmd">
+            <div class="cmd-input"><i class="bi bi-search"></i><input id="cmdInput" type="text" placeholder="Ketik untuk mencari halaman atau perintah…" autocomplete="off"><kbd>Esc</kbd></div>
+            <ul class="cmd-list" id="cmdList" role="listbox"></ul>
+        </div>
+    </div>
+</div>
+
+<div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+<script src="./src/js/dashboard.js"></script>
+</body>
+</html>
