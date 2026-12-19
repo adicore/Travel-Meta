@@ -1,0 +1,33 @@
+# Backup & arsip
+backup/
+archive/
+
+# Dependency & cache
+node_modules/
+.wrangler/
+dist/
+
+# Font & media biner (tidak perlu dianalisis graph)
+src/font/
+*.woff
+*.woff2
+*.ttf
+*.eot
+*.otf
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.avif
+*.ico
+*.pdf
+*.zip
+
+# Minified/vendor
+*.min.js
+*.min.css
+src/css/bootstrap-icons.min.css
+
+# File generated/sinkron (jika ada)
+graphify-out/
