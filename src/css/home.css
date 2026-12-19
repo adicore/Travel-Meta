@@ -1983,3 +1983,289 @@ a:hover, a:focus { color: var(--accent) !important; }
 #regionalSettingsModal .modal-title .bi { color: var(--ink-3) !important; }
 .modern-footer > .container > div.small.pt-3 { border-top: 1px solid #26262E; color: #A1A1AA; }
 
+/* =========================================================
+   POPULAR HOTELS GLOBALLY — Antislop Cards (frontend-design.md)
+   ========================================================= */
+.tm-hotels-kicker {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-3, #7C7C84);
+  margin-bottom: 6px;
+}
+
+.tm-hotels-title {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink, #16161A);
+}
+
+.tm-hotels-sub {
+  font-size: 14px;
+  color: var(--ink-2, #4B4B52);
+  max-width: 62ch;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.tm-hotels-tabs .nav-link {
+  background: var(--surface, #FFFFFF);
+  border: 1px solid var(--border-strong, #D5D2CA);
+  color: var(--ink-2, #4B4B52);
+  font-size: 13.5px;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.tm-hotels-tabs .nav-link:hover {
+  background: var(--surface-2, #F1F0EC);
+  color: var(--ink, #16161A);
+}
+.tm-hotels-tabs .nav-link.active {
+  background: var(--ink, #16161A);
+  border-color: var(--ink, #16161A);
+  color: #FFFFFF;
+}
+
+/* Card base */
+.tm-hotel-card {
+  background: var(--surface, #FFFFFF);
+  border: 1px solid var(--border, #E6E4DE);
+  border-radius: 8px;
+  overflow: hidden;
+  transition: border-color 150ms ease;
+}
+.tm-hotel-card:hover {
+  border-color: var(--border-strong, #D5D2CA);
+}
+
+/* Media */
+.tm-hotel-media {
+  position: relative;
+  aspect-ratio: 10 / 7;
+  overflow: hidden;
+  background: var(--surface-2, #F1F0EC);
+}
+.tm-hotel-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Badges (varied calm tones, no neon red/blue) */
+.tm-hotel-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 2;
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--border, #E6E4DE);
+  background: var(--surface, #FFFFFF);
+  color: var(--ink-2, #4B4B52);
+}
+.tm-hotel-badge.is-sale {
+  background: var(--warn-soft, #FAF0DF);
+  border-color: rgba(168, 93, 6, 0.25);
+  color: var(--warn, #A85D06);
+}
+.tm-hotel-badge.is-accent {
+  background: var(--accent-soft, #E4F0EC);
+  border-color: rgba(27, 107, 88, 0.25);
+  color: var(--accent, #1B6B58);
+}
+.tm-hotel-badge.is-neutral {
+  background: var(--surface-2, #F1F0EC);
+  border-color: var(--border, #E6E4DE);
+  color: var(--ink-2, #4B4B52);
+}
+
+/* Wishlist button */
+.tm-hotel-fav {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 2;
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--surface, #FFFFFF);
+  border: 1px solid var(--border, #E6E4DE);
+  border-radius: 6px;
+  color: var(--ink-3, #7C7C84);
+  cursor: pointer;
+  transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.tm-hotel-fav:hover {
+  background: var(--surface-2, #F1F0EC);
+  color: var(--danger, #B3261E);
+  border-color: var(--danger, #B3261E);
+}
+
+/* Body */
+.tm-hotel-body {
+  padding: 14px 16px 16px;
+}
+
+.tm-hotel-topline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.tm-hotel-loc {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  color: var(--ink-3, #7C7C84);
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tm-hotel-rate {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink, #16161A);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.tm-hotel-rate i {
+  color: var(--warn, #A85D06);
+  font-size: 12px;
+}
+
+.tm-hotel-name {
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin-bottom: 6px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.tm-hotel-name a {
+  color: var(--ink, #16161A);
+  text-decoration: none;
+}
+.tm-hotel-name a:hover {
+  color: var(--accent, #1B6B58);
+}
+
+.tm-hotel-desc {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--ink-2, #4B4B52);
+  margin-bottom: 10px;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Feature tags */
+.tm-hotel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+.tm-hotel-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--ink-2, #4B4B52);
+  background: var(--surface-2, #F1F0EC);
+  border: 1px solid var(--border, #E6E4DE);
+  border-radius: 5px;
+  padding: 3px 7px;
+  white-space: nowrap;
+}
+.tm-hotel-tag i {
+  font-size: 12px;
+  color: var(--accent, #1B6B58);
+}
+
+/* Footer price + CTA */
+.tm-hotel-foot {
+  border-top: 1px solid var(--border, #E6E4DE);
+  padding-top: 12px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tm-hotel-price small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--ink-3, #7C7C84);
+  margin-bottom: 2px;
+  font-variant-numeric: tabular-nums;
+}
+.tm-hotel-price del {
+  color: var(--ink-3, #7C7C84);
+}
+.tm-hotel-price div {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  font-variant-numeric: tabular-nums;
+}
+.tm-hotel-price b {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink, #16161A);
+}
+.tm-hotel-price span {
+  font-size: 12px;
+  color: var(--ink-3, #7C7C84);
+}
+
+.tm-hotel-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 34px;
+  padding: 0 12px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: var(--ink, #16161A);
+  border: 1px solid var(--ink, #16161A);
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+.tm-hotel-cta:hover {
+  background: var(--accent, #1B6B58);
+  border-color: var(--accent, #1B6B58);
+}
+
+@media (max-width: 575.98px) {
+  .tm-hotel-foot {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .tm-hotel-cta {
+    width: 100%;
+  }
+}
