@@ -1,0 +1,28 @@
+<section id="best-deals" class="container py-5 bg-white rounded-4 shadow-sm my-4 border scroll-reveal">
+        <div class="deal-section-head text-center mb-4">
+            <div class="deal-kicker-row mb-2">
+                <span class="deal-kicker-icon"><i class="bi bi-arrow-left-right"></i></span>
+                <span class="deal-kicker deal-kicker-blue">Rute Terhemat</span>
+            </div>
+            <h2 class="display-6 text-dark mt-1 mb-2">{{TITLE}}</h2>
+            <p class="text-muted mb-0">{{DESCRIPTION}}</p>
+        </div>
+        <div class="overflow-hidden mb-4">
+            <div class="d-flex overflow-x-auto hide-scroll justify-content-md-center">
+                <ul class="nav nav-pills gap-2 flex-nowrap" id="flightDealsTab" role="tablist">
+                    <li class="nav-item"><button class="nav-link active rounded-pill px-4 fw-semibold text-nowrap" data-bs-toggle="pill" data-bs-target="#dealAmerica" data-continent="dealAmerica">Amerika</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4 fw-semibold text-nowrap" data-bs-toggle="pill" data-bs-target="#dealEurope" data-continent="dealEurope">Eropa</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4 fw-semibold text-nowrap" data-bs-toggle="pill" data-bs-target="#dealAsia" data-continent="dealAsia">Asia</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4 fw-semibold text-nowrap" data-bs-toggle="pill" data-bs-target="#dealAfrica" data-continent="dealAfrica">Afrika</button></li>
+                    <li class="nav-item"><button class="nav-link rounded-pill px-4 fw-semibold text-nowrap" data-bs-toggle="pill" data-bs-target="#dealMiddleEast" data-continent="dealMiddleEast">Middle East</button></li>
+                </ul>
+            </div>
+        </div>
+        <div class="tab-content" id="flightDealsContent">
+            <div class="tab-pane fade show active" id="dealAmerica"><div class="row g-4 flight-results-container" data-continent="dealAmerica"></div></div>
+            <div class="tab-pane fade" id="dealEurope"><div class="row g-4 flight-results-container" data-continent="dealEurope"></div></div>
+            <div class="tab-pane fade" id="dealAsia"><div class="row g-4 flight-results-container" data-continent="dealAsia"></div></div>
+            <div class="tab-pane fade" id="dealAfrica"><div class="row g-4 flight-results-container" data-continent="dealAfrica"></div></div>
+            <div class="tab-pane fade" id="dealMiddleEast"><div class="row g-4 flight-results-container" data-continent="dealMiddleEast"></div></div>
+        </div>
+    </section>

@@ -1,0 +1,23 @@
+<section class="container py-5 my-3 scroll-reveal">
+        <div class="cr-tips-head">
+            <div>
+                <span class="cr-tips-kicker"><i class="bi bi-signpost-split-fill"></i> Edukasi &amp; Wawasan</span>
+                <h2 class="cr-tips-title">Travel Tips &amp; Inspirations<span class="cr-dot">.</span></h2>
+            </div>
+            <a href="#" class="cr-tips-all">View All Inspiration <i class="bi bi-arrow-right"></i></a>
+        </div>
+        <div class="cr-tips-list">
+            <!--LOOP_START-->
+            <article class="cr-tip">
+                <span class="cr-tip-num">{{NUMBER}}</span>
+                <div class="cr-tip-media"><div class="image-shimmer-effect"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{IMAGE}}" width="600" height="400" class="lazyload lazy-effect" alt="{{TITLE}}" fetchpriority="low"></div></div>
+                <div class="cr-tip-body">
+                    <span class="cr-tip-place"><i class="bi bi-geo-alt-fill"></i> {{LOCATION}}</span>
+                    <h4 class="cr-tip-title">{{TITLE}}</h4>
+                    <p class="cr-tip-text">{{DESCRIPTION}}</p>
+                </div>
+                <a href="{{URL}}" class="cr-tip-link" aria-label="Read More: {{LOCATION}}"><span class="cr-tip-link-label">Read More</span><span class="cr-tip-arrow"><i class="bi bi-arrow-right"></i></span></a>
+            </article>
+            <!--LOOP_END-->
+        </div>
+    </section>

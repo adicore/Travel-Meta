@@ -1,0 +1,42 @@
+<section class="container py-4">
+        <div class="row g-4">
+            <!-- Featured Main Post -->
+            <div class="col-lg-8">
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden position-relative text-white h-100" style="min-height: 400px;">
+                    <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=900&q=80" class="w-100 h-100 position-absolute object-fit-cover" alt="Featured">
+                    <div class="position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, rgba(0,0,0,0.85) 100%);"></div>
+                    <div class="card-body position-relative z-2 d-flex flex-column justify-content-end p-4 p-lg-5">
+                        <span class="badge bg-primary px-3 py-2 rounded-pill fw-bold mb-3 align-self-start">Editor's Choice</span>
+                        <h1 class="fw-bold fs-3 fs-lg-2 mb-2">Panduan Lengkap Keliling Eropa dengan Kereta & Penerbangan Budget</h1>
+                        <p class="text-white-50 small mb-3">Nikmati perjalanan lintas negara tanpa menguras dompet dengan strategi pemesanan tiket cerdas tahun 2026.</p>
+                        <div class="d-flex align-items-center gap-2 small text-white-50">
+                            <span><i class="bi bi-person-circle me-1"></i> Adi Wahyu Kurnia</span> • 
+                            <span><i class="bi bi-calendar3 me-1"></i> 10 Sep 2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Side Hero Widget (Quick Book / Popular Highlights) -->
+            <div class="col-lg-4">
+                <div class="card border-0 shadow-sm rounded-4 p-4 bg-white h-100 d-flex flex-column justify-content-between">
+                    <div>
+                        <h5 class="fw-bold text-dark mb-3 pb-2 border-bottom"><i class="bi bi-lightning-charge-fill text-warning me-2"></i>Quick Booking</h5>
+                        <p class="text-secondary small mb-3">Cari tiket pesawat dan hotel instan terbaik minggu ini.</p>
+                        <div class="d-grid gap-2">
+                            <!--LOOP_START-->
+                            <a href="{{URL}}" class="btn btn-outline-primary rounded-pill py-2 fw-semibold text-start d-flex justify-content-between align-items-center px-3">
+                                <span><i class="bi {{ICON}} me-2"></i> {{TITLE}}</span> <i class="bi bi-chevron-right small"></i>
+                            </a>
+                            <!--LOOP_END-->
+                        </div>
+                    </div>
+                    <div class="bg-light p-3 rounded-3 mt-3 border">
+                        <small class="text-muted d-block mb-1 font-monospace">PROMO KODE</small>
+                        <strong class="text-dark fs-6">TRAVELMETA10</strong>
+                        <span class="d-block text-secondary" style="font-size: 0.75rem;">Diskon 10% untuk seluruh layanan penerbangan dan hotel.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
