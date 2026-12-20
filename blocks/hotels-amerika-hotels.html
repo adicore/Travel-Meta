@@ -1,0 +1,35 @@
+<div class="tab-pane fade show active" id="hotelAmerica">
+    <div class="row g-4">
+    <!--LOOP_START-->
+    <div class="col-12 col-xl-6">
+        <article class="hc-card">
+            <div class="hc-photo">
+                <div class="image-shimmer-effect"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{IMAGE}}" width="700" height="500" class="lazyload lazy-effect" alt="{{TITLE}}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80'" fetchpriority="low"></div>
+                <span class="hc-disc">{{BADGE}}</span>
+                <button type="button" class="hc-heart" title="Wishlist" aria-label="Simpan {{TITLE}}" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                
+            </div>
+            <div class="hc-main">
+                <div class="hc-head">
+                    <div class="hc-id">
+                        <div class="hc-stars" aria-label="5 bintang"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
+                        <h5 class="hc-name"><a href="{{URL}}">{{TITLE}}</a></h5>
+                        <p class="hc-loc"><i class="bi bi-geo-alt-fill"></i> {{LOCATION}}</p>
+                    </div>
+                    <div class="hc-score">
+                        <span class="hc-score-num">{{RATING}}</span>
+                        <span class="hc-score-txt"><b>{{RATING_LABEL}}</b><small>{{REVIEWS}}</small></span>
+                    </div>
+                </div>
+                <ul class="hc-amen"><li><i class="bi bi-wifi"></i> {{AMENITY_1}}</li><li><i class="bi bi-water"></i> {{AMENITY_2}}</li><li><i class="bi bi-flower1"></i> {{AMENITY_3}}</li><li><i class="bi bi-umbrella"></i> {{AMENITY_4}}</li></ul>
+                <div class="hc-perk"><i class="bi bi-check-circle-fill"></i> {{PERK}}</div>
+                <div class="hc-foot">
+                    <div class="hc-price"><del>{{OLD_PRICE}}</del><b>{{PRICE}}</b><small>{{PRICE_UNIT}}</small></div>
+                    <button type="button" class="hc-btn">Check Availability <i class="bi bi-arrow-right"></i></button>
+                </div>
+            </div>
+        </article>
+    </div>
+    <!--LOOP_END-->
+    </div>
+</div>

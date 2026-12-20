@@ -1,0 +1,29 @@
+<div class="tab-pane fade" id="trTourMiddleEast">
+    <div class="row g-4">
+        <!--LOOP_START-->
+        <div class="col-xl-4 col-md-6">
+            <article class="tr-card">
+                <div class="tr-media">
+                    <a href="{{URL}}" class="d-block h-100"><div class="image-shimmer-effect"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{IMAGE}}" width="700" height="520" class="lazyload lazy-effect" alt="{{TITLE}}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80'" fetchpriority="low"></div></a>
+                    <span class="tr-cat"><i class="bi {{ICON}}"></i> {{CATEGORY}}</span>
+                    <button type="button" class="tr-heart" title="Wishlist" aria-label="Simpan {{TITLE}}" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                    <div class="tr-price"><small>from</small><b>{{PRICE}}</b></div>
+                </div>
+                <div class="tr-body">
+                    <div class="tr-loc"><i class="bi bi-geo-alt-fill"></i> {{LOCATION}} <span class="tr-disc">{{DISCOUNT}}</span></div>
+                    <h5 class="tr-title"><a href="{{URL}}">{{TITLE}}</a></h5>
+                    <ul class="tr-facts">
+                        <li><i class="bi bi-clock"></i> {{DURATION}}</li>
+                        <li><i class="bi bi-people"></i> {{GROUP_TYPE}}</li>
+                        <li><i class="bi bi-translate"></i> {{LANGUAGES}}</li>
+                    </ul>
+                    <div class="tr-foot">
+                        <div class="tr-rate"><span>★ {{RATING}}</span><small>({{REVIEWS}} reviews)</small></div>
+                        <a href="{{URL}}" class="tr-go">Lihat Detail <i class="bi bi-arrow-right"></i></a>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <!--LOOP_END-->
+    </div>
+</div>

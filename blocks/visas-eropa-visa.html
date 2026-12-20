@@ -1,0 +1,24 @@
+<div class="tab-pane fade" id="vsTabEurope">
+    <div class="row g-4">
+        <!--LOOP_START-->
+        <div class="col-xl-3 col-lg-4 col-md-6">
+            <article class="vs-card">
+                <div class="vs-card-head">
+                    <img class="vs-flag" src="{{IMAGE}}" width="52" height="38" alt="{{TITLE}}" loading="lazy" onerror="this.style.visibility='hidden'">
+                    <div><small>Visa</small><h5>{{TITLE}}</h5></div>
+                    <span class="vs-type {{BADGE_CLASS}}">{{BADGE}}</span>
+                </div>
+                <dl class="vs-rows">
+                    <div><dt>Proses</dt><dd>{{PROCESS_TIME}}</dd></div>
+                    <div><dt>Masa Tinggal</dt><dd>{{STAY_PERIOD}}</dd></div>
+                    <div><dt>Entri</dt><dd>{{ENTRY_TYPE}}</dd></div>
+                </dl>
+                <div class="vs-card-foot">
+                    <div class="vs-fee"><small>Mulai dari</small><b>{{PRICE}}</b></div>
+                    <a href="{{URL}}" class="vs-apply">Ajukan Visa <i class="bi bi-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+        <!--LOOP_END-->
+    </div>
+</div>

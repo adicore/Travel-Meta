@@ -1,0 +1,31 @@
+<div class="tab-pane fade" id="tourAsia">
+    <div class="row g-4">
+        <!--LOOP_START-->
+        <div class="col-xl-4 col-md-6">
+            <article class="tc-card">
+                <a href="{{URL}}" class="tc-media image-shimmer-effect d-block">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{IMAGE}}" width="700" height="500" class="lazyload lazy-effect" alt="{{TITLE}}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=80'" fetchpriority="low">
+                </a>
+                <button type="button" class="tc-heart" title="Wishlist" aria-label="Simpan {{TITLE}}" aria-pressed="false"><i class="bi bi-heart"></i></button>
+                <div class="tc-badges"><span class="tc-badge tc-badge-sale">{{BADGE}}</span><span class="tc-badge tc-badge-tag">{{TAG}}</span></div>
+                <div class="tc-chips">
+                    <span class="tc-chip"><i class="bi bi-geo-alt-fill"></i> {{LOCATION}}</span>
+                    <span class="tc-chip"><i class="bi bi-clock-fill"></i> {{DURATION}}</span>
+                </div>
+                <div class="tc-body">
+                    <div class="tc-rating"><span class="tc-stars">★★★★★</span><b>({{RATING}})</b><small>{{REVIEWS}}</small></div>
+                    <h5 class="tc-title"><a href="{{URL}}">{{TITLE}}</a></h5>
+                    <div class="tc-meta"><span class="tc-cat {{CATEGORY_CLASS}}"><i class="bi {{CATEGORY_ICON}}"></i> {{CATEGORY}}</span><span class="tc-free"><i class="bi bi-check-circle-fill"></i> Free cancellation</span></div>
+                    <div class="tc-foot">
+                        <div class="tc-price">
+                            <small>Starting From</small>
+                            <div><b>$69</b><span>/per person</span></div>
+                        </div>
+                        <button type="button" class="tc-btn">View Tour <i class="bi bi-arrow-right"></i></button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <!--LOOP_END-->
+    </div>
+</div>

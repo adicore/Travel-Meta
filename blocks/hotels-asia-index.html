@@ -1,0 +1,37 @@
+<div class="tab-pane fade" id="hotelAsia" role="tabpanel">
+    <div class="row g-3 g-lg-4">
+
+        <!-- 1. Marina Bay Sands -->
+        <!--LOOP_START-->
+        <div class="col-12 col-sm-6 col-xl-4">
+            <article class="tm-hotel-card h-100 d-flex flex-column">
+                <div class="tm-hotel-media image-shimmer-effect">
+                    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="{{IMAGE}}" width="600" height="420" class="lazyload lazy-effect tm-hotel-img" alt="{{TITLE}}" fetchpriority="low">
+                    <span class="tm-hotel-badge is-sale">{{BADGE}}</span>
+                    <button type="button" class="tm-hotel-fav" title="Wishlist" aria-label="Simpan {{TITLE}}"><i class="bi bi-heart"></i></button>
+                </div>
+                <div class="tm-hotel-body d-flex flex-column flex-grow-1">
+                    <div class="tm-hotel-topline">
+                        <span class="tm-hotel-loc"><i class="bi bi-geo-alt"></i> {{LOCATION}}</span>
+                        <span class="tm-hotel-rate"><i class="bi bi-star-fill"></i> {{RATING}}</span>
+                    </div>
+                    <h5 class="tm-hotel-name"><a href="{{URL}}">{{TITLE}}</a></h5>
+                    <p class="tm-hotel-desc">{{DESCRIPTION}}</p>
+                    <div class="tm-hotel-tags">
+                        <span class="tm-hotel-tag"><i class="bi bi-water"></i> {{TAG_1}}</span>
+                        <span class="tm-hotel-tag"><i class="bi bi-building"></i> {{TAG_2}}</span>
+                    </div>
+                    <div class="tm-hotel-foot mt-auto">
+                        <div class="tm-hotel-price">
+                            <small>From <del>{{OLD_PRICE}}</del></small>
+                            <div><b>{{PRICE}}</b><span>{{PRICE_UNIT}}</span></div>
+                        </div>
+                        <button class="tm-hotel-cta" type="button">Check Availability</button>
+                    </div>
+                </div>
+            </article>
+        </div>
+        <!--LOOP_END-->
+
+    </div>
+</div>
