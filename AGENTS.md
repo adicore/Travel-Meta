@@ -5,6 +5,13 @@ Website frontend publik Gojameka / TravelMeta (MPA statis HTML + CSS/JS lokal).
 Halaman utama:
 `index.html`, `home2.html`, `homeblog.html`, `flights.html`, `hotels.html`, `car-rental.html`, `bike.html`, `taxi.html`, `tours.html`, `visa.html`, `blog-detail.html`, `category.html`, `search.html`, `about.html`, `contact.html`, `privacy.html`, `404.html`, `login.html`, `signin.html`, `dashboard.html`, `maintenance.html`.
 
+## Rujukan lintas repo (baca lebih dulu jika tersedia)
+- `../docs/PRODUCT.md` - ruang lingkup produk, aktor, fitur inti per repo.
+- `../docs/ARCHITECTURE.md` - alur deploy/sync, binding Cloudflare, kontrak lintas repo, Graphify.
+- `../docs/ROADMAP.md` - status migrasi, backlog, known issues.
+- Jika file di atas tidak ada (mis. repo di-clone terpisah), lanjutkan dengan `AGENTS.md` repo ini saja.
+- Jangan menyalin isi `docs/*` ke repo ini.
+
 ## Standar desain
 - Wajib membaca `frontend-design.md` untuk semua tugas tampilan frontend.
 - Jangan memakai `design.md` admin CMS untuk halaman publik.
