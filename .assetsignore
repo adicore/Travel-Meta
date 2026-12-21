@@ -1,0 +1,8 @@
+archive/
+dist/
+.cloud-attachments/
+.freebuff/
+.wrangler/
+.vscode/
+.git/
+.github/

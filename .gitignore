@@ -1,0 +1,22 @@
+node_modules/
+.wrangler/
+.dev.vars
+archive/
+
+# Abaikan hasil build dan obfuscate kode
+dist/
+archive/
+
+# Secrets & environment lokal
+.dev.vars
+.env
+.env.*
+!.env.example
+
+# Agen lokal & OS
+.freebuff/
+.DS_Store
+Thumbs.db
+
+# Graphify cache lokal
+graphify-out/cache/
