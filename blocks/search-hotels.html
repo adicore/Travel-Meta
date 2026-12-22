@@ -1,0 +1,63 @@
+    <div class="container search-card scroll-reveal" style="margin-top: -100px;">
+        <div class="card border-0 p-3 p-lg-4 bg-white">
+            <div class="row g-2 align-items-center">
+                <div class="col-lg-4 col-md-12">
+                    <div class="search-box-item position-relative">
+                        <div class="text-muted small mb-1"><i class="bi bi-geo-alt text-primary me-1"></i> Destinasi atau Nama Hotel</div>
+                        <input type="text" id="hotelLocation" class="form-control form-control-sm border-0 p-0 fw-bold autocomplete-input shadow-none bg-transparent" placeholder="Mau menginap di mana?">
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="search-box-item">
+                        <div class="text-muted small mb-1"><i class="bi bi-calendar text-primary me-1"></i> Check-in</div>
+                        <input type="text" id="hotelCheckIn" class="form-control form-control-sm border-0 p-0 fw-bold lazy-date shadow-none bg-transparent" placeholder="Pilih Check-in">
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="search-box-item">
+                        <div class="text-muted small mb-1"><i class="bi bi-calendar-check text-primary me-1"></i> Check-out</div>
+                        <input type="text" id="hotelCheckOut" class="form-control form-control-sm border-0 p-0 fw-bold lazy-date shadow-none bg-transparent" placeholder="Pilih Check-out">
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <div class="dropdown w-100">
+                        <div class="search-box-item cursor-pointer" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                            <div class="text-muted small mb-1"><i class="bi bi-person text-primary me-1"></i> Kamar & Tamu</div>
+                            <div class="fw-bold small text-dark" id="hotelSummaryText">1 Room, 2 Guests</div>
+                        </div>
+                        <div class="dropdown-menu p-3 shadow-lg border-0 rounded-4 w-100" style="min-width: 280px;">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small">Kamar</span>
+                                <div class="input-group input-group-sm w-50">
+                                    <button class="btn btn-outline-secondary decrease-count" type="button" data-target="hotelRoom">-</button>
+                                    <input type="text" id="hotelRoom" class="form-control text-center fw-bold bg-white" value="1" readonly>
+                                    <button class="btn btn-outline-secondary increase-count" type="button" data-target="hotelRoom">+</button>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="small">Dewasa</span>
+                                <div class="input-group input-group-sm w-50">
+                                    <button class="btn btn-outline-secondary decrease-count" type="button" data-target="hotelAdult">-</button>
+                                    <input type="text" id="hotelAdult" class="form-control text-center fw-bold bg-white" value="2" readonly>
+                                    <button class="btn btn-outline-secondary increase-count" type="button" data-target="hotelAdult">+</button>
+                                </div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <span class="small">Anak</span>
+                                <div class="input-group input-group-sm w-50">
+                                    <button class="btn btn-outline-secondary decrease-count" type="button" data-target="hotelChild">-</button>
+                                    <input type="text" id="hotelChild" class="form-control text-center fw-bold bg-white" value="0" readonly>
+                                    <button class="btn btn-outline-secondary increase-count" type="button" data-target="hotelChild">+</button>
+                                </div>
+                            </div>
+                            <button class="btn btn-primary btn-sm w-100 apply-btn py-2 rounded-pill fw-bold" type="button">Terapkan</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <button class="btn btn-primary w-100 py-3 rounded-4 fw-bold shadow-sm search-action-btn" style="min-height: 72px;">Cari Hotel</button>
+                </div>
+            </div>
+        </div>
+    </div>
+

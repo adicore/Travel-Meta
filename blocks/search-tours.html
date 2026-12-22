@@ -1,0 +1,47 @@
+    <div class="container search-card tr-search scroll-reveal">
+        <div class="card border-0 p-3 p-lg-4 bg-white">
+            <div class="tab-content pt-2">
+                <div class="tab-pane fade show active" id="tourSearchTab">
+                    <form id="tourSearchForm" action="/search">
+                    <div class="row g-2 align-items-center">
+                        <div class="col-lg-5 col-md-12">
+                            <div class="search-box-item">
+                                <div class="text-muted small mb-1"><i class="bi bi-compass text-primary me-1"></i> Tour Destination</div>
+                                <input type="text" class="form-control form-control-sm border-0 p-0 fw-bold shadow-none bg-transparent" placeholder="Cth: Paris, Bali, Cappadocia">
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-6">
+                            <div class="search-box-item">
+                                <div class="text-muted small mb-1"><i class="bi bi-calendar text-primary me-1"></i> Date</div>
+                                <input type="text" class="form-control form-control-sm border-0 p-0 fw-bold lazy-date shadow-none bg-transparent" placeholder="Tanggal Mulai">
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-6">
+                            <div class="dropdown w-100">
+                                <div class="search-box-item cursor-pointer" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                                    <div class="text-muted small mb-1"><i class="bi bi-person text-primary me-1"></i> Travelers</div>
+                                    <div class="fw-bold small text-dark" id="tourSummaryText">2 Persons</div>
+                                </div>
+                                <div class="dropdown-menu p-3 shadow-lg border-0 rounded-4 w-100" style="min-width: 250px;">
+                                    <div class="d-flex justify-content-between align-items-center mb-3">
+                                        <span class="small">Peserta</span>
+                                        <div class="input-group input-group-sm w-50">
+                                            <button class="btn btn-outline-secondary decrease-count" type="button" data-target="tourAdult">-</button>
+                                            <input type="text" id="tourAdult" class="form-control text-center fw-bold bg-white" value="2" readonly>
+                                            <button class="btn btn-outline-secondary increase-count" type="button" data-target="tourAdult">+</button>
+                                        </div>
+                                    </div>
+                                    <button class="btn btn-primary btn-sm w-100 py-2 rounded-pill fw-bold apply-btn" type="button">Terapkan</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-2 col-md-12">
+                            <button class="btn btn-primary w-100 py-3 rounded-4 fw-bold shadow-sm search-action-btn" style="min-height: 72px;">Cari Tur</button>
+                        </div>
+                    </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
