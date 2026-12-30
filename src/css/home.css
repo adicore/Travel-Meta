@@ -2284,17 +2284,17 @@ a:hover, a:focus { color: var(--accent) !important; }
   content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
   background: linear-gradient(180deg, rgba(22,22,26,0.45), rgba(22,22,26,0.72));
 }
-#page-index .hero-carousel .carousel-caption { padding-bottom: 6rem !important; text-align: left; position: absolute; z-index: 2; }
-#page-index .hero-title { font-size: clamp(28px, 4vw, 44px); line-height: 1.15; font-weight: 700 !important; max-width: 560px; color: #FFFFFF !important; letter-spacing: -0.02em; }
+#page-index .hero-carousel .carousel-caption { padding-bottom: 6rem !important; align-items: center !important; text-align: center !important; position: absolute; z-index: 2; }
+#page-index .hero-title { font-size: clamp(28px, 4vw, 44px); line-height: 1.15; font-weight: 700 !important; max-width: 760px; margin-left: auto; margin-right: auto; color: #FFFFFF !important; letter-spacing: -0.02em; text-align: center !important; }
 #page-index .hero-accent { color: #E4F0EC !important; -webkit-text-fill-color: #E4F0EC !important; }
-#page-index .hero-subtitle { font-size: 16px; line-height: 1.65; color: rgba(255,255,255,0.92); max-width: 520px; }
+#page-index .hero-subtitle { font-size: 16px; line-height: 1.65; color: rgba(255,255,255,0.92); max-width: 620px; margin-left: auto; margin-right: auto; text-align: center !important; }
 #page-index .hero-badge {
   display: inline-flex; align-items: center; gap: 8px;
   padding: 6px 12px; border: 1px solid rgba(255,255,255,0.4); border-radius: 999px;
   background: transparent; color: #FFFFFF; font-size: 13px; font-weight: 500;
   text-transform: none; letter-spacing: 0.02em;
 }
-#page-index .hero-services { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 20px; }
+#page-index .hero-services { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 20px; margin-top: 20px; }
 #page-index .hero-services li { display: inline-flex; align-items: center; gap: 8px; color: rgba(255,255,255,0.9); font-size: 14.5px; }
 #page-index .hero-services .bi { color: #E4F0EC; font-size: 16px; }
 #page-index .hero-carousel .carousel-indicators [data-bs-target] { height: 3px; border: 0; border-radius: 999px; background-color: rgba(255,255,255,0.55); opacity: 1; }

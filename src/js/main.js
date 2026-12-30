@@ -447,39 +447,29 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     // =========================================================================
-    // 4. FALLBACK LAZY LOAD GAMBAR (data-src -> src)
-    //    Tetap jalan walau script lazysizes dari CDN gagal dimuat, dan untuk
-    //    gambar dinamis (grid JS) maupun gambar di tab Bootstrap yang tersembunyi.
+    // 4. LAZY LOAD GAMBAR TANPA DEPENDENSI CDN (data-src -> src)
+    //    Mengganti lazysizes CDN dengan native loading="lazy" agar gambar tetap
+    //    tampil walau CDN diblokir, termasuk gambar dinamis (grid JS) dan gambar
+    //    di dalam tab Bootstrap yang tersembunyi saat halaman dimuat.
     // =========================================================================
     const loadLazyImage = (img) => {
         const dataSrc = img.getAttribute('data-src');
         if (!dataSrc) return;
         const dataSrcset = img.getAttribute('data-srcset');
         if (dataSrcset) img.setAttribute('srcset', dataSrcset);
+        if (!img.getAttribute('loading')) {
+            img.setAttribute('loading', img.getAttribute('fetchpriority') === 'high' ? 'eager' : 'lazy');
+        }
         if (img.getAttribute('src') !== dataSrc) img.setAttribute('src', dataSrc);
-        img.classList.remove('lazyload', 'lazyloading');
+        img.classList.remove('lazyload', 'lazyloading', 'lazy-effect');
         img.classList.add('lazyloaded');
     };
 
-    const lazyFallbackObserver = ('IntersectionObserver' in window)
-        ? new IntersectionObserver((entries, observer) => {
-            entries.forEach(entry => {
-                if (!entry.isIntersecting) return;
-                loadLazyImage(entry.target);
-                observer.unobserve(entry.target);
-            });
-        }, { rootMargin: '250px 0px' })
-        : null;
-
     const observeLazyFallback = (root) => {
-        if (!root || root.nodeType !== 1 && root.nodeType !== 9) return;
+        if (!root) return;
         const imgs = root.querySelectorAll ? root.querySelectorAll('img[data-src]') : [];
-        imgs.forEach(img => {
-            if (img.dataset.tmLazyObserved) return;
-            img.dataset.tmLazyObserved = '1';
-            if (lazyFallbackObserver) lazyFallbackObserver.observe(img);
-            else loadLazyImage(img);
-        });
+        imgs.forEach(loadLazyImage);
+        if (root.matches && root.matches('img[data-src]')) loadLazyImage(root);
     };
 
     observeLazyFallback(document);
@@ -489,13 +479,6 @@ document.addEventListener("DOMContentLoaded", () => {
             mutations.forEach(mutation => {
                 mutation.addedNodes.forEach(node => {
                     if (node.nodeType !== 1) return;
-                    if (node.matches && node.matches('img[data-src]')) {
-                        if (!node.dataset.tmLazyObserved) {
-                            node.dataset.tmLazyObserved = '1';
-                            if (lazyFallbackObserver) lazyFallbackObserver.observe(node);
-                            else loadLazyImage(node);
-                        }
-                    }
                     observeLazyFallback(node);
                 });
             });
