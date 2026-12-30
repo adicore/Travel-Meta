@@ -19,119 +19,118 @@
     <link rel="stylesheet" href="./src/css/travelmeta-shell.css" fetchpriority="high">
 
     <style>
-        /* ===== TRAVEL THE WORLD: gaya khusus halaman ===== */
-        :root { --tw-ink:#0f172a; --tw-muted:#475569; --tw-line:#e2e8f0; --tw-blue:#2563eb; --tw-navy:#0b1b3a; }
-        .tw-section { padding: 72px 0; }
-        .tw-title { font-weight: 800; letter-spacing: -.025em; color: var(--tw-ink); }
+ /* ===== TRAVEL THE WORLD: gaya khusus halaman ===== */
+ .tw-section { padding: 72px 0; }
+ .tw-title { font-weight: 700; letter-spacing: -.025em; color: var(--ink); }
 
-        /* Hero */
-        .tw-hero { padding: 64px 0 104px; background: linear-gradient(180deg, #eaf2ff 0%, #f8fafc 100%); }
-        .tw-hero h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; color: var(--tw-ink); }
-        .tw-hero .lead { color: var(--tw-muted); font-size: 1.08rem; max-width: 34em; }
-        .tw-optin { background: #fff; border: 1px solid var(--tw-line); border-radius: 20px; padding: 24px; box-shadow: 0 24px 48px -28px rgba(15,23,42,.28); }
-        .tw-optin h2 { font-size: 1.05rem; font-weight: 700; color: var(--tw-ink); margin-bottom: 16px; }
-        .tw-optin .form-label { font-size: .8rem; font-weight: 600; color: var(--tw-muted); margin-bottom: 4px; }
-        .tw-optin .form-control { border-radius: 12px; border-color: var(--tw-line); padding: 11px 14px; }
-        .tw-optin .form-control:focus, .tw-field:focus-within { border-color: var(--tw-blue); box-shadow: 0 0 0 3px rgba(37,99,235,.15); }
-        .tw-btn { background: var(--button-gradient); color: #fff; border: 0; border-radius: 12px; font-weight: 700; padding: 12px 22px; transition: transform .2s, box-shadow .2s; }
-        .tw-btn:hover { color: #fff; transform: translateY(-1px); box-shadow: 0 12px 24px -10px rgba(37,99,235,.6); }
-        .tw-privacy { font-size: .75rem; color: #64748b; margin: 10px 0 0; }
-        .tw-jump { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 24px 0 0; list-style: none; }
-        .tw-jump a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: #fff; border: 1px solid var(--tw-line); color: var(--tw-ink); font-size: .85rem; font-weight: 600; text-decoration: none; transition: border-color .2s, color .2s; }
-        .tw-jump a:hover { border-color: #93c5fd; color: var(--tw-blue); }
-        .tw-jump i { color: var(--tw-blue); }
-        .tw-visual { position: relative; }
-        .tw-visual > img { width: 100%; height: 100%; min-height: 360px; max-height: 540px; aspect-ratio: 4 / 4.4; object-fit: cover; border-radius: 28px; box-shadow: 0 30px 60px -30px rgba(15,23,42,.45); }
-        .tw-playbook { position: absolute; left: 16px; bottom: 16px; right: 16px; max-width: 340px; display: flex; align-items: center; gap: 14px; padding: 12px 16px 12px 12px; background: rgba(255,255,255,.96); border-radius: 18px; box-shadow: 0 18px 40px -16px rgba(15,23,42,.4); }
-        .tw-playbook img { width: 54px; height: 70px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
-        .tw-playbook strong { display: block; font-size: .92rem; color: var(--tw-ink); line-height: 1.25; }
-        .tw-playbook span { font-size: .8rem; color: var(--tw-muted); }
-        @media (min-width: 992px) { .tw-playbook { left: -32px; right: auto; bottom: 36px; } }
+ /* Hero */
+ .tw-hero { padding: 64px 0 104px; background: var(--bg); }
+ .tw-hero h1 { font-size: clamp(2rem, 4.4vw, 3.3rem); font-weight: 700; letter-spacing: -.03em; line-height: 1.1; color: var(--ink); }
+ .tw-hero .lead { color: var(--ink-2); font-size: 1.08rem; max-width: 34em; }
+ .tw-optin { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 24px; }
+ .tw-optin h2 { font-size: 1.05rem; font-weight: 700; color: var(--ink); margin-bottom: 16px; }
+ .tw-optin .form-label { font-size: .8rem; font-weight: 600; color: var(--ink-2); margin-bottom: 4px; }
+ .tw-optin .form-control { border-radius: 6px; border-color: var(--border); padding: 11px 14px; }
+ .tw-optin .form-control:focus, .tw-field:focus-within { border-color: var(--accent); }
+ .tw-btn { background: var(--accent); color: #FFFFFF; border: 0; border-radius: 6px; font-weight: 700; padding: 12px 22px; transition: transform .2s; }
+ .tw-btn:hover { color: #FFFFFF; transform: translateY(-1px); }
+ .tw-privacy { font-size: .75rem; color: var(--ink-3); margin: 10px 0 0; }
+ .tw-jump { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 24px 0 0; list-style: none; }
+ .tw-jump a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--ink); font-size: .85rem; font-weight: 600; text-decoration: none; transition: border-color .2s, color .2s; }
+ .tw-jump a:hover { border-color: var(--border-strong); color: var(--accent); }
+ .tw-jump i { color: var(--accent); }
+ .tw-visual { position: relative; }
+ .tw-visual > img { width: 100%; height: 100%; min-height: 360px; max-height: 540px; aspect-ratio: 4 / 4.4; object-fit: cover; border-radius: 8px; }
+ .tw-playbook { position: absolute; left: 16px; bottom: 16px; right: 16px; max-width: 340px; display: flex; align-items: center; gap: 14px; padding: 12px 16px 12px 12px; background: rgba(255,255,255,.96); border-radius: 8px; }
+ .tw-playbook img { width: 54px; height: 70px; object-fit: cover; border-radius: 8px; flex-shrink: 0; }
+ .tw-playbook strong { display: block; font-size: .92rem; color: var(--ink); line-height: 1.25; }
+ .tw-playbook span { font-size: .8rem; color: var(--ink-2); }
+ @media (min-width: 992px) { .tw-playbook { left: -32px; right: auto; bottom: 36px; } }
 
-        /* Booking panel */
-        .tw-panel { position: relative; overflow: hidden; padding: 64px 0 72px; color: #fff; background-color: #0b1b3a; background-image: linear-gradient(180deg, rgba(8,24,58,.74) 0%, rgba(8,47,89,.46) 45%, rgba(8,24,58,.84) 100%), radial-gradient(circle at 12% 18%, rgba(14,165,233,.34), transparent 42%), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80'), linear-gradient(135deg, #0b1b3a, #12306b); background-size: cover; background-position: center, center, center 62%, center; background-repeat: no-repeat; }
-        .tw-panel > * { position: relative; z-index: 1; }
-        .tw-panel h2 { font-weight: 800; letter-spacing: -.025em; font-size: clamp(1.6rem, 3vw, 2.2rem); }
-        .tw-panel .sub { color: rgba(255,255,255,.9); max-width: 40em; }
-        .tw-widget { background: #fff; border-radius: 20px; padding: 20px; color: var(--tw-ink); box-shadow: 0 30px 60px -30px rgba(0,0,0,.55); }
-        .tw-tabs { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; margin-bottom: 16px; }
-        .tw-tabs .nav-link { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; border-radius: 999px; padding: 8px 16px; font-size: .86rem; font-weight: 600; color: var(--tw-muted); background: transparent; border: 0; }
-        .tw-tabs .nav-link:hover { background: #f1f5f9; }
-        .tw-tabs .nav-link.active { background: #eff6ff; color: var(--tw-blue); }
-        .tw-field { display: block; height: 100%; padding: 10px 14px; border: 1px solid var(--tw-line); border-radius: 14px; background: #fff; transition: border-color .2s, box-shadow .2s; }
-        .tw-field label { display: block; font-size: .75rem; font-weight: 600; color: #64748b; margin-bottom: 2px; }
-        .tw-field .tw-input { display: flex; align-items: center; gap: 8px; }
-        .tw-field i { color: #94a3b8; }
-        .tw-field input, .tw-field select { width: 100%; border: 0; outline: 0; padding: 2px 0; background: transparent; font-weight: 600; font-size: .95rem; color: var(--tw-ink); }
-        .tw-field input::placeholder { color: #94a3b8; font-weight: 500; }
+ /* Booking panel */
+ .tw-panel { position: relative; overflow: hidden; padding: 64px 0 72px; color: #FFFFFF; background-color: var(--ink); background-image: linear-gradient(180deg, rgba(22,22,26,0.55), rgba(22,22,26,0.75)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1920&q=80'); background-size: cover; background-position: center; background-repeat: no-repeat; }
+ .tw-panel > * { position: relative; z-index: 1; }
+ .tw-panel h2 { font-weight: 700; letter-spacing: -.025em; font-size: clamp(1.6rem, 3vw, 2.2rem); }
+ .tw-panel .sub { color: rgba(255,255,255,.9); max-width: 40em; }
+ .tw-widget { background: var(--surface); border-radius: 8px; padding: 20px; color: var(--ink); }
+ .tw-tabs { display: flex; gap: 6px; flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; margin-bottom: 16px; }
+ .tw-tabs .nav-link { display: inline-flex; align-items: center; gap: 8px; white-space: nowrap; border-radius: 999px; padding: 8px 16px; font-size: .86rem; font-weight: 600; color: var(--ink-2); background: transparent; border: 0; }
+ .tw-tabs .nav-link:hover { background: var(--surface-2); }
+ .tw-tabs .nav-link.active { background: var(--accent-soft); color: var(--accent); }
+ .tw-field { display: block; height: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface); transition: border-color .2s; }
+ .tw-field label { display: block; font-size: .75rem; font-weight: 600; color: var(--ink-3); margin-bottom: 2px; }
+ .tw-field .tw-input { display: flex; align-items: center; gap: 8px; }
+ .tw-field i { color: var(--ink-3); }
+ .tw-field input, .tw-field select { width: 100%; border: 0; outline: 0; padding: 2px 0; background: transparent; font-weight: 600; font-size: .95rem; color: var(--ink); }
+ .tw-field input::placeholder { color: var(--ink-3); font-weight: 500; }
 
-        /* Experiences */
-        .tw-pills { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 8px; margin: 0 0 24px; list-style: none; }
-        .tw-pills .nav-link { white-space: nowrap; border: 1px solid var(--tw-line); border-radius: 999px; padding: 8px 18px; background: #fff; color: var(--tw-muted); font-size: .85rem; font-weight: 600; transition: all .2s; }
-        .tw-pills .nav-link:hover { border-color: #93c5fd; color: var(--tw-blue); }
-        .tw-pills .nav-link.active { background: var(--tw-ink); border-color: var(--tw-ink); color: #fff; }
-        .tw-card { display: flex; flex-direction: column; height: 100%; background: #fff; border: 1px solid var(--tw-line); border-radius: 20px; overflow: hidden; text-decoration: none; color: var(--tw-ink); transition: box-shadow .25s, border-color .25s; }
-        .tw-card:hover { border-color: #bfdbfe; box-shadow: 0 22px 40px -24px rgba(37,99,235,.35); color: var(--tw-ink); }
-        .tw-card-media { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: #e2e8f0; }
-        .tw-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
-        .tw-tag { position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.94); font-size: .74rem; font-weight: 700; color: var(--tw-ink); }
-        .tw-card-body { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 16px 18px 18px; flex: 1; }
-        .tw-card h3 { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-        .tw-rating { display: flex; align-items: center; gap: 8px; font-size: .8rem; color: #64748b; }
-        .tw-stars { color: #f59e0b; font-size: .78rem; display: inline-flex; gap: 2px; }
+ /* Experiences */
+ .tw-pills { display: flex; gap: 8px; overflow-x: auto; padding: 2px 0 8px; margin: 0 0 24px; list-style: none; }
+ .tw-pills .nav-link { white-space: nowrap; border: 1px solid var(--border); border-radius: 999px; padding: 8px 18px; background: var(--surface); color: var(--ink-2); font-size: .85rem; font-weight: 600; transition: all .2s; }
+ .tw-pills .nav-link:hover { border-color: var(--border-strong); color: var(--accent); }
+ .tw-pills .nav-link.active { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+ .tw-card { display: flex; flex-direction: column; height: 100%; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; overflow: hidden; text-decoration: none; color: var(--ink); transition: border-color .25s; }
+ .tw-card:hover { border-color: var(--accent-soft); color: var(--ink); }
+ .tw-card-media { position: relative; aspect-ratio: 3 / 2; overflow: hidden; background: var(--border); }
+ .tw-card-media img { width: 100%; height: 100%; object-fit: cover; display: block; }
+ .tw-tag { position: absolute; left: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; background: rgba(255,255,255,.94); font-size: .74rem; font-weight: 700; color: var(--ink); }
+ .tw-card-body { display: flex; flex-direction: column; justify-content: space-between; gap: 12px; padding: 16px 18px 18px; flex: 1; }
+ .tw-card h3 { margin: 0; font-size: 1rem; font-weight: 700; line-height: 1.4; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+ .tw-rating { display: flex; align-items: center; gap: 8px; font-size: .8rem; color: var(--ink-3); }
+ .tw-stars { color: var(--warn); font-size: .78rem; display: inline-flex; gap: 2px; }
 
-        /* Reset gradient heading global dari home.css */
-        main h1, main h2, main h3 { background: none !important; -webkit-text-fill-color: currentColor !important; filter: none !important; font-weight: 800 !important; color: var(--tw-ink); }
-        .tw-panel h2 { color: #fff; text-shadow: 0 2px 14px rgba(8,24,58,.45); }
+ /* Reset gradient heading global dari home.css */
+ main h1, main h2, main h3 { background: none !important; -webkit-text-fill-color: currentColor !important; filter: none !important; font-weight: 700 !important; color: var(--ink); }
+ .tw-panel h2 { color: #FFFFFF; }
 
-        /* Tab bar */
-        .tw-tabbar { position: relative; z-index: 5; margin-top: -30px; }
-        .tw-tabs-main { display: flex; gap: 4px; width: max-content; max-width: 100%; margin: 0 auto; padding: 6px; overflow-x: auto; background: #fff; border: 1px solid var(--tw-line); border-radius: 999px; box-shadow: 0 18px 36px -20px rgba(15,23,42,.35); }
-        .tw-tabs-main > * { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border: 0; border-radius: 999px; background: transparent; color: var(--tw-muted); font: 700 .9rem inherit; font-family: inherit; white-space: nowrap; text-decoration: none; transition: background .2s, color .2s; }
-        .tw-tabs-main > *:hover { background: #f1f5f9; color: var(--tw-ink); }
-        .tw-tabs-main > [aria-selected="true"] { background: var(--tw-ink); color: #fff; }
-        .tw-tabs-main > *:focus-visible, .tw-pills .nav-link:focus-visible { outline: 2px solid var(--tw-blue); outline-offset: 2px; }
-        .tw-tabs-main .tw-ext i { font-size: .75rem; }
-        .tw-pane { padding-top: 56px; }
-        .tw-pane[hidden] { display: none; }
+ /* Tab bar */
+ .tw-tabbar { position: relative; z-index: 5; margin-top: -30px; }
+ .tw-tabs-main { display: flex; gap: 4px; width: max-content; max-width: 100%; margin: 0 auto; padding: 6px; overflow-x: auto; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; }
+ .tw-tabs-main > * { display: inline-flex; align-items: center; gap: 8px; padding: 10px 20px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2); font: 700 .9rem inherit; font-family: inherit; white-space: nowrap; text-decoration: none; transition: background .2s, color .2s; }
+ .tw-tabs-main > *:hover { background: var(--surface-2); color: var(--ink); }
+ .tw-tabs-main > [aria-selected="true"] { background: var(--ink); color: #FFFFFF; }
+ .tw-tabs-main > *:focus-visible, .tw-pills .nav-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+ .tw-tabs-main .tw-ext i { font-size: .75rem; }
+ .tw-pane { padding-top: 56px; }
+ .tw-pane[hidden] { display: none; }
 
-        /* Kartu: fallback gambar, video, blog */
-        .tw-ph { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; font-size: 2rem; color: rgba(255,255,255,.7); }
-        .tw-card-media.is-broken { background: linear-gradient(135deg, #12306b, #2563eb); }
-        .tw-card-media.is-broken img { display: none; }
-        .tw-card-media.is-broken .tw-ph { display: flex; }
-        .tw-play { position: absolute; inset: 0; margin: auto; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.95); color: var(--tw-blue); font-size: 1.8rem; box-shadow: 0 14px 30px -10px rgba(15,23,42,.5); }
-        .tw-card-media button { all: unset; position: absolute; inset: 0; cursor: pointer; }
-        .tw-card-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
-        .tw-ex { margin: 0; color: var(--tw-muted); font-size: .9rem; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-        .tw-meta { font-size: .8rem; color: #64748b; display: flex; justify-content: space-between; align-items: center; }
-        .tw-meta b { color: var(--tw-blue); font-weight: 700; }
-        .tw-tabbar + .tw-pane .tw-panel { margin-top: 0; }
+ /* Kartu: fallback gambar, video, blog */
+ .tw-ph { display: none; position: absolute; inset: 0; align-items: center; justify-content: center; font-size: 2rem; color: rgba(255,255,255,.7); }
+ .tw-card-media.is-broken { background: var(--surface-2); }
+ .tw-card-media.is-broken img { display: none; }
+ .tw-card-media.is-broken .tw-ph { display: flex; }
+ .tw-play { position: absolute; inset: 0; margin: auto; width: 60px; height: 60px; border-radius: 50%; display: flex; align-items: center; justify-content: center; background: rgba(255,255,255,.95); color: var(--accent); font-size: 1.8rem; }
+ .tw-card-media button { all: unset; position: absolute; inset: 0; cursor: pointer; }
+ .tw-card-media iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+ .tw-ex { margin: 0; color: var(--ink-2); font-size: .9rem; line-height: 1.55; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+ .tw-meta { font-size: .8rem; color: var(--ink-3); display: flex; justify-content: space-between; align-items: center; }
+ .tw-meta b { color: var(--accent); font-weight: 700; }
+ .tw-tabbar + .tw-pane .tw-panel { margin-top: 0; }
 
-        /* Form booking interaktif */
-        .tw-trip { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 16px; background: #f1f5f9; border-radius: 999px; }
-        .tw-trip button { border: 0; background: transparent; padding: 6px 14px; border-radius: 999px; font: inherit; font-size: .82rem; font-weight: 600; color: var(--tw-muted); }
-        .tw-trip button[aria-checked="true"] { background: #fff; color: var(--tw-ink); box-shadow: 0 2px 6px rgba(15,23,42,.12); }
-        .tw-trip button:focus-visible, .tw-tabs .nav-link:focus-visible { outline: 2px solid var(--tw-blue); outline-offset: 2px; }
-        .tw-field.is-invalid { border-color: #dc2626; box-shadow: 0 0 0 3px rgba(220,38,38,.12); }
-        .tw-field.is-disabled { background: #f8fafc; opacity: .55; }
-        .tw-field.is-disabled input { cursor: not-allowed; }
-        .tw-field input[type="date"], .tw-field input[type="time"] { cursor: pointer; }
-        .tw-field input[type="date"]::-webkit-calendar-picker-indicator, .tw-field input[type="time"]::-webkit-calendar-picker-indicator { display: none; }
-        .tw-err { margin: 12px 0 0; font-size: .85rem; font-weight: 600; color: #dc2626; }
-        #bookingForm.is-switching .row { animation: twFade .25s ease; }
-        @keyframes twFade { from { opacity: 0; transform: translateY(6px); } }
-        @media (prefers-reduced-motion: reduce) { #bookingForm.is-switching .row { animation: none; } }
+ /* Form booking interaktif */
+ .tw-trip { display: inline-flex; gap: 4px; padding: 4px; margin-bottom: 16px; background: var(--surface-2); border-radius: 999px; }
+ .tw-trip button { border: 0; background: transparent; padding: 6px 14px; border-radius: 999px; font: inherit; font-size: .82rem; font-weight: 600; color: var(--ink-2); }
+ .tw-trip button[aria-checked="true"] { background: var(--surface); color: var(--ink); }
+ .tw-trip button:focus-visible, .tw-tabs .nav-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+ .tw-field.is-invalid { border-color: var(--danger); }
+ .tw-field.is-disabled { background: var(--surface-2); opacity: .55; }
+ .tw-field.is-disabled input { cursor: not-allowed; }
+ .tw-field input[type="date"], .tw-field input[type="time"] { cursor: pointer; }
+ .tw-field input[type="date"]::-webkit-calendar-picker-indicator, .tw-field input[type="time"]::-webkit-calendar-picker-indicator { display: none; }
+ .tw-err { margin: 12px 0 0; font-size: .85rem; font-weight: 600; color: var(--danger); }
+ #bookingForm.is-switching .row { animation: twFade .25s ease; }
+ @keyframes twFade { from { opacity: 0; transform: translateY(6px); } }
+ @media (prefers-reduced-motion: reduce) { #bookingForm.is-switching .row { animation: none; } }
 
-        @media (max-width: 767.98px) {
-            .tw-tabs-main > * { padding: 9px 14px; }
-            .tw-pane { padding-top: 40px; }
-            .tw-section { padding: 48px 0; }
-            .tw-hero { padding: 36px 0 72px; }
-            .tw-panel { padding: 40px 0 44px; }
-            .tw-widget { padding: 14px; }
-        }
-    </style>
+ @media (max-width: 767.98px) {
+ .tw-tabs-main > * { padding: 9px 14px; }
+ .tw-pane { padding-top: 40px; }
+ .tw-section { padding: 48px 0; }
+ .tw-hero { padding: 36px 0 72px; }
+ .tw-panel { padding: 40px 0 44px; }
+ .tw-widget { padding: 14px; }
+ }
+ </style>
 </head>
 <body class="bg-light" id="page-travel-world">
 
@@ -142,7 +141,7 @@
     <div class="site-topbar border-bottom py-2 small d-none d-lg-block">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="text-secondary d-flex align-items-center gap-1">
-                <span class="text-warning">★</span> 
+                <span class="text-warning"><i class="bi bi-star-fill"></i></span> 
                 <span class="fw-bold text-dark">4.9 Rated</span> by <strong class="text-dark">10,000+</strong> Travelers Worldwide.
             </div>
             <div class="d-flex align-items-center gap-3 text-secondary">
@@ -242,7 +241,7 @@
         <!-- Info Tambahan Mobile (Bagian Bawah Navbar Khusus Mobile) -->
         <div class="container site-mobile-bar d-lg-none mt-2 pt-3 border-top d-flex justify-content-between align-items-center flex-nowrap">
             <div class="text-secondary small d-flex align-items-start gap-1 flex-grow-1 pe-2">
-                <span class="text-warning fs-6 lh-1" style="margin-top: 1px;">★</span> 
+                <span class="text-warning fs-6 lh-1" style="margin-top: 1px;"><i class="bi bi-star-fill"></i></span> 
                 <span class="fw-medium text-dark lh-sm" style="font-size: 0.8rem;">
                     <span class="fw-bold">4.9 Rated</span> by <strong class="text-dark">10,000+</strong> Travelers.
                 </span>
@@ -501,19 +500,19 @@
 
                         <span class="region-group-label d-block">Populer</span>
                         <div class="row row-cols-2 row-cols-sm-2 g-2 mb-4">
-                            <div class="col"><button class="btn region-option active currency-option w-100"><img src="https://flagcdn.com/w40/us.png" class="region-flag" alt=""><span class="region-label">USD ($)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/id.png" class="region-flag" alt=""><span class="region-label">IDR (Rp)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/eu.png" class="region-flag" alt=""><span class="region-label">EUR (€)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/gb.png" class="region-flag" alt=""><span class="region-label">GBP (£)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option active currency-option w-100"><img src="https://flagcdn.com/w40/us.png" class="region-flag" alt=""><span class="region-label">USD ($)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/id.png" class="region-flag" alt=""><span class="region-label">IDR (Rp)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/eu.png" class="region-flag" alt=""><span class="region-label">EUR (€)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/gb.png" class="region-flag" alt=""><span class="region-label">GBP (£)</span><i class="bi bi-check-circle option-check"></i></button></div>
                         </div>
 
                         <span class="region-group-label d-block">Lainnya</span>
                         <div class="row row-cols-2 row-cols-sm-2 g-2">
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/sg.png" class="region-flag" alt=""><span class="region-label">SGD (S$)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/jp.png" class="region-flag" alt=""><span class="region-label">JPY (¥)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/au.png" class="region-flag" alt=""><span class="region-label">AUD (A$)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/ca.png" class="region-flag" alt=""><span class="region-label">CAD (C$)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/cn.png" class="region-flag" alt=""><span class="region-label">CNY (¥)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/sg.png" class="region-flag" alt=""><span class="region-label">SGD (S$)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/jp.png" class="region-flag" alt=""><span class="region-label">JPY (¥)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/au.png" class="region-flag" alt=""><span class="region-label">AUD (A$)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/ca.png" class="region-flag" alt=""><span class="region-label">CAD (C$)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option currency-option w-100"><img src="https://flagcdn.com/w40/cn.png" class="region-flag" alt=""><span class="region-label">CNY (¥)</span><i class="bi bi-check-circle option-check"></i></button></div>
                         </div>
                     </div>
 
@@ -522,18 +521,18 @@
 
                         <span class="region-group-label d-block">Populer</span>
                         <div class="row row-cols-2 row-cols-sm-2 g-2 mb-4">
-                            <div class="col"><button class="btn region-option active lang-option w-100"><img src="https://flagcdn.com/w40/gb.png" class="region-flag" alt=""><span class="region-label">English (EN)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/id.png" class="region-flag" alt=""><span class="region-label">Indonesia (ID)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/es.png" class="region-flag" alt=""><span class="region-label">Español (ES)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/fr.png" class="region-flag" alt=""><span class="region-label">Français (FR)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option active lang-option w-100"><img src="https://flagcdn.com/w40/gb.png" class="region-flag" alt=""><span class="region-label">English (EN)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/id.png" class="region-flag" alt=""><span class="region-label">Indonesia (ID)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/es.png" class="region-flag" alt=""><span class="region-label">Español (ES)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/fr.png" class="region-flag" alt=""><span class="region-label">Français (FR)</span><i class="bi bi-check-circle option-check"></i></button></div>
                         </div>
 
                         <span class="region-group-label d-block">Lainnya</span>
                         <div class="row row-cols-2 row-cols-sm-2 g-2">
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/de.png" class="region-flag" alt=""><span class="region-label">Deutsch (DE)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/jp.png" class="region-flag" alt=""><span class="region-label">日本語 (JA)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/cn.png" class="region-flag" alt=""><span class="region-label">中文 (ZH)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
-                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/sa.png" class="region-flag" alt=""><span class="region-label">العربية (AR)</span><i class="bi bi-check-circle-fill option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/de.png" class="region-flag" alt=""><span class="region-label">Deutsch (DE)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/jp.png" class="region-flag" alt=""><span class="region-label">日本語 (JA)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/cn.png" class="region-flag" alt=""><span class="region-label">中文 (ZH)</span><i class="bi bi-check-circle option-check"></i></button></div>
+                            <div class="col"><button class="btn region-option lang-option w-100"><img src="https://flagcdn.com/w40/sa.png" class="region-flag" alt=""><span class="region-label">العربية (AR)</span><i class="bi bi-check-circle option-check"></i></button></div>
                         </div>
                     </div>
 
@@ -666,7 +665,7 @@
 
         $('videoGrid').innerHTML = VIDEOS.map(function (v, i) {
             var ok = /^[\w-]{11}$/.test(v.id);
-            return col('<div class="tw-card" data-yt="' + (ok ? v.id : '') + '" data-title="' + v.t + '">' + media(i + 2, '<button type="button" aria-label="Play: ' + v.t + '"><span class="tw-play"><i class="bi bi-play-fill"></i></span></button>').replace(/<span class="tw-tag">[^<]*<\/span>/, '') + '<div class="tw-card-body"><h3>' + v.t + '</h3><div class="tw-meta"><span>' + v.c + '</span><b>Watch</b></div></div></div>');
+            return col('<div class="tw-card" data-yt="' + (ok ? v.id : '') + '" data-title="' + v.t + '">' + media(i + 2, '<button type="button" aria-label="Play: ' + v.t + '"><span class="tw-play"><i class="bi bi-play"></i></span></button>').replace(/<span class="tw-tag">[^<]*<\/span>/, '') + '<div class="tw-card-body"><h3>' + v.t + '</h3><div class="tw-meta"><span>' + v.c + '</span><b>Watch</b></div></div></div>');
         }).join('');
         $('videoGrid').addEventListener('click', function (e) {
             var btn = e.target.closest('button'); if (!btn) return;
