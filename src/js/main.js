@@ -445,4 +445,60 @@ document.addEventListener("DOMContentLoaded", () => {
             });
         });
     });
+
+    // =========================================================================
+    // 4. FALLBACK LAZY LOAD GAMBAR (data-src -> src)
+    //    Tetap jalan walau script lazysizes dari CDN gagal dimuat, dan untuk
+    //    gambar dinamis (grid JS) maupun gambar di tab Bootstrap yang tersembunyi.
+    // =========================================================================
+    const loadLazyImage = (img) => {
+        const dataSrc = img.getAttribute('data-src');
+        if (!dataSrc) return;
+        const dataSrcset = img.getAttribute('data-srcset');
+        if (dataSrcset) img.setAttribute('srcset', dataSrcset);
+        if (img.getAttribute('src') !== dataSrc) img.setAttribute('src', dataSrc);
+        img.classList.remove('lazyload', 'lazyloading');
+        img.classList.add('lazyloaded');
+    };
+
+    const lazyFallbackObserver = ('IntersectionObserver' in window)
+        ? new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                loadLazyImage(entry.target);
+                observer.unobserve(entry.target);
+            });
+        }, { rootMargin: '250px 0px' })
+        : null;
+
+    const observeLazyFallback = (root) => {
+        if (!root || root.nodeType !== 1 && root.nodeType !== 9) return;
+        const imgs = root.querySelectorAll ? root.querySelectorAll('img[data-src]') : [];
+        imgs.forEach(img => {
+            if (img.dataset.tmLazyObserved) return;
+            img.dataset.tmLazyObserved = '1';
+            if (lazyFallbackObserver) lazyFallbackObserver.observe(img);
+            else loadLazyImage(img);
+        });
+    };
+
+    observeLazyFallback(document);
+
+    if ('MutationObserver' in window && document.body) {
+        new MutationObserver(mutations => {
+            mutations.forEach(mutation => {
+                mutation.addedNodes.forEach(node => {
+                    if (node.nodeType !== 1) return;
+                    if (node.matches && node.matches('img[data-src]')) {
+                        if (!node.dataset.tmLazyObserved) {
+                            node.dataset.tmLazyObserved = '1';
+                            if (lazyFallbackObserver) lazyFallbackObserver.observe(node);
+                            else loadLazyImage(node);
+                        }
+                    }
+                    observeLazyFallback(node);
+                });
+            });
+        }).observe(document.body, { childList: true, subtree: true });
+    }
 });
