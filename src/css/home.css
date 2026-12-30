@@ -2269,3 +2269,227 @@ a:hover, a:focus { color: var(--accent) !important; }
     width: 100%;
   }
 }
+
+/* ==========================================================================
+   INDEX PAGE (Batch 2) - penyelarasan tampilan ke frontend-design.md
+   Dimuat sebelum travelmeta-shell.css. Hanya menimpa warna/shadow/radius
+   warisan; tidak mengubah struktur, id, atau class yang dipakai JS.
+   ========================================================================== */
+
+/* Hero: foto + scrim netral, teks kolom kiri (maks 560px) */
+#page-index .hero-carousel { height: 600px; }
+#page-index .hero-carousel .carousel-item { height: 600px; }
+#page-index .hero-carousel img { height: 600px; object-fit: cover; filter: none !important; }
+#page-index .hero-carousel .carousel-item::after {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(180deg, rgba(22,22,26,0.45), rgba(22,22,26,0.72));
+}
+#page-index .hero-carousel .carousel-caption { padding-bottom: 6rem !important; text-align: left; position: absolute; z-index: 2; }
+#page-index .hero-title { font-size: clamp(28px, 4vw, 44px); line-height: 1.15; font-weight: 700 !important; max-width: 560px; color: #FFFFFF !important; letter-spacing: -0.02em; }
+#page-index .hero-accent { color: #E4F0EC !important; -webkit-text-fill-color: #E4F0EC !important; }
+#page-index .hero-subtitle { font-size: 16px; line-height: 1.65; color: rgba(255,255,255,0.92); max-width: 520px; }
+#page-index .hero-badge {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 12px; border: 1px solid rgba(255,255,255,0.4); border-radius: 999px;
+  background: transparent; color: #FFFFFF; font-size: 13px; font-weight: 500;
+  text-transform: none; letter-spacing: 0.02em;
+}
+#page-index .hero-services { display: flex; flex-wrap: wrap; gap: 10px 20px; margin-top: 20px; }
+#page-index .hero-services li { display: inline-flex; align-items: center; gap: 8px; color: rgba(255,255,255,0.9); font-size: 14.5px; }
+#page-index .hero-services .bi { color: #E4F0EC; font-size: 16px; }
+#page-index .hero-carousel .carousel-indicators [data-bs-target] { height: 3px; border: 0; border-radius: 999px; background-color: rgba(255,255,255,0.55); opacity: 1; }
+#page-index .hero-carousel .carousel-indicators .active { background-color: #FFFFFF; }
+#page-index .hero-carousel .carousel-control-prev-icon,
+#page-index .hero-carousel .carousel-control-next-icon { width: 20px; height: 20px; }
+@media (max-width: 767.98px) {
+  #page-index .hero-carousel, #page-index .hero-carousel .carousel-item, #page-index .hero-carousel img { height: 500px; }
+  #page-index .hero-carousel .carousel-caption { padding-bottom: 5rem !important; }
+}
+
+/* Search card: panel datar garis 1px di bawah hero */
+#page-index .search-card { margin-top: -80px; z-index: 10; position: relative; }
+#page-index .search-card > .card { border: 1px solid var(--border) !important; border-radius: 8px !important; padding: 20px 24px; background: var(--surface) !important; box-shadow: none !important; }
+#page-index .search-card #searchCategoryTab .nav-link { background: var(--surface-2) !important; color: var(--ink-2) !important; border-radius: 999px !important; font-size: 14px; }
+#page-index .search-card #searchCategoryTab .nav-link.active { background: var(--ink) !important; color: #FFFFFF !important; }
+#page-index .search-card #searchCategoryTab .nav-link .bi { color: inherit; }
+#page-index .search-card .search-box-item:hover { border-color: var(--border-strong) !important; box-shadow: none !important; }
+#page-index .search-card .search-box-item:focus-within { border-color: var(--accent) !important; box-shadow: none !important; }
+#page-index .search-card .search-box-item .text-muted { color: var(--ink-3) !important; font-size: 12px !important; font-weight: 500 !important; }
+#page-index .search-card .search-box-item input,
+#page-index .search-card .search-box-item .fw-bold.small { color: var(--ink) !important; font-size: 14px !important; font-weight: 600 !important; }
+#page-index .search-card .search-action-btn { min-height: 48px !important; height: 48px !important; border-radius: 6px !important; background: var(--accent) !important; border-color: var(--accent) !important; color: #FFFFFF !important; box-shadow: none !important; }
+#page-index .search-card .search-action-btn:hover { background: var(--accent-hover) !important; border-color: var(--accent-hover) !important; }
+#page-index .search-card .nav-pills .nav-link { border: 1px solid transparent; }
+
+/* Penanda bagian (kicker) netral + aksen */
+.hp-off-kicker, .tm-hotels-kicker, .tc-kicker, .about-kicker, .hp-rv-kicker, .app-kicker, .hp-news-tag, .deal-kicker {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 4px 10px; border: 1px solid var(--border); border-radius: 999px;
+  background: var(--surface-2) !important; color: var(--ink-2) !important;
+  font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase;
+  -webkit-text-fill-color: var(--ink-2) !important;
+}
+.hp-off-kicker .bi, .tm-hotels-kicker .bi, .tc-kicker .bi, .about-kicker .bi,
+.hp-rv-kicker .bi, .app-kicker .bi, .hp-news-tag .bi, .deal-kicker .bi { color: var(--accent) !important; }
+.deal-kicker-icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 6px; background: var(--accent-soft) !important; color: var(--accent) !important; }
+.deal-kicker-blue { background: var(--surface-2) !important; border-color: var(--border) !important; color: var(--ink-2) !important; }
+.hp-off-title, .tm-hotels-title, .about-title, .hp-rv-title, .app-title, .hp-news-title,
+.deal-section-head h2 {
+  color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important;
+  background: none !important; font-weight: 700 !important; letter-spacing: -0.02em;
+}
+.hp-off-sub, .tm-hotels-sub, .about-text, .app-lead { color: var(--ink-2) !important; }
+.hp-off-all, .section-link-outline {
+  display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px;
+  border: 1px solid var(--border-strong); border-radius: 6px;
+  background: var(--surface) !important; color: var(--ink) !important;
+  font-size: 13.5px; font-weight: 600; text-decoration: none; box-shadow: none !important;
+}
+.hp-off-all:hover, .section-link-outline:hover { background: var(--surface-2) !important; color: var(--ink) !important; }
+
+/* Offers: kartu foto dengan scrim netral */
+.hp-offer { border-radius: 8px !important; border: 1px solid var(--border) !important; box-shadow: none !important; min-height: 300px; }
+.hp-offer-sky, .hp-offer-emerald, .hp-offer-rose, .hp-offer-amber { background: var(--ink) !important; }
+.hp-offer .card-img-overlay { background: linear-gradient(180deg, rgba(22,22,26,0.15) 0%, rgba(22,22,26,0.65) 100%) !important; border-radius: 8px; }
+.hp-offer-cat { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border: 1px solid rgba(255,255,255,0.4); border-radius: 999px; background: transparent !important; color: #FFFFFF !important; font-size: 12px; font-weight: 500; }
+.hp-offer-num b { font-variant-numeric: tabular-nums; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; background: none !important; }
+.hp-offer-num small, .hp-offer-num span, .hp-offer-sub { color: rgba(255,255,255,0.88) !important; }
+.hp-offer-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; background: none !important; font-weight: 700 !important; letter-spacing: -0.01em; }
+.hp-offer-cta { display: inline-flex; align-items: center; gap: 6px; color: #FFFFFF !important; font-size: 13.5px; font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.6); padding-bottom: 2px; background: none !important; }
+.hp-offer-cta:hover { color: #FFFFFF !important; border-bottom-color: #FFFFFF; }
+.hp-offer .card-img { object-fit: cover; }
+
+/* Best deals: kartu hasil dari JS + skeleton netral */
+#best-deals .deal-section-head { max-width: 640px; margin-left: auto; margin-right: auto; }
+#best-deals .flight-results-container .card { border: 1px solid var(--border) !important; border-radius: 8px !important; background: var(--surface) !important; box-shadow: none !important; }
+#best-deals .flight-results-container .badge { background: var(--surface-2) !important; color: var(--ink-2) !important; border: 1px solid var(--border); border-radius: 999px !important; }
+#best-deals .flight-results-container .text-danger { color: var(--ink) !important; font-variant-numeric: tabular-nums; }
+.skeleton { background: var(--surface-2) !important; animation: none !important; }
+
+/* Kartu hotel populer */
+.tm-hotel-card { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; overflow: hidden; }
+.tm-hotel-card:hover { border-color: var(--border-strong) !important; box-shadow: none !important; transform: none !important; }
+.tm-hotel-media { position: relative; border-radius: 8px 8px 0 0; overflow: hidden; }
+.tm-hotel-badge { border-radius: 999px !important; font-size: 11.5px; font-weight: 600; box-shadow: none !important; }
+.tm-hotel-badge.is-sale { background: var(--warn-soft) !important; color: var(--warn) !important; border: 1px solid transparent; }
+.tm-hotel-badge.is-neutral { background: var(--surface-2) !important; color: var(--ink-2) !important; border: 1px solid var(--border); }
+.tm-hotel-fav { background: var(--surface) !important; border: 1px solid var(--border) !important; color: var(--ink-2) !important; box-shadow: none !important; border-radius: 999px !important; }
+.tm-hotel-fav:hover { color: var(--accent) !important; }
+.tm-hotel-rate { color: var(--ink-2) !important; font-variant-numeric: tabular-nums; font-size: 13px; }
+.tm-hotel-rate .bi { color: var(--warn) !important; }
+.tm-hotel-loc { color: var(--ink-3) !important; font-size: 12.5px; }
+.tm-hotel-name { font-size: 17px; font-weight: 600; line-height: 1.35; }
+.tm-hotel-name a { color: var(--ink) !important; text-decoration: none; }
+.tm-hotel-name a:hover { color: var(--accent) !important; }
+.tm-hotel-desc { color: var(--ink-2) !important; font-size: 14px; }
+.tm-hotel-tag { background: var(--surface-2) !important; border: 1px solid var(--border); color: var(--ink-2) !important; border-radius: 6px !important; font-size: 11.5px; }
+.tm-hotel-tag .bi { color: var(--ink-3) !important; }
+.tm-hotel-price small { color: var(--ink-3) !important; font-size: 12px; }
+.tm-hotel-price b { color: var(--ink) !important; font-variant-numeric: tabular-nums; font-size: 18px; }
+.tm-hotel-price span { color: var(--ink-3) !important; font-size: 12px; }
+.tm-hotel-cta { background: var(--accent) !important; border: 1px solid var(--accent) !important; border-radius: 6px !important; color: #FFFFFF !important; font-size: 13.5px; font-weight: 600; box-shadow: none !important; }
+
+/* Kartu tur */
+.tc-card { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; overflow: hidden; }
+.tc-card:hover { border-color: var(--border-strong) !important; box-shadow: none !important; transform: none !important; }
+.tc-media { border-radius: 8px 8px 0 0; overflow: hidden; }
+.tc-heart { background: var(--surface) !important; border: 1px solid var(--border) !important; color: var(--ink-2) !important; box-shadow: none !important; }
+.tc-heart.is-active { color: var(--accent) !important; border-color: var(--accent) !important; background: var(--accent-soft) !important; }
+.tc-badge { border-radius: 999px !important; font-size: 11.5px; font-weight: 600; box-shadow: none !important; border: 1px solid transparent; }
+.tc-badge-sale { background: var(--warn-soft) !important; color: var(--warn) !important; }
+.tc-badge-tag { background: var(--accent-soft) !important; color: var(--accent) !important; }
+.tc-chip { background: var(--surface-2) !important; border: 1px solid var(--border); color: var(--ink-2) !important; border-radius: 999px !important; font-size: 11.5px; }
+.tc-stars { color: var(--warn) !important; }
+.tc-rating { color: var(--ink-2) !important; font-variant-numeric: tabular-nums; font-size: 13px; }
+.tc-rating b { color: var(--ink) !important; }
+.tc-rating small { color: var(--ink-3) !important; }
+.tc-title, .tc-card h5, .tc-card h4 { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; background: none !important; font-size: 17px; font-weight: 600; line-height: 1.35; }
+.tc-meta { color: var(--ink-3) !important; font-size: 12.5px; }
+.tc-cat, .tc-cat-sea, .tc-cat-adv, .tc-cat-cul, .tc-cat-wild, .tc-cat-city, .tc-cat-nat, .tc-cat-food { background: var(--surface-2) !important; color: var(--ink-2) !important; border: 1px solid var(--border) !important; border-radius: 6px !important; font-size: 11.5px; }
+.tc-free { color: var(--accent) !important; }
+.tc-price { color: var(--ink) !important; font-variant-numeric: tabular-nums; }
+.tc-price b, .tc-price strong { color: var(--ink) !important; }
+.tc-btn { background: var(--accent) !important; border: 1px solid var(--accent) !important; border-radius: 6px !important; color: #FFFFFF !important; font-weight: 600; box-shadow: none !important; }
+.tc-btn:hover { background: var(--accent-hover) !important; border-color: var(--accent-hover) !important; }
+
+/* About & fitur */
+.about-title-accent { color: var(--accent) !important; -webkit-text-fill-color: var(--accent) !important; }
+.about-points li { color: var(--ink-2); font-size: 14.5px; }
+.about-points .bi { color: var(--accent) !important; }
+.about-trust { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; }
+.about-trust-icon, .about-trust-green, .about-trust-red { background: var(--accent-soft) !important; color: var(--accent) !important; border-radius: 6px !important; }
+.about-trust-value { color: var(--ink) !important; font-variant-numeric: tabular-nums; font-weight: 700; }
+.about-trust-label, .about-trust-source, .about-trust-year { color: var(--ink-3) !important; }
+.about-feature { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; padding: 20px; box-shadow: none !important; }
+.about-feature-icon { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 6px; background: var(--accent-soft) !important; color: var(--accent) !important; font-size: 18px; }
+.about-feature-title { color: var(--ink) !important; font-size: 16px; font-weight: 600; }
+.about-feature-text { color: var(--ink-2) !important; font-size: 14px; }
+
+/* Ulasan */
+.hp-reviews { background: var(--surface-2) !important; }
+.hp-rv-stars { color: var(--warn) !important; }
+.hp-rv-score { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; }
+.hp-rv-score-num { color: var(--ink) !important; font-variant-numeric: tabular-nums; font-weight: 700; }
+.hp-rv-score-text, .hp-rv-sub { color: var(--ink-2) !important; }
+.hp-reviews .card { border: 1px solid var(--border) !important; border-radius: 8px !important; background: var(--surface) !important; box-shadow: none !important; }
+.hp-reviews .text-success, .hp-reviews .text-success .bi { color: var(--warn) !important; }
+
+/* App download: panel terang netral + border 1px */
+.app-promo { background: var(--surface-2) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; color: var(--ink); }
+.app-promo::before, .app-promo::after { display: none !important; }
+.app-lead strong { color: var(--ink); }
+.app-features li { color: var(--ink-2); font-size: 14.5px; }
+.app-feature-icon { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 6px; background: var(--surface) !important; border: 1px solid var(--border); color: var(--accent) !important; }
+.app-store-btn img { box-shadow: none !important; border-radius: 6px; }
+.app-stat-value { color: var(--ink) !important; font-variant-numeric: tabular-nums; font-weight: 700; }
+.app-stat-label { color: var(--ink-3) !important; font-size: 12.5px; }
+.app-stat-divider { background: var(--border) !important; }
+.app-phone { background: var(--ink) !important; border: 1px solid var(--ink) !important; box-shadow: none !important; border-radius: 24px !important; }
+.app-screen { background: var(--surface) !important; color: var(--ink); }
+.app-screen-head small, .app-screen-head strong { color: var(--ink) !important; }
+.app-screen-avatar { background: var(--accent-soft) !important; color: var(--accent) !important; }
+.app-screen-search { background: var(--surface-2) !important; color: var(--ink-3) !important; border: 1px solid var(--border); border-radius: 6px !important; }
+.app-screen-card { background: var(--accent) !important; color: #FFFFFF !important; border-radius: 8px !important; box-shadow: none !important; }
+.app-screen-card b, .app-screen-price, .app-screen-route, .app-screen-tag { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+.app-screen-tag { background: rgba(255,255,255,0.18) !important; border-radius: 999px !important; }
+.app-screen-mini { background: var(--surface-2) !important; color: var(--ink-2) !important; border: 1px solid var(--border); border-radius: 6px !important; }
+.app-screen-mini .bi { color: var(--ink-3) !important; }
+.app-screen-nav { background: var(--surface) !important; border-top: 1px solid var(--border); color: var(--ink-3) !important; }
+.app-screen-nav .active { color: var(--accent) !important; }
+.app-float { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; color: var(--ink-2) !important; box-shadow: none !important; font-size: 12.5px; }
+.app-float .text-warning, .app-float .text-warning .bi { color: var(--warn) !important; }
+.app-float-icon { color: var(--accent) !important; }
+
+/* Tips & inspirasi */
+.tip-card { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; overflow: hidden; }
+.tip-featured { position: relative; }
+.tip-featured-body { background: linear-gradient(180deg, rgba(22,22,26,0) 0%, rgba(22,22,26,0.82) 100%) !important; border-radius: 8px; }
+.tip-chip { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 999px !important; color: var(--ink-2) !important; font-size: 11.5px; font-weight: 500; box-shadow: none !important; }
+.tip-chip .bi { color: var(--ink-3) !important; }
+.tip-title { color: var(--ink) !important; -webkit-text-fill-color: var(--ink) !important; background: none !important; font-size: 18px; font-weight: 600; line-height: 1.35; }
+.tip-text { color: var(--ink-2) !important; font-size: 14px; }
+.tip-link { color: var(--accent) !important; font-size: 13.5px; font-weight: 600; text-decoration: none; }
+.tip-arrow { color: var(--accent) !important; }
+.tip-featured .tip-title, .tip-featured .tip-link { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF !important; }
+.tip-featured .tip-text { color: rgba(255,255,255,0.9) !important; -webkit-text-fill-color: rgba(255,255,255,0.9) !important; }
+.tip-featured .tip-arrow { color: #FFFFFF !important; }
+
+/* Newsletter: panel netral, tanpa gradient */
+.hp-news { background: var(--surface-2) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; overflow: hidden; }
+.hp-news::before, .hp-news::after, .hp-news-inner::before, .hp-news-inner::after { display: none !important; background: none !important; }
+.hp-news-inner { background: transparent !important; }
+.hp-stamp { border-color: var(--border-strong) !important; background: var(--surface) !important; border-radius: 8px !important; box-shadow: none !important; }
+.hp-stamp-face { color: var(--ink) !important; }
+.hp-stamp-face .bi { color: var(--accent) !important; }
+.hp-stamp-value, .hp-stamp-off { color: var(--ink) !important; font-variant-numeric: tabular-nums; }
+.hp-postmark { color: var(--ink-3) !important; opacity: 0.5; }
+.hp-news-title { font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; }
+.hp-news-field { display: flex; align-items: center; gap: 8px; background: var(--surface) !important; border: 1px solid var(--border-strong) !important; border-radius: 6px !important; padding: 4px 4px 4px 12px; box-shadow: none !important; }
+.hp-news-field:focus-within { border-color: var(--accent) !important; }
+.hp-news-icon { color: var(--ink-3) !important; }
+.hp-news-input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--ink); font-size: 14px; padding: 10px 0; outline: none; box-shadow: none !important; }
+.hp-news-input::placeholder { color: var(--ink-3); }
+.hp-news-btn { display: inline-flex; align-items: center; gap: 6px; padding: 10px 16px; border: 1px solid var(--accent); border-radius: 6px; background: var(--accent) !important; color: #FFFFFF !important; font-size: 14px; font-weight: 600; box-shadow: none !important; min-height: 44px; }
+.hp-news-btn:hover { background: var(--accent-hover) !important; border-color: var(--accent-hover) !important; }
+.hp-news-note { color: var(--ink-3) !important; font-size: 13px; }
+.hp-news-note .bi { color: var(--accent) !important; }
