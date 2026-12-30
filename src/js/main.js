@@ -452,36 +452,36 @@ document.addEventListener("DOMContentLoaded", () => {
     //    tampil walau CDN diblokir, termasuk gambar dinamis (grid JS) dan gambar
     //    di dalam tab Bootstrap yang tersembunyi saat halaman dimuat.
     // =========================================================================
-    const loadLazyImage = (img) => {
-        const dataSrc = img.getAttribute('data-src');
-        if (!dataSrc) return;
-        const dataSrcset = img.getAttribute('data-srcset');
-        if (dataSrcset) img.setAttribute('srcset', dataSrcset);
-        if (!img.getAttribute('loading')) {
-            img.setAttribute('loading', img.getAttribute('fetchpriority') === 'high' ? 'eager' : 'lazy');
-        }
-        if (img.getAttribute('src') !== dataSrc) img.setAttribute('src', dataSrc);
-        img.classList.remove('lazyload', 'lazyloading', 'lazy-effect');
-        img.classList.add('lazyloaded');
-    };
+    // const loadLazyImage = (img) => {
+    //     const dataSrc = img.getAttribute('data-src');
+    //     if (!dataSrc) return;
+    //     const dataSrcset = img.getAttribute('data-srcset');
+    //     if (dataSrcset) img.setAttribute('srcset', dataSrcset);
+    //     if (!img.getAttribute('loading')) {
+    //         img.setAttribute('loading', img.getAttribute('fetchpriority') === 'high' ? 'eager' : 'lazy');
+    //     }
+    //     if (img.getAttribute('src') !== dataSrc) img.setAttribute('src', dataSrc);
+    //     img.classList.remove('lazyload', 'lazyloading', 'lazy-effect');
+    //     img.classList.add('lazyloaded');
+    // };
 
-    const observeLazyFallback = (root) => {
-        if (!root) return;
-        const imgs = root.querySelectorAll ? root.querySelectorAll('img[data-src]') : [];
-        imgs.forEach(loadLazyImage);
-        if (root.matches && root.matches('img[data-src]')) loadLazyImage(root);
-    };
+    // const observeLazyFallback = (root) => {
+    //     if (!root) return;
+    //     const imgs = root.querySelectorAll ? root.querySelectorAll('img[data-src]') : [];
+    //     imgs.forEach(loadLazyImage);
+    //     if (root.matches && root.matches('img[data-src]')) loadLazyImage(root);
+    // };
 
-    observeLazyFallback(document);
+    // observeLazyFallback(document);
 
-    if ('MutationObserver' in window && document.body) {
-        new MutationObserver(mutations => {
-            mutations.forEach(mutation => {
-                mutation.addedNodes.forEach(node => {
-                    if (node.nodeType !== 1) return;
-                    observeLazyFallback(node);
-                });
-            });
-        }).observe(document.body, { childList: true, subtree: true });
-    }
+    // if ('MutationObserver' in window && document.body) {
+    //     new MutationObserver(mutations => {
+    //         mutations.forEach(mutation => {
+    //             mutation.addedNodes.forEach(node => {
+    //                 if (node.nodeType !== 1) return;
+    //                 observeLazyFallback(node);
+    //             });
+    //         });
+    //     }).observe(document.body, { childList: true, subtree: true });
+    // }
 });
