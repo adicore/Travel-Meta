@@ -360,3 +360,21 @@ a:hover, a:focus { color: var(--accent) !important; transform: none !important; 
   }
   .scroll-reveal { opacity: 1 !important; transform: none !important; }
 }
+
+/* 15. Hero & tombol cari halaman layanan (Batch 3: flights/hotels/car-rental/bike/taxi/tours/visa) */
+[class*="-hero-accent"] { color: #E4F0EC !important; -webkit-text-fill-color: #E4F0EC !important; }
+.search-action-btn {
+  background: var(--accent) !important;
+  border: 1px solid var(--accent) !important;
+  color: #FFFFFF !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  font-weight: 600;
+}
+.search-action-btn:hover, .search-action-btn:focus { background: var(--accent-hover) !important; border-color: var(--accent-hover) !important; }
+/* Lapisan dekoratif hero (pola/arc/speed-lines) dimatikan agar hero hanya foto/panel + scrim netral */
+.fl-hero-arc, .fl-hero-plane, .bk-hero-speed, .tr-hero-contour, .vs-hero-guilloche, .vs-guil, .tx-hero-watermark, .tx-checker-divider { display: none !important; }
+/* Flatpickr mengikuti token */
+.flatpickr-day.selected, .flatpickr-day.startRange, .flatpickr-day.endRange, .flatpickr-day.selected:hover, .flatpickr-day.startRange:hover, .flatpickr-day.endRange:hover { background: var(--accent) !important; border-color: var(--accent) !important; color: #FFFFFF !important; }
+.flatpickr-day.today { border-color: var(--accent) !important; }
+.flatpickr-calendar { border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; }

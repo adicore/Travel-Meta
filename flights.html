@@ -33,7 +33,7 @@
     <div class="site-topbar border-bottom py-2 small d-none d-lg-block">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="text-secondary d-flex align-items-center gap-1">
-                <span class="text-warning">★</span> 
+                <span class="text-warning"><i class="bi bi-star-fill"></i></span> 
                 <span class="fw-bold text-dark">4.9 Rated</span> by <strong class="text-dark">10,000+</strong> Travelers Worldwide.
             </div>
             <div class="d-flex align-items-center gap-3 text-secondary">
@@ -133,7 +133,7 @@
         <!-- Info Tambahan Mobile (Bagian Bawah Navbar Khusus Mobile) -->
         <div class="container site-mobile-bar d-lg-none mt-2 pt-3 border-top d-flex justify-content-between align-items-center flex-nowrap">
             <div class="text-secondary small d-flex align-items-start gap-1 flex-grow-1 pe-2">
-                <span class="text-warning fs-6 lh-1" style="margin-top: 1px;">★</span> 
+                <span class="text-warning fs-6 lh-1" style="margin-top: 1px;"><i class="bi bi-star-fill"></i></span> 
                 <span class="fw-medium text-dark lh-sm" style="font-size: 0.8rem;">
                     <span class="fw-bold">4.9 Rated</span> by <strong class="text-dark">10,000+</strong> Travelers.
                 </span>
@@ -147,15 +147,15 @@
     <div class="fl-hero position-relative pt-5 pb-5 mt-0 scroll-reveal" style="background: url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; min-height: 480px;">
         <div class="fl-hero-overlay position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, rgba(22,22,26,0.55), rgba(22,22,26,0.75));"></div>
         <span class="fl-hero-arc" aria-hidden="true"></span>
-        <i class="bi bi-airplane-fill fl-hero-plane" aria-hidden="true"></i>
+        <i class="bi bi-airplane fl-hero-plane" aria-hidden="true"></i>
         <div class="container position-relative z-2 pt-4 pb-5 text-center text-white">
-            <span class="fl-hero-badge mb-3"><i class="bi bi-airplane-fill"></i> Tiket Pesawat Spesial</span>
+            <span class="fl-hero-badge mb-3"><i class="bi bi-airplane"></i> Tiket Pesawat Spesial</span>
             <h1 class="display-4 fw-bold flight-hero-title fl-hero-title mb-3">Terbang Lebih Jauh, <span class="fl-hero-accent">Bayar Lebih Murah</span></h1>
             <p class="lead fl-hero-lead mb-4 mx-auto" style="max-width: 700px;">Bandingkan harga tiket penerbangan dari ratusan maskapai secara instan dan temukan penawaran terbaik untuk perjalanan Anda berikutnya.</p>
             <ul class="fl-hero-points list-unstyled mb-0">
                 <li><i class="bi bi-airplane-engines"></i> Ratusan maskapai</li>
-                <li><i class="bi bi-lightning-charge-fill"></i> Bandingkan secara instan</li>
-                <li><i class="bi bi-patch-check-fill"></i> Penawaran terbaik</li>
+                <li><i class="bi bi-lightning-charge"></i> Bandingkan secara instan</li>
+                <li><i class="bi bi-patch-check"></i> Penawaran terbaik</li>
             </ul>
         </div>
     </div>
@@ -167,7 +167,7 @@
                 
                 <!-- PILIHAN TIPE PENERBANGAN & KELAS KABIN -->
                 <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center mb-3 gap-3">
-                    <div class="overflow-hidden border border-light rounded-pill p-1 shadow-sm w-100 w-md-auto" style="max-width: 100%;">
+                    <div class="overflow-hidden border border-light rounded-pill p-1 w-100 w-md-auto" style="max-width: 100%;">
                         <div class="d-flex overflow-x-auto hide-scroll">
                             <ul class="nav nav-pills gap-1 small flex-nowrap" role="tablist">
                                 <li class="nav-item flex-fill">
@@ -185,14 +185,14 @@
                     
                     <!-- Dropdown Kelas Kabin -->
                     <div class="dropdown align-self-start align-self-md-auto w-100 w-md-auto">
-                        <button class="btn btn-light btn-sm custom-dropdown-toggle rounded-pill px-3 py-2 border text-primary fw-semibold shadow-sm d-flex align-items-center justify-content-between cabin-dropdown-mobile" type="button" data-bs-toggle="dropdown">
+                        <button class="btn btn-light btn-sm custom-dropdown-toggle px-3 py-2 border text-primary fw-semibold d-flex align-items-center justify-content-between cabin-dropdown-mobile" type="button" data-bs-toggle="dropdown">
                             <div class="d-flex align-items-center gap-2">
                                 <i class="bi bi-star-fill text-warning" style="font-size: 0.75rem;"></i>
                                 <span id="cabinClassDropdownBtn">Economy</span>
                             </div>
                             <i class="bi bi-chevron-down arrow-icon text-dark ms-2" style="font-size: 0.8rem; -webkit-text-stroke: 1px;"></i>
                         </button>
-                        <ul class="dropdown-menu dropdown-menu-end shadow-lg border-0 rounded-4 p-2 w-100">
+                        <ul class="dropdown-menu dropdown-menu-end border-0 p-2 w-100">
                             <li><a class="dropdown-item cabin-option rounded-3 py-2 text-dark" href="#" data-cabin="Economy">Economy</a></li>
                             <li><a class="dropdown-item cabin-option rounded-3 py-2 text-dark" href="#" data-cabin="Premium Economy">Premium Economy</a></li>
                             <li><a class="dropdown-item cabin-option rounded-3 py-2 text-dark" href="#" data-cabin="Business">Business</a></li>
@@ -204,7 +204,7 @@
                 <div class="tab-content">
                     <!-- KONTAINER UTAMA (ONE-WAY & ROUNDTRIP DIGABUNG) -->
                     <div class="tab-pane fade show active" id="flightMainContent">
-                        <form id="flightSearch" class="p-0" ction="/search">
+                        <form id="flightSearch" class="p-0" action="/search">
                         <div class="row g-2 align-items-center">
                             
                             <!-- Origin & Destination (Leaving From & Going To) -->
@@ -215,11 +215,11 @@
                                             <div class="text-muted small mb-1"><i class="bi bi-airplane-engines text-primary me-1"></i> Leaving From</div>
                                             <input type="text" id="flightOrigin" class="form-control form-control-sm border-0 p-0 fw-bold autocomplete-input shadow-none bg-transparent" placeholder="Detecting location..." name="origin_iata">
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle border shadow-sm d-flex align-items-center justify-content-center swap-inputs-btn flex-shrink-0" style="width: 32px; height: 32px;" type="button" title="Tukar">
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center swap-inputs-btn flex-shrink-0" style="width: 32px; height: 32px;" type="button" title="Tukar">
                                             <i class="bi bi-arrow-left-right text-secondary"></i>
                                         </button>
                                         <div class="flex-grow-1 position-relative ps-3 border-start">
-                                            <div class="text-muted small mb-1"><i class="bi bi-airplane-fill text-primary me-1"></i> Going To</div>
+                                            <div class="text-muted small mb-1"><i class="bi bi-airplane text-primary me-1"></i> Going To</div>
                                             <input type="text" id="flightDest" class="form-control form-control-sm border-0 p-0 fw-bold autocomplete-input shadow-none bg-transparent" placeholder="Destination" name="destination_iata">
                                         </div>
                                     </div>
@@ -249,7 +249,7 @@
                                         <div class="text-muted small mb-1"><i class="bi bi-person text-primary me-1"></i> Travelers</div>
                                         <div class="fw-bold small text-dark travelers-summary-text">1 Adult, 0 Child</div>
                                     </div>
-                                    <div class="dropdown-menu p-3 shadow-lg border-0 rounded-4 w-100" style="min-width: 280px;">
+                                    <div class="dropdown-menu p-3 border-0 w-100" style="min-width: 280px;">
                                         <div class="d-flex justify-content-between align-items-center mb-2">
                                             <span class="small">Dewasa (12+)</span>
                                             <div class="input-group input-group-sm w-50">
@@ -274,14 +274,14 @@
                                                 <button class="btn btn-outline-secondary increase-count" type="button" data-target="flightInfant">+</button>
                                             </div>
                                         </div>
-                                        <button class="btn btn-primary btn-sm w-100 apply-btn py-2 rounded-pill fw-bold" type="button">Terapkan</button>
+                                        <button class="btn btn-primary btn-sm w-100 apply-btn py-2 fw-bold" type="button">Terapkan</button>
                                     </div>
                                 </div>
                             </div>
 
                             <!-- Tombol Search (Tinggi diselaraskan) -->
                             <div class="col-lg-2 col-md-12">
-                                <button class="btn btn-primary w-100 rounded-3 fw-bold shadow-sm search-action-btn d-flex align-items-center justify-content-center" style="height: 58px;">Search</button>
+                                <button class="btn btn-primary w-100 rounded-3 fw-bold search-action-btn d-flex align-items-center justify-content-center" style="height: 58px;">Search</button>
                             </div>
 
                         </div>
@@ -289,7 +289,7 @@
                     </div>
                     <!-- FLIGHT MULTI CITY -->
 <div class="tab-pane fade" id="multiCity">
-    <form id="flightSearch" class="p-0" action="/search">
+    <form id="flightSearchMulti" class="p-0" action="/search">
     
         <!-- KONTAINER BARIS PENERBANGAN MULTI-CITY -->
         <div id="multiCityContainer">
@@ -303,7 +303,7 @@
                                 <input type="text" class="form-control form-control-sm border-0 p-0 fw-bold autocomplete-input shadow-none bg-transparent" placeholder="Penerbangan 1: Dari">
                             </div>
                             <div class="d-flex align-items-center flex-grow-1 position-relative ps-2 border-start">
-                                <i class="bi bi-airplane-fill text-primary me-2"></i>
+                                <i class="bi bi-airplane text-primary me-2"></i>
                                 <input type="text" class="form-control form-control-sm border-0 p-0 fw-bold autocomplete-input shadow-none bg-transparent" placeholder="Penerbangan 1: Ke">
                             </div>
                         </div>
@@ -328,7 +328,7 @@
             
             <!-- Bagian Kiri: Tombol Tambah Rute -->
             <div>
-                <button type="button" class="btn btn-sm btn-outline-primary rounded-pill px-3 py-2 fw-semibold" id="addFlightBtn">
+                <button type="button" class="btn btn-sm btn-outline-primary px-3 py-2 fw-semibold" id="addFlightBtn">
                     <i class="bi bi-plus me-1"></i> Tambah Rute
                 </button>
             </div>
@@ -338,12 +338,12 @@
                 
                 <!-- Dropdown Penumpang Multi-City -->
                 <div class="dropdown">
-                    <div class="search-box-item cursor-pointer py-2 px-4 border rounded-pill bg-white shadow-sm d-flex flex-column justify-content-center" style="height: 58px; min-width: 210px;" data-bs-toggle="dropdown" data-bs-auto-close="outside">
+                    <div class="search-box-item cursor-pointer py-2 px-4 border rounded-pill bg-white d-flex flex-column justify-content-center" style="height: 58px; min-width: 210px;" data-bs-toggle="dropdown" data-bs-auto-close="outside">
                         <div class="text-muted mb-0" style="font-size: 0.75rem;"><i class="bi bi-people text-primary me-1"></i> Multi-city Travelers</div>
                         <div class="fw-bold small text-dark mc-travelers-summary">1 Adult, 0 Child</div>
                     </div>
                     <!-- Ditambahkan dropdown-menu-end agar rapi di sisi kanan -->
-                    <div class="dropdown-menu dropdown-menu-end p-3 shadow-lg border-0 rounded-4 mt-2" style="min-width: 280px;">
+                    <div class="dropdown-menu dropdown-menu-end p-3 border-0 mt-2" style="min-width: 280px;">
                         <div class="d-flex justify-content-between align-items-center mb-2">
                             <span class="small">Dewasa (12+)</span>
                             <div class="input-group input-group-sm w-50">
@@ -368,12 +368,12 @@
                                 <button class="btn btn-outline-secondary increase-count" type="button" data-target="mcInfant">+</button>
                             </div>
                         </div>
-                        <button class="btn btn-primary btn-sm w-100 apply-btn py-2 rounded-pill fw-bold" type="button">Terapkan</button>
+                        <button class="btn btn-primary btn-sm w-100 apply-btn py-2 fw-bold" type="button">Terapkan</button>
                     </div>
                 </div>
 
                 <!-- Tombol Cari Penerbangan -->
-                <button class="btn btn-primary px-4 py-2 fw-bold search-action-btn rounded-pill shadow-sm" style="height: 58px;">
+                <button class="btn btn-primary px-4 py-2 fw-bold search-action-btn" style="height: 58px;">
                     Cari Penerbangan
                 </button>
                 
@@ -394,7 +394,7 @@
     <section id="offers" class="container py-5 mt-5 scroll-reveal">
         <div class="fl-off-head">
             <div class="fl-off-heading">
-                <span class="fl-off-icon"><i class="bi bi-tags-fill"></i></span>
+                <span class="fl-off-icon"><i class="bi bi-tags"></i></span>
                 <div>
                     <h2 class="fl-off-title">Discounts &amp; Offers</h2>
                     <p class="fl-off-sub">Manfaatkan kupon dan paket promo eksklusif untuk destinasi impian Anda.</p>
@@ -474,7 +474,7 @@
                         <div class="card border-0 overflow-hidden card-hover card-item fl-offer">
                             <div class="fl-offer-photo">
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1517760444937-f6397edcbbcd?auto=format&fit=crop&w=600&q=80" class="card-img lazyload lazy-effect w-100 h-100" style="object-fit: cover;" alt="Summer Vacation" fetchpriority="low">
-                                <span class="fl-offer-chip"><i class="bi bi-sun-fill"></i> VACATION mode</span>
+                                <span class="fl-offer-chip"><i class="bi bi-sun"></i> VACATION mode</span>
                                 <div class="fl-offer-badge"><small>mulai</small><b>$199</b><small>/only</small></div>
                             </div>
                             <div class="fl-offer-body">
@@ -596,7 +596,7 @@
                     </div>
                 </div>
 
-                <a href="#" class="btn btn-primary rounded-pill px-5 py-3 fw-bold shadow text-decoration-none">Discover More <i class="bi bi-arrow-right ms-1"></i></a>
+                <a href="#" class="btn btn-primary px-5 py-3 fw-bold text-decoration-none">Discover More <i class="bi bi-arrow-right ms-1"></i></a>
             </div>
         </div>
     </section>
@@ -642,28 +642,28 @@
         <div class="container py-4">
             <div class="row align-items-center mb-5 fl-rev-head text-center">
                 <div class="col-12">
-                    <span class="fl-pill"><i class="bi bi-chat-quote-fill"></i> Customer experience at TravelMeta</span>
+                    <span class="fl-pill"><i class="bi bi-chat-quote"></i> Customer experience at TravelMeta</span>
                     <h2 class="display-5 fl-rev-title mb-3">What’s the People Say</h2>
                     <div class="d-flex align-items-center justify-content-center gap-3 flex-wrap">
                         <div class="d-flex align-items-center">
-                            <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 40px; height: 40px; border: 2px solid #fff;">
+                            <div class="image-shimmer-effect rounded-circle" style="width: 40px; height: 40px; border: 2px solid #fff;">
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="User" fetchpriority="low">
                             </div>
-                            <div class="image-shimmer-effect rounded-circle shadow-sm ms-n3" style="width: 40px; height: 40px; border: 2px solid #fff;">
+                            <div class="image-shimmer-effect rounded-circle ms-n3" style="width: 40px; height: 40px; border: 2px solid #fff;">
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="User" fetchpriority="low">
                             </div>
-                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold ms-n3 small border border-white border-2 shadow-sm" style="width: 40px; height: 40px;">+</div>
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold ms-n3 small border border-white border-2" style="width: 40px; height: 40px;">+</div>
                         </div>
                         <span class="fl-rev-sub fw-semibold small">10,000+ trusted travelers to join TravelMeta community.</span>
                     </div>
                 </div>
                 <div class="col-12 mt-4 d-flex justify-content-center gap-3 align-items-center">
                     <div class="footer-badge-green p-1">
-                        <i class="bi bi-award-fill fs-6 mb-0 text-white"></i>
+                        <i class="bi bi-award fs-6 mb-0 text-white"></i>
                         <span style="font-size: 0.5rem;">Tripadvisor 2026</span>
                     </div>
                     <div class="footer-badge-red p-1">
-                        <i class="bi bi-trophy-fill fs-6 mb-0 text-white"></i>
+                        <i class="bi bi-trophy fs-6 mb-0 text-white"></i>
                         <span style="font-size: 0.5rem;">Traveler 2025</span>
                     </div>
                 </div>
@@ -674,13 +674,13 @@
                     <div class="vc-track">
                         
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Perfect Itinerary!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -688,7 +688,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="Anderson" fetchpriority="low">
                                     </div>
                                     <div>
@@ -700,13 +700,13 @@
                         </div>
 
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Great Visitors Venue!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -714,7 +714,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="James Bonde" fetchpriority="low">
                                     </div>
                                     <div>
@@ -726,13 +726,13 @@
                         </div>
 
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Fantastic Service!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -740,7 +740,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="Amber Lashleye" fetchpriority="low">
                                     </div>
                                     <div>
@@ -764,9 +764,9 @@
             </div>
 
             <div class="d-flex justify-content-center align-items-center flex-wrap gap-3 mt-4 pt-2">
-                <div class="fl-rev-summary d-flex align-items-center gap-2 text-dark small fw-bold bg-white px-4 py-2 rounded-pill shadow-sm">
+                <div class="fl-rev-summary d-flex align-items-center gap-2 text-dark small fw-bold bg-white px-4 py-2 rounded-pill">
                     <i class="bi bi-tripadvisor text-success fs-5"></i>
-                    <span class="text-success">★★★★★</span>
+                    <span class="text-success"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></span>
                     <span>4.8 rated 10,000 real traveler at TravelMeta.</span>
                 </div>
             </div>
@@ -779,15 +779,15 @@
         <div class="app-promo position-relative overflow-hidden">
             <div class="row align-items-center g-4 position-relative" style="z-index: 2;">
                 <div class="col-lg-7">
-                    <span class="app-kicker mb-3"><i class="bi bi-phone-fill"></i> Aplikasi Mobile Terbaik</span>
+                    <span class="app-kicker mb-3"><i class="bi bi-phone"></i> Aplikasi Mobile Terbaik</span>
                     <h2 class="app-title mb-3">Download Mobile App</h2>
                     <p class="app-lead mb-4">
                         Our community users and app download almost <strong>2M+</strong> in world-wide.
                     </p>
 
                     <ul class="app-features list-unstyled mb-4">
-                        <li><span class="app-feature-icon"><i class="bi bi-lightning-charge-fill"></i></span> Pesan tiket &amp; hotel hanya dalam hitungan detik</li>
-                        <li><span class="app-feature-icon"><i class="bi bi-bell-fill"></i></span> Notifikasi harga turun &amp; promo eksklusif</li>
+                        <li><span class="app-feature-icon"><i class="bi bi-lightning-charge"></i></span> Pesan tiket &amp; hotel hanya dalam hitungan detik</li>
+                        <li><span class="app-feature-icon"><i class="bi bi-bell"></i></span> Notifikasi harga turun &amp; promo eksklusif</li>
                         <li><span class="app-feature-icon"><i class="bi bi-shield-check"></i></span> Pembayaran aman &amp; e-ticket selalu di genggaman</li>
                     </ul>
 
@@ -823,7 +823,7 @@
                                         <small>Halo, Traveler</small>
                                         <strong>Mau ke mana hari ini?</strong>
                                     </div>
-                                    <span class="app-screen-avatar"><i class="bi bi-person-fill"></i></span>
+                                    <span class="app-screen-avatar"><i class="bi bi-person"></i></span>
                                 </div>
                                 <div class="app-screen-search"><i class="bi bi-search"></i> Cari destinasi, hotel, tiket</div>
                                 <div class="app-screen-card">
@@ -837,7 +837,7 @@
                                     <div class="app-screen-mini"><i class="bi bi-car-front"></i><span>Mobil</span></div>
                                 </div>
                                 <div class="app-screen-nav">
-                                    <i class="bi bi-house-door-fill active"></i><i class="bi bi-heart"></i><i class="bi bi-ticket-perforated"></i><i class="bi bi-person"></i>
+                                    <i class="bi bi-house-door active"></i><i class="bi bi-heart"></i><i class="bi bi-ticket-perforated"></i><i class="bi bi-person"></i>
                                 </div>
                             </div>
                         </div>
@@ -845,7 +845,7 @@
                             <span class="text-warning"><i class="bi bi-star-fill"></i> 4.9</span> Average rating
                         </div>
                         <div class="app-float app-float-bottom">
-                            <span class="app-float-icon"><i class="bi bi-people-fill"></i></span> 2M active users.
+                            <span class="app-float-icon"><i class="bi bi-people"></i></span> 2M active users.
                         </div>
                     </div>
                 </div>
@@ -856,7 +856,7 @@
     <!-- 12. SECTION: TRAVEL TIPS & INSPIRATIONS -->
     <section class="container py-5 my-3 scroll-reveal">
         <div class="fl-tips-head text-center mb-5">
-            <span class="fl-pill"><i class="bi bi-compass-fill"></i> Edukasi &amp; Wawasan</span>
+            <span class="fl-pill"><i class="bi bi-compass"></i> Edukasi &amp; Wawasan</span>
             <h2 class="fl-tips-title">Travel Tips &amp; Inspirations.</h2>
             <span class="fl-tips-rule"></span>
         </div>
@@ -866,7 +866,7 @@
                 <article class="fl-tip">
                     <div class="fl-tip-media"><div class="image-shimmer-effect"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80" width="600" height="500" class="lazyload lazy-effect" alt="Maldives Beach" fetchpriority="low"></div></div>
                     <div class="fl-tip-panel">
-                        <span class="fl-tip-place"><i class="bi bi-geo-alt-fill"></i> Maldives Beach</span>
+                        <span class="fl-tip-place"><i class="bi bi-geo-alt"></i> Maldives Beach</span>
                         <h4 class="fl-tip-title">Best Time to Visit the Maldives for a Perfect Beach Escape.</h4>
                         <p class="fl-tip-text">The Maldives is a dream destination known for its crystal-clear lagoons and luxury overwater villas.</p>
                         <a href="#" class="fl-tip-link">Read More <i class="bi bi-arrow-right"></i></a>
@@ -877,7 +877,7 @@
                 <article class="fl-tip">
                     <div class="fl-tip-media"><div class="image-shimmer-effect"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=600&q=80" width="600" height="500" class="lazyload lazy-effect" alt="South Africa" fetchpriority="low"></div></div>
                     <div class="fl-tip-panel">
-                        <span class="fl-tip-place"><i class="bi bi-geo-alt-fill"></i> South Africa</span>
+                        <span class="fl-tip-place"><i class="bi bi-geo-alt"></i> South Africa</span>
                         <h4 class="fl-tip-title">What to Expect on Your First Wildlife Adventure Africa Safari.</h4>
                         <p class="fl-tip-text">An African safari is one of the most exciting travel experiences in the world. Visitors can witness the Big Five wildlife.</p>
                         <a href="#" class="fl-tip-link">Read More <i class="bi bi-arrow-right"></i></a>
@@ -888,7 +888,7 @@
                 <article class="fl-tip">
                     <div class="fl-tip-media"><div class="image-shimmer-effect"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1527668752550-956627f04c6d?auto=format&fit=crop&w=600&q=80" width="600" height="500" class="lazyload lazy-effect" alt="Switzerland" fetchpriority="low"></div></div>
                     <div class="fl-tip-panel">
-                        <span class="fl-tip-place"><i class="bi bi-geo-alt-fill"></i> Switzerland</span>
+                        <span class="fl-tip-place"><i class="bi bi-geo-alt"></i> Switzerland</span>
                         <h4 class="fl-tip-title">Top Places to Visit in Switzerland for Nature Lovers.</h4>
                         <p class="fl-tip-text">Switzerland is famous for its snow-capped Alps, charming villages, and scenic train journeys.</p>
                         <a href="#" class="fl-tip-link">Read More <i class="bi bi-arrow-right"></i></a>
@@ -906,10 +906,10 @@
     <section class="container py-4 my-4 scroll-reveal">
         <div class="fl-news">
             <span class="fl-news-path" aria-hidden="true"></span>
-            <i class="bi bi-send-fill fl-news-plane" aria-hidden="true"></i>
+            <i class="bi bi-send fl-news-plane" aria-hidden="true"></i>
             <div class="row align-items-center g-4 g-lg-5 position-relative" style="z-index: 2;">
                 <div class="col-lg-6">
-                    <span class="fl-news-chip mb-3"><i class="bi bi-ticket-perforated-fill"></i> Diskon 10% semua paket</span>
+                    <span class="fl-news-chip mb-3"><i class="bi bi-ticket-perforated"></i> Diskon 10% semua paket</span>
                     <h2 class="fl-news-title mb-0">Subscribe our newsletter to discount 10% all package.</h2>
                 </div>
                 <div class="col-lg-6">
@@ -917,7 +917,7 @@
                         <div class="fl-news-field">
                             <i class="bi bi-envelope fl-news-icon"></i>
                             <input type="email" class="fl-news-input" placeholder="Enter your email address" required>
-                            <button class="fl-news-btn" type="submit"><span class="d-none d-sm-inline">Subscribe</span> <i class="bi bi-send-fill"></i></button>
+                            <button class="fl-news-btn" type="submit"><span class="d-none d-sm-inline">Subscribe</span> <i class="bi bi-send"></i></button>
                         </div>
                     </form>
                     <div class="fl-news-note">

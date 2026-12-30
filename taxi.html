@@ -32,7 +32,7 @@
     <div class="site-topbar border-bottom py-2 small d-none d-lg-block">
         <div class="container d-flex justify-content-between align-items-center">
             <div class="text-secondary d-flex align-items-center gap-1">
-                <span class="text-warning">★</span> 
+                <span class="text-warning"><i class="bi bi-star-fill"></i></span> 
                 <span class="fw-bold text-dark">4.9 Rated</span> by <strong class="text-dark">10,000+</strong> Travelers Worldwide.
             </div>
             <div class="d-flex align-items-center gap-3 text-secondary">
@@ -132,7 +132,7 @@
         <!-- Info Tambahan Mobile (Bagian Bawah Navbar Khusus Mobile) -->
         <div class="container site-mobile-bar d-lg-none mt-2 pt-3 border-top d-flex justify-content-between align-items-center flex-nowrap">
             <div class="text-secondary small d-flex align-items-start gap-1 flex-grow-1 pe-2">
-                <span class="text-warning fs-6 lh-1" style="margin-top: 1px;">★</span> 
+                <span class="text-warning fs-6 lh-1" style="margin-top: 1px;"><i class="bi bi-star-fill"></i></span> 
                 <span class="fw-medium text-dark lh-sm" style="font-size: 0.8rem;">
                     <span class="fw-bold">4.9 Rated</span> by <strong class="text-dark">10,000+</strong> Travelers.
                 </span>
@@ -146,14 +146,14 @@
     <div class="tx-hero position-relative d-flex align-items-center mt-0" style="background: url('https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; min-height: 650px;">
         <!-- Overlay Gradient Gelap -->
         <div class="tx-hero-overlay position-absolute top-0 start-0 w-100 h-100" style="background: linear-gradient(180deg, rgba(22,22,26,0.55), rgba(22,22,26,0.75));"></div>
-        <i class="bi bi-taxi-front-fill tx-hero-watermark" aria-hidden="true"></i>
+        <i class="bi bi-taxi-front tx-hero-watermark" aria-hidden="true"></i>
         
         <div class="container position-relative z-2 py-5">
             <div class="row align-items-center justify-content-between g-5">
                 
                 <!-- KIRI: Teks Hero -->
                 <div class="col-lg-5 text-white text-center text-lg-start">
-                    <span class="tx-hero-badge mb-3"><i class="bi bi-lightning-charge-fill"></i> Instan &amp; Tepat Waktu</span>
+                    <span class="tx-hero-badge mb-3"><i class="bi bi-lightning-charge"></i> Instan &amp; Tepat Waktu</span>
                     <h1 class="display-4 fw-bold tx-hero-title mb-3">Antar Jemput Bandara &amp; <span class="tx-hero-accent">Taksi Eksekutif</span></h1>
                     <p class="lead tx-hero-lead mb-4">Nikmati perjalanan mulus tanpa hambatan dengan supir profesional yang siap menjemput Anda tepat waktu.</p>
                     <ul class="tx-hero-points list-unstyled mb-0">
@@ -165,20 +165,20 @@
 
                 <!-- KANAN: Kotak Search Taxi -->
                 <div class="col-lg-6">
-                    <div class="card border-0 p-4 bg-white shadow-lg rounded-4">
-                        <h5 class="fw-bold text-dark mb-4"><i class="bi bi-taxi-front-fill text-primary me-2"></i>Pesan Taksi / Transfer</h5>
+                    <div class="card border-0 p-4 bg-white">
+                        <h5 class="fw-bold text-dark mb-4"><i class="bi bi-taxi-front text-primary me-2"></i>Pesan Taksi / Transfer</h5>
                         <form id="taxiSearchForm" action="/search-taxi">
     
     <!-- Area Input Lokasi (Dengan Tombol Swap) -->
     <div class="position-relative mb-3 search-box-group">
         <!-- Pick-up Location -->
         <div class="search-box-item px-3 py-2 rounded-3 border bg-white mb-2">
-            <div class="text-muted small mb-1"><i class="bi bi-geo-alt-fill text-primary me-1"></i> Lokasi Penjemputan</div>
+            <div class="text-muted small mb-1"><i class="bi bi-geo-alt text-primary me-1"></i> Lokasi Penjemputan</div>
             <input type="text" id="taxiPickup" class="form-control form-control-sm border-0 p-0 fw-bold shadow-none bg-transparent fs-6 autocomplete-input" placeholder="Bandara, Hotel, atau Kota" required autocomplete="off">
         </div>
         
         <!-- Swap Button -->
-        <button type="button" class="btn btn-white shadow-sm border rounded-circle position-absolute swap-inputs-btn" style="right: 20px; top: 50%; transform: translateY(-50%); z-index: 10; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;" title="Tukar Lokasi">
+        <button type="button" class="btn btn-white border rounded-circle position-absolute swap-inputs-btn" style="right: 20px; top: 50%; transform: translateY(-50%); z-index: 10; width: 36px; height: 36px; display: flex; align-items: center; justify-content: center;" title="Tukar Lokasi">
             <i class="bi bi-arrow-down-up text-primary fw-bold"></i>
         </button>
 
@@ -212,7 +212,7 @@
                 <div class="text-muted small mb-1"><i class="bi bi-people text-primary me-1"></i> Penumpang & Bagasi</div>
                 <div class="fw-bold small text-dark" id="taxiSummaryText">1 Penumpang, 1 Koper</div>
             </div>
-            <div class="dropdown-menu p-3 shadow-lg border-0 rounded-4 w-100">
+            <div class="dropdown-menu p-3 border-0 w-100">
                 <div class="d-flex justify-content-between align-items-center mb-3">
                     <span class="small fw-semibold">Penumpang</span>
                     <div class="input-group input-group-sm w-50">
@@ -229,13 +229,13 @@
                         <button class="btn btn-outline-secondary increase-count" type="button" data-target="taxiLuggage">+</button>
                     </div>
                 </div>
-                <button class="btn btn-primary btn-sm w-100 apply-btn py-2 rounded-pill fw-bold" type="button">Terapkan</button>
+                <button class="btn btn-primary btn-sm w-100 apply-btn py-2 fw-bold" type="button">Terapkan</button>
             </div>
         </div>
     </div>
 
     <!-- TOMBOL PENCARIAN -->
-    <button type="submit" class="btn btn-primary btn-lg py-3 w-100 fw-bold rounded-pill shadow-sm">
+    <button type="submit" class="btn btn-primary btn-lg py-3 w-100 fw-bold">
         Cari Taksi <i class="bi bi-arrow-right ms-2"></i>
     </button>
 
@@ -293,7 +293,7 @@
     <section id="about" class="container py-5 my-4 scroll-reveal">
         <div class="tx-about">
             <div class="tx-about-text">
-                <span class="tx-tag mb-3"><i class="bi bi-taxi-front-fill"></i> We're #01 travel agency in globally</span>
+                <span class="tx-tag mb-3"><i class="bi bi-taxi-front"></i> We're #01 travel agency in globally</span>
                 <h2 class="tx-about-title mb-4">Explore the World With Confidence.</h2>
                 <p class="tx-about-p mb-3">
                     Travel is more than visiting places - it's about discovering cultures, creating memories, and experiencing the world in a way that stays with you forever. Our travel agency is dedicated to designing seamless and inspiring journeys for explorers who want more than just a typical vacation.
@@ -362,17 +362,17 @@
         <div class="container py-4">
             <div class="row align-items-center mb-5">
                 <div class="col-lg-6">
-                    <span class="tx-rv-kicker mb-3"><i class="bi bi-chat-quote-fill"></i> Customer experience at TravelMeta</span>
+                    <span class="tx-rv-kicker mb-3"><i class="bi bi-chat-quote"></i> Customer experience at TravelMeta</span>
                     <h2 class="display-5 tx-rv-title mb-3">What’s the People Say</h2>
                     <div class="d-flex align-items-center gap-3 flex-wrap">
                         <div class="d-flex align-items-center">
-                            <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 40px; height: 40px; border: 2px solid #fff;">
+                            <div class="image-shimmer-effect rounded-circle" style="width: 40px; height: 40px; border: 2px solid #fff;">
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="User" fetchpriority="low">
                             </div>
-                            <div class="image-shimmer-effect rounded-circle shadow-sm ms-n3" style="width: 40px; height: 40px; border: 2px solid #fff;">
+                            <div class="image-shimmer-effect rounded-circle ms-n3" style="width: 40px; height: 40px; border: 2px solid #fff;">
                                 <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="User" fetchpriority="low">
                             </div>
-                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold ms-n3 small border border-white border-2 shadow-sm" style="width: 40px; height: 40px;">+</div>
+                            <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center fw-bold ms-n3 small border border-white border-2" style="width: 40px; height: 40px;">+</div>
                         </div>
                         <span class="tx-rv-sub fw-semibold small">10,000+ trusted travelers to join TravelMeta community.</span>
                     </div>
@@ -382,17 +382,17 @@
                         <div class="tx-rv-meter">
                             <span class="tx-rv-led">4.8</span>
                             <div>
-                                <div class="tx-rv-stars">★★★★★</div>
+                                <div class="tx-rv-stars"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i></div>
                                 <div class="tx-rv-meter-text"><i class="bi bi-tripadvisor"></i> rated 10,000 real traveler at TravelMeta.</div>
                             </div>
                         </div>
                         <div class="tx-rv-badges">
                             <div class="footer-badge-green p-1">
-                                <i class="bi bi-award-fill fs-6 mb-0 text-white"></i>
+                                <i class="bi bi-award fs-6 mb-0 text-white"></i>
                                 <span style="font-size: 0.5rem;">Tripadvisor 2026</span>
                             </div>
                             <div class="footer-badge-red p-1">
-                                <i class="bi bi-trophy-fill fs-6 mb-0 text-white"></i>
+                                <i class="bi bi-trophy fs-6 mb-0 text-white"></i>
                                 <span style="font-size: 0.5rem;">Traveler 2025</span>
                             </div>
                         </div>
@@ -405,13 +405,13 @@
                     <div class="vc-track">
                         
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Perfect Itinerary!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -419,7 +419,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="Anderson" fetchpriority="low">
                                     </div>
                                     <div>
@@ -431,13 +431,13 @@
                         </div>
 
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Great Visitors Venue!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -445,7 +445,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="James Bonde" fetchpriority="low">
                                     </div>
                                     <div>
@@ -457,13 +457,13 @@
                         </div>
 
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Fantastic Service!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -471,7 +471,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="Amber Lashleye" fetchpriority="low">
                                     </div>
                                     <div>
@@ -483,13 +483,13 @@
                         </div>
 
                         <div class="vc-item">
-                            <div class="card border-0 rounded-4 p-4 shadow-sm card-hover d-flex flex-column justify-content-between card-item" style="height: 310px; background-color: #ffffff;">
+                            <div class="card border-0 p-4 card-hover d-flex flex-column justify-content-between card-item" style="height: 310px;">
                                 <div>
                                     <div class="d-flex justify-content-between align-items-center mb-3">
                                         <div class="text-success fs-5">
                                             <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
                                         </div>
-                                        <button class="btn btn-light btn-sm rounded-circle shadow-sm border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play-fill fs-5 ps-1"></i></button>
+                                        <button class="btn btn-light btn-sm rounded-circle border d-flex align-items-center justify-content-center text-primary" style="width: 36px; height: 36px;"><i class="bi bi-play fs-5 ps-1"></i></button>
                                     </div>
                                     <h5 class="fw-bold text-dark mb-2">Unforgettable Experience!</h5>
                                     <p class="text-secondary small lh-base mb-0">
@@ -497,7 +497,7 @@
                                     </p>
                                 </div>
                                 <div class="d-flex align-items-center gap-3 pt-3 border-top">
-                                    <div class="image-shimmer-effect rounded-circle shadow-sm" style="width: 45px; height: 45px;">
+                                    <div class="image-shimmer-effect rounded-circle" style="width: 45px; height: 45px;">
                                         <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=80" width="100" height="100" class="rounded-circle lazyload lazy-effect" alt="Michael Smith" fetchpriority="low">
                                     </div>
                                     <div>
@@ -528,14 +528,14 @@
         <div class="tx-app">
             <div class="row align-items-center g-4 position-relative" style="z-index: 2;">
                 <div class="col-lg-7">
-                    <span class="tx-app-tag mb-3"><i class="bi bi-phone-fill"></i> Aplikasi Mobile Terbaik</span>
+                    <span class="tx-app-tag mb-3"><i class="bi bi-phone"></i> Aplikasi Mobile Terbaik</span>
                     <h2 class="tx-app-title mb-3">Download Mobile App</h2>
                     <p class="tx-app-text mb-4">
                         Our community users and app download almost <strong>2M+</strong> in world-wide.
                     </p>
                     <ul class="tx-app-list list-unstyled mb-4">
-                        <li><i class="bi bi-geo-alt-fill"></i> Pesan taksi &amp; transfer bandara dalam hitungan detik</li>
-                        <li><i class="bi bi-bell-fill"></i> Notifikasi saat supir dalam perjalanan menjemput</li>
+                        <li><i class="bi bi-geo-alt"></i> Pesan taksi &amp; transfer bandara dalam hitungan detik</li>
+                        <li><i class="bi bi-bell"></i> Notifikasi saat supir dalam perjalanan menjemput</li>
                         <li><i class="bi bi-shield-check"></i> Tarif tetap &amp; pembayaran aman di genggaman</li>
                     </ul>
                     <div class="d-flex align-items-center gap-3 mb-4 flex-wrap">
@@ -546,7 +546,7 @@
                             <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" width="155" height="46" class="lazyload lazy-effect" alt="Google Play" fetchpriority="low">
                         </a>
                     </div>
-                    <div class="tx-app-review"><span class="tx-app-score">★ 4.9</span><span>12,300+ verified review TravelMeta app</span></div>
+                    <div class="tx-app-review"><span class="tx-app-score"><i class="bi bi-star-fill"></i> 4.9</span><span>12,300+ verified review TravelMeta app</span></div>
                 </div>
                 <div class="col-lg-5 d-none d-lg-block">
                     <div class="tx-ride-stage">
@@ -555,16 +555,16 @@
                             <div class="tx-ride-route">
                                 <div class="tx-ride-stop"><span class="tx-ride-dot"></span><div><small>Jemput</small><b>Bandara Internasional</b></div></div>
                                 <span class="tx-ride-line"></span>
-                                <div class="tx-ride-stop"><span class="tx-ride-pin"><i class="bi bi-geo-alt-fill"></i></span><div><small>Tujuan</small><b>Hotel Pilihan Anda</b></div></div>
+                                <div class="tx-ride-stop"><span class="tx-ride-pin"><i class="bi bi-geo-alt"></i></span><div><small>Tujuan</small><b>Hotel Pilihan Anda</b></div></div>
                             </div>
                             <div class="tx-ride-driver">
-                                <span class="tx-ride-avatar"><i class="bi bi-person-fill"></i></span>
+                                <span class="tx-ride-avatar"><i class="bi bi-person"></i></span>
                                 <div><b>Driver Profesional</b><small>Meet &amp; Greet • Harga Tetap</small></div>
                                 <span class="tx-ride-eta">3 mnt</span>
                             </div>
                         </div>
                         <span class="tx-app-chip tx-app-chip-top"><span class="text-warning"><i class="bi bi-star-fill"></i> 4.9</span> Average rating</span>
-                        <span class="tx-app-chip tx-app-chip-bottom"><span class="tx-app-chip-icon"><i class="bi bi-people-fill"></i></span> 2M active users.</span>
+                        <span class="tx-app-chip tx-app-chip-bottom"><span class="tx-app-chip-icon"><i class="bi bi-people"></i></span> 2M active users.</span>
                     </div>
                 </div>
             </div>
@@ -575,7 +575,7 @@
     <section class="container py-4 my-4 scroll-reveal">
         <div class="tx-news">
             <span class="tx-news-strip tx-news-strip-top" aria-hidden="true"></span>
-            <span class="tx-news-sign" aria-hidden="true"><i class="bi bi-taxi-front-fill"></i> 10% OFF</span>
+            <span class="tx-news-sign" aria-hidden="true"><i class="bi bi-taxi-front"></i> 10% OFF</span>
             <div class="row align-items-center g-4 g-lg-5 tx-news-body">
                 <div class="col-lg-6">
                     <h2 class="tx-news-title mb-0">Subscribe our newsletter to discount 10% all package.</h2>
@@ -583,9 +583,9 @@
                 <div class="col-lg-6">
                     <form id="subscribeForm" class="position-relative mb-3">
                         <div class="tx-news-field">
-                            <i class="bi bi-envelope-fill tx-news-icon"></i>
+                            <i class="bi bi-envelope tx-news-icon"></i>
                             <input type="email" class="tx-news-input" placeholder="Enter your email address" required>
-                            <button class="tx-news-btn" type="submit"><span class="d-none d-sm-inline">Subscribe</span> <i class="bi bi-send-fill"></i></button>
+                            <button class="tx-news-btn" type="submit"><span class="d-none d-sm-inline">Subscribe</span> <i class="bi bi-send"></i></button>
                         </div>
                     </form>
                     <div class="tx-news-note">
