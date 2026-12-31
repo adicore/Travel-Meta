@@ -109,7 +109,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <div class="col-md-4">
                         <div class="card border-0 shadow-sm rounded-4 overflow-hidden card-hover bg-white">
                             <div class="image-shimmer-effect" style="height: 200px;">
-                                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="${item.imgUrl}" width="600" height="280" class="lazyload lazy-effect" alt="${item.name}" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'" fetchpriority="low">
+                                <img src="${item.imgUrl}" width="600" height="280" class="lazyloaded" alt="${item.name}" loading="lazy" decoding="async" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'">
                             </div>
                             <div class="card-body p-4">
                                 <span class="badge bg-primary bg-opacity-10 text-primary mb-2 px-3 py-1 rounded-pill fw-semibold"><i class="bi bi-calendar3 me-1"></i> ${item.datesText}</span>

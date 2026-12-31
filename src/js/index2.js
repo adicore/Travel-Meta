@@ -108,7 +108,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     <div class="col-lg-4 col-md-6">
                         <div class="flight-deal-card card border-0 shadow-sm rounded-4 overflow-hidden card-hover bg-white h-100">
                             <div class="image-shimmer-effect position-relative" style="height: 190px;">
-                                <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="${item.imgUrl}" width="600" height="280" class="lazyload lazy-effect" alt="${item.name}" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'" fetchpriority="low">
+                                <img src="${item.imgUrl}" width="600" height="280" class="lazyloaded" alt="${item.name}" loading="lazy" decoding="async" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'">
                                 <span class="flight-date-chip"><i class="bi bi-calendar3"></i> ${item.datesText}</span>
                             </div>
                             <div class="card-body p-4 d-flex flex-column">

@@ -133,7 +133,7 @@ document.addEventListener("DOMContentLoaded", () => {
                         <div class="fl-ticket">
                             <div class="fl-ticket-photo">
                                 <div class="image-shimmer-effect">
-                                    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="${item.imgUrl}" width="600" height="280" class="lazyload lazy-effect" alt="${item.name}" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'" fetchpriority="low">
+                                    <img src="${item.imgUrl}" width="600" height="280" class="lazyloaded" alt="${item.name}" loading="lazy" decoding="async" onerror="this.src='https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&q=80'">
                                 </div>
                                 <span class="fl-ticket-photo-label">${item.name}</span>
                             </div>
