@@ -61,7 +61,6 @@
 .tx-about-photo .image-shimmer-effect { position: absolute; inset: 0; width: 100%; height: 100% }
 .tx-about-photo img { width: 100%; height: 100%; object-fit: cover; display: block }
 .tx-about-photo { clip-path: polygon(16% 0, 100% 0, 100% 100%, 0 100%) }
-.tx-about-photo::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: var(--surface-2) }
 .tx-about-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0; max-width: 460px; border: 1px solid rgba(255,255,255,.2); border-radius: 8px; background: rgba(255,255,255,.06) }
 .tx-stat { padding: 16px 20px }
 .tx-stat + .tx-stat { border-left: 1px dashed rgba(255,255,255,.3) }

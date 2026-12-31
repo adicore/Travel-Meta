@@ -25,7 +25,6 @@
 .cr-about-photo { grid-column: 5 / 13; grid-row: 1; position: relative; height: 560px; border-radius: 8px; overflow: hidden; background: var(--surface-2) }
 .cr-about-photo .image-shimmer-effect { position: absolute; inset: 0; width: 100%; height: 100% }
 .cr-about-photo img { width: 100%; height: 100%; object-fit: cover; display: block }
-.cr-about-photo::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: var(--surface-2) }
 .cr-about-card { grid-column: 1 / 8; grid-row: 1; position: relative; z-index: 3; padding: clamp(1.75rem, 3.5vw, 3rem); background: var(--surface); border: 1px solid var(--border); border-radius: 8px }
 .cr-about-title { font-size: clamp(2rem, 3.6vw, 2.9rem); font-weight: 800; letter-spacing: -1px; line-height: 1.15; color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none }
 .cr-hl { background: var(--surface-2); padding: 0 4px }
@@ -151,7 +150,6 @@
 .rc-media .image-shimmer-effect { position: absolute; inset: 0; width: 100%; height: 100% }
 .rc-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s ease }
 .rc-card:hover .rc-media img { transform: scale(1.07) }
-.rc-media::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: var(--surface-2) }
 
 .rc-tag { position: absolute; top: 14px; left: 14px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; padding: 5px 12px; border-radius: 8px; font-size: .68rem; font-weight: 800; letter-spacing: .3px; color: #FFFFFF; background: var(--surface-2) }
 .rc-tag-blue { background: var(--surface-2) }

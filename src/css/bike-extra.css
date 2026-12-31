@@ -60,7 +60,6 @@
 .bk-slat-1 { transform: translateY(28px) }
 .bk-slat-2 { flex: 1.25; transform: translateY(-14px) }
 .bk-slat-3 { transform: translateY(28px) }
-.bk-slat::after { content: ''; position: absolute; inset: 0; pointer-events: none; background: var(--surface-2) }
 .bk-statbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; padding: 1.25rem 1.75rem; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border) }
 .bk-stat { display: flex; align-items: center; gap: 14px }
 .bk-stat-icon { width: 54px; height: 54px; flex-shrink: 0; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #FFFFFF; background: var(--surface-2) }
