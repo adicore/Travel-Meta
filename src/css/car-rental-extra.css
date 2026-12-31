@@ -9,14 +9,14 @@
 
 /* ---------- KEUNGGULAN SEWA MOBIL: panel dashboard gelap ---------- */
 .cr-perks { position: relative; overflow: hidden; padding: .75rem; border-radius: 8px; background: var(--ink) }
-.cr-perks::before { content: ''; position: absolute; top: -140px; right: -100px; width: 380px; height: 380px; border-radius: 50%; pointer-events: none; background: var(--surface-2) }
+.cr-perks::before { content: ''; position: absolute; top: -140px; right: -100px; width: 380px; height: 380px; border-radius: 50%; pointer-events: none; background: rgba(255,255,255,.06) }
 .cr-perks .row { position: relative; z-index: 1 }
 .cr-perk { height: 100%; padding: 2.25rem 1.75rem; text-align: center; transition: background-color .3s ease; border-radius: 8px }
 .cr-perk:hover { background: rgba(255,255,255,.04) }
 @media (min-width: 768px) { .cr-perks .col-md-4:not(:last-child) .cr-perk { border-radius: 0; border-right: 2px dashed rgba(255,255,255,.18) } }
 @media (max-width: 767.98px) { .cr-perks .col-md-4:not(:last-child) .cr-perk { border-radius: 0; border-bottom: 2px dashed rgba(255,255,255,.18) } }
-.cr-perk-ring { display: inline-flex; width: 86px; height: 86px; padding: 5px; margin-bottom: 1.25rem; border-radius: 50%; background: var(--surface-2) }
-.cr-perk-core { flex: 1; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--accent); color: var(--warn); font-size: 1.9rem }
+.cr-perk-ring { display: inline-flex; width: 86px; height: 86px; padding: 5px; margin-bottom: 1.25rem; border-radius: 50%; background: rgba(255,255,255,.12) }
+.cr-perk-core { flex: 1; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--accent); color: #FFFFFF; font-size: 1.9rem }
 .cr-perk-title { margin: 0 0 .6rem; font-size: 1.15rem; font-weight: 800; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; background: none }
 .cr-perk-text { font-size: .9rem; line-height: 1.7; color: rgba(255,255,255,.7) }
 
@@ -38,10 +38,10 @@
 .cr-stat { padding: 16px 20px; color: #FFFFFF }
 .cr-stat + .cr-stat { border-left: 1px solid rgba(255,255,255,.2) }
 .cr-stat-value { font-size: 1.5rem; font-weight: 800; line-height: 1.1 }
-.cr-stat-value-sm { font-size: 1.2rem; color: var(--warn) }
+.cr-stat-value-sm { font-size: 1.2rem; color: #FFFFFF }
 .cr-stat-label { font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.75); margin: 3px 0 6px }
 .cr-stat-note { font-size: .76rem; font-weight: 700 }
-.cr-stat-green { color: var(--accent) }
+.cr-stat-green { color: var(--accent-soft) }
 .cr-stat-year { display: inline-block; padding: 1px 10px; border-radius: 8px; background: var(--accent); color: #FFFFFF }
 
 /* ---------- ABOUT FEATURES: peta rute dengan checkpoint ---------- */
@@ -151,8 +151,8 @@
 .rc-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .7s ease }
 .rc-card:hover .rc-media img { transform: scale(1.07) }
 
-.rc-tag { position: absolute; top: 14px; left: 14px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; padding: 5px 12px; border-radius: 8px; font-size: .68rem; font-weight: 800; letter-spacing: .3px; color: #FFFFFF; background: var(--surface-2) }
-.rc-tag-blue { background: var(--surface-2) }
+.rc-tag { position: absolute; top: 14px; left: 14px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; padding: 5px 12px; border-radius: 8px; font-size: .68rem; font-weight: 800; letter-spacing: .3px; color: #FFFFFF; background: var(--ink) }
+.rc-tag-blue { background: var(--info) }
 .rc-tag-green { background: var(--ink) }
 .rc-tag-dark { background: var(--accent) }
 
@@ -213,8 +213,8 @@
    CAR RENTAL — CUSTOMER REVIEWS (struktur carousel tetap)
    ============================================================ */
 .cr-reviews { background: var(--ink); border-radius: 8px; margin-left: .75rem; margin-right: .75rem }
-.cr-reviews::before { content: ''; position: absolute; top: -160px; left: -120px; width: 420px; height: 420px; border-radius: 50%; pointer-events: none; background: var(--surface-2) }
-.cr-reviews::after { content: ''; position: absolute; bottom: -180px; right: -120px; width: 420px; height: 420px; border-radius: 50%; pointer-events: none; background: var(--surface-2) }
+.cr-reviews::before { content: ''; position: absolute; top: -160px; left: -120px; width: 420px; height: 420px; border-radius: 50%; pointer-events: none; background: rgba(255,255,255,.06) }
+.cr-reviews::after { content: ''; position: absolute; bottom: -180px; right: -120px; width: 420px; height: 420px; border-radius: 50%; pointer-events: none; background: rgba(255,255,255,.06) }
 .cr-reviews > .container { position: relative; z-index: 2 }
 .cr-rev-kicker { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: var(--warn); background: rgba(249,115,22,.14); border: 1px solid rgba(251,146,60,.4) }
 .cr-rev-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none; letter-spacing: -1px; font-weight: 800 }
@@ -237,7 +237,7 @@
 
 /* Navigasi & titik */
 .cr-reviews .vc-nav { background: var(--surface); color: var(--accent); border: 0 }
-.cr-reviews .vc-nav:hover { background: var(--surface-2); color: #FFFFFF }
+.cr-reviews .vc-nav:hover { background: var(--surface-2); color: var(--accent) }
 .cr-reviews .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: rgba(255,255,255,.3); transition: all .3s ease }
 .cr-reviews .vc-dot.active { width: 26px; background: var(--accent) }
 
@@ -248,7 +248,7 @@
 .cr-news::before, .cr-news::after { content: ''; position: absolute; width: 38px; height: 38px; border-radius: 50%; background: var(--surface); border: 2px dashed var(--border-strong); top: 50%; margin-top: -19px }
 .cr-news::before { left: -21px }
 .cr-news::after { right: -21px }
-.cr-coupon { flex-shrink: 0; width: 112px; height: 112px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FFFFFF; background: var(--surface-2); border: 5px solid var(--border); transform: rotate(-8deg) }
+.cr-coupon { flex-shrink: 0; width: 112px; height: 112px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FFFFFF; background: var(--accent); border: 5px solid var(--accent-soft); transform: rotate(-8deg) }
 .cr-coupon-value { font-size: 2rem; font-weight: 800; line-height: 1 }
 .cr-coupon-off { font-size: .8rem; font-weight: 800; letter-spacing: 2px }
 .cr-news-title { font-size: clamp(1.4rem, 2.6vw, 2rem); font-weight: 800; line-height: 1.25; letter-spacing: -.5px; color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none }
@@ -258,7 +258,7 @@
 .cr-news-input { flex: 1; min-width: 0; padding: .75rem .25rem; border: 0; outline: 0; background: transparent; font-size: .95rem; font-weight: 500; color: var(--accent) }
 .cr-news-input::placeholder { color: var(--ink-3) }
 .cr-news-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 22px; border: 0; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: .9rem; color: #FFFFFF; background: var(--accent); transition: all .3s ease }
-.cr-news-btn:hover { background: var(--accent); transform: translateY(-2px) }
+.cr-news-btn:hover { background: var(--accent-hover); transform: translateY(-2px) }
 .cr-news-note { display: flex; align-items: flex-start; gap: 10px; font-size: .82rem; line-height: 1.5; color: var(--accent) }
 .cr-news-note i { color: var(--accent); font-size: 1.15rem; margin-top: -1px }
 @media (max-width: 575.98px) { .cr-news::before, .cr-news::after { display: none } .cr-news-btn { padding: 0; width: 50px } }

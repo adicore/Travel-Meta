@@ -18,7 +18,7 @@
 .app-lead strong { color: #FFFFFF }
 
 .app-features li { display: flex; align-items: center; gap: 12px; color: rgba(255,255,255,.92); font-size: .95rem; font-weight: 500; margin-bottom: 12px }
-.app-feature-icon { width: 32px; height: 32px; border-radius: 6px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; background: rgba(255,255,255,.14); color: var(--accent); font-size: .95rem }
+.app-feature-icon { width: 32px; height: 32px; border-radius: 6px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; background: rgba(255,255,255,.14); color: var(--accent-soft); font-size: .95rem }
 
 .app-store-btn { border-radius: 6px; transition: transform .3s ease }
 .app-store-btn:hover { transform: translateY(-4px) !important }
@@ -39,7 +39,7 @@
 .app-screen-head strong { font-size: .8rem; line-height: 1.2; display: block }
 .app-screen-avatar { width: 28px; height: 28px; border-radius: 50%; background: var(--surface-2); color: var(--accent); display: inline-flex; align-items: center; justify-content: center; font-size: .85rem }
 .app-screen-search { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 9px 11px; font-size: .64rem; color: var(--ink-3); display: flex; align-items: center; gap: 7px }
-.app-screen-card { border-radius: 8px; padding: 14px; color: #FFFFFF; background: var(--surface-2) }
+.app-screen-card { border-radius: 8px; padding: 14px; color: #FFFFFF; background: var(--accent) }
 .app-screen-tag { display: inline-block; font-size: .56rem; font-weight: 700; padding: 3px 9px; border-radius: 8px; background: rgba(255,255,255,.2); margin-bottom: 8px }
 .app-screen-route { font-size: 1.05rem; font-weight: 800; letter-spacing: .5px; display: flex; align-items: center; gap: 8px }
 .app-screen-price { font-size: .64rem; opacity: .9; margin-top: 4px }
@@ -130,8 +130,8 @@
 .fl-tip-link { display: inline-flex; align-items: center; gap: 8px; font-size: .88rem; font-weight: 700; color: var(--accent) !important; text-decoration: none; padding-bottom: 2px; border-bottom: 2px solid var(--border); transition: all .3s ease }
 .fl-tip-link:hover { color: var(--accent) !important; border-color: var(--accent); gap: 12px; transform: none !important }
 
-.fl-tips-all { display: inline-flex; align-items: center; gap: 8px; padding: 12px 30px; border-radius: 8px; font-weight: 700; font-size: .92rem; color: #FFFFFF !important; text-decoration: none; background: var(--surface-2); transition: all .3s ease }
-.fl-tips-all:hover { color: #FFFFFF !important; transform: translateY(-3px) !important }
+.fl-tips-all { display: inline-flex; align-items: center; gap: 8px; padding: 12px 30px; border-radius: 8px; font-weight: 700; font-size: .92rem; color: var(--accent) !important; text-decoration: none; background: var(--surface); border: 1px solid var(--border); transition: all .3s ease }
+.fl-tips-all:hover { color: #FFFFFF !important; background: var(--accent); border-color: var(--accent); transform: translateY(-3px) !important }
 
 @media (max-width: 575.98px) { .fl-tip-media { height: 250px } .fl-tip-panel { margin: -52px 12px 0 } }
 
@@ -145,7 +145,7 @@
 
 .fl-deals-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1.25rem 2rem; margin-bottom: 2rem }
 .fl-deals-heading { display: flex; align-items: center; gap: 16px; min-width: 0 }
-.fl-deals-icon { width: 56px; height: 56px; border-radius: 8px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #FFFFFF; background: var(--surface-2) }
+.fl-deals-icon { width: 56px; height: 56px; border-radius: 8px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent); background: var(--accent-soft) }
 .fl-deals-title { font-size: clamp(1.3rem, 2.4vw, 1.8rem); font-weight: 800; letter-spacing: -.5px; line-height: 1.2; margin: 0 0 4px; color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none; text-align: left }
 .fl-deals-sub { margin: 0; font-size: .9rem; color: var(--ink-3) }
 
@@ -154,7 +154,8 @@
 .fl-deals-tabs .nav { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 5px; gap: 2px }
 .fl-deals-tabs .nav-link { border-radius: 8px; font-weight: 700; font-size: .85rem; padding: .5rem 1.1rem; color: var(--ink-2); background: transparent; border: 0; transition: all .25s ease }
 .fl-deals-tabs .nav-link:not(.active):hover { background: var(--fl-accent-soft) !important; color: var(--fl-accent-dark) !important }
-.fl-deals-tabs .nav-link.active { background: var(--surface-2) !important; color: #FFFFFF !important }
+.fl-deals-tabs .nav-link.active { background: var(--ink) !important; color: #FFFFFF !important }
+.fl-deals-tabs .nav-link.active i { color: #FFFFFF !important }
 
 /* Tiket */
 .fl-ticket { position: relative; display: flex; min-height: 196px; overflow: hidden; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; transition: transform .35s cubic-bezier(0.165, 0.84, 0.44, 1) }
@@ -217,7 +218,7 @@
 .fl-reviews > .container { position: relative; z-index: 1 }
 .fl-rev-title { color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none; letter-spacing: -1px; font-weight: 800 }
 .fl-rev-sub { color: var(--ink-2) }
-.fl-reviews .bg-primary { background: var(--surface-2) !important }
+.fl-reviews .bg-primary { background: var(--accent) !important }
 .fl-reviews .image-shimmer-effect.rounded-circle { border-color: var(--border) !important }
 
 .fl-reviews .vc-item .card { position: relative; height: 320px !important; background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; transition: transform .35s cubic-bezier(0.165, 0.84, 0.44, 1) }
@@ -225,7 +226,7 @@
 .fl-reviews .vc-item .card::before { content: ''; position: absolute; left: 0; top: 28px; bottom: 28px; width: 4px; border-radius: 0 6px 6px 0; background: var(--surface-2) }
 .fl-reviews .vc-item .text-success { color: var(--warn) !important }
 .fl-reviews .vc-item .card h5 { color: var(--accent); font-weight: 800; -webkit-text-fill-color: var(--accent); background: none }
-.fl-reviews .vc-item .card .btn-light { color: var(--accent) !important; background: var(--surface); border-color: var(--border) !important }
+.fl-reviews .vc-item .card .btn-light { color: var(--accent) !important; background: var(--surface) !important; border: 1px solid var(--border) !important }
 .fl-reviews .vc-item .card .btn-light:hover { background: var(--accent); color: #FFFFFF !important; border-color: var(--accent) !important }
 .fl-reviews .vc-item .card .image-shimmer-effect {  }
 
@@ -255,7 +256,7 @@
 .fl-news-title { font-size: clamp(1.5rem, 2.8vw, 2.2rem); font-weight: 800; line-height: 1.25; letter-spacing: -.6px; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none }
 .fl-news-field { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 20px; border-radius: 8px; background: rgba(255,255,255,.1); border: 1.5px solid rgba(255,255,255,.28); transition: border-color .25s ease, background-color .25s ease }
 .fl-news-field:focus-within { border-color: var(--border-strong); background: rgba(255,255,255,.14) }
-.fl-news-icon { color: var(--accent); font-size: 1.1rem }
+.fl-news-icon { color: var(--accent-soft); font-size: 1.1rem }
 .fl-news-input { flex: 1; min-width: 0; padding: .75rem .25rem; border: 0; outline: 0; background: transparent; font-size: .95rem; font-weight: 500; color: #FFFFFF }
 .fl-news-input::placeholder { color: rgba(255,255,255,.55) }
 .fl-news-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 24px; border: 0; border-radius: 6px; cursor: pointer; font-weight: 700; font-size: .9rem; color: #FFFFFF; background: var(--accent); transition: all .3s ease }
@@ -291,7 +292,7 @@
 .search-card > .card { position: relative; border: 1px solid var(--border) !important }
 .search-card > .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; border-radius: 6px 6px 0 0; pointer-events: none; background: var(--surface-2) }
 #flightSearchTab .text-primary { color: var(--accent) !important }
-#flightSearchTab .nav-pills .nav-link.active { background: var(--surface-2) !important; color: #FFFFFF !important }
+#flightSearchTab .nav-pills .nav-link.active { background: var(--ink) !important; color: #FFFFFF !important }
 #flightSearchTab .search-box-item:hover { border-color: var(--border) }
 #flightSearchTab .search-box-item:focus-within { border-color: var(--accent) !important }
 #flightSearchTab .btn-primary { background: var(--accent) !important; border: 0 !important; color: #FFFFFF !important }
@@ -314,11 +315,13 @@
    ============================================================ */
 .fl-off-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; margin-bottom: 2.5rem }
 .fl-off-heading { display: flex; align-items: center; gap: 16px }
-.fl-off-icon { width: 56px; height: 56px; border-radius: 8px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #FFFFFF; background: var(--surface-2) }
+.fl-off-icon { width: 56px; height: 56px; border-radius: 8px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent); background: var(--accent-soft) }
 .fl-off-title { margin: 0 0 4px; font-size: clamp(1.5rem, 3vw, 2.1rem); font-weight: 800; letter-spacing: -.6px; color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none }
 .fl-off-sub { margin: 0; font-size: .92rem; color: var(--ink-3) }
 .fl-off-all { display: inline-flex; align-items: center; gap: 8px; padding: 10px 24px; border-radius: 8px; font-weight: 700; font-size: .88rem; color: var(--accent) !important; text-decoration: none; background: var(--surface); border: 1.5px solid var(--border); transition: all .3s ease }
+.fl-off-all i { color: var(--accent) !important }
 .fl-off-all:hover { background: var(--accent); border-color: var(--accent); color: #FFFFFF !important; transform: translateY(-2px) !important }
+.fl-off-all:hover i { color: #FFFFFF !important }
 
 .fl-offer { display: flex; flex-direction: column; height: 410px; background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; transition: transform .35s cubic-bezier(0.165, 0.84, 0.44, 1) }
 .fl-offer:hover { transform: translateY(-6px) }
@@ -327,7 +330,7 @@
 .fl-offer:hover .fl-offer-photo img { transform: scale(1.07) }
 .fl-offer-chip { position: absolute; top: 14px; left: 14px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; padding: 6px 13px; border-radius: 8px; font-size: .74rem; font-weight: 700; color: var(--accent); background: rgba(255,255,255,.95) }
 .fl-offer-chip i { color: var(--accent) }
-.fl-offer-badge { position: absolute; right: 14px; bottom: -26px; z-index: 3; width: 84px; height: 84px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FFFFFF; line-height: 1; text-align: center; transform: rotate(-8deg); border: 4px solid var(--border); background: var(--surface-2) }
+.fl-offer-badge { position: absolute; right: 14px; bottom: -26px; z-index: 3; width: 84px; height: 84px; border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; color: #FFFFFF; line-height: 1; text-align: center; transform: rotate(-8deg); border: 4px solid var(--accent-soft); background: var(--accent) }
 .fl-offer-badge b { font-size: 1.45rem; font-weight: 800 }
 .fl-offer-badge small { font-size: .58rem; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; opacity: .95 }
 .fl-offer-body { flex: 1; padding: 1.15rem 6.2rem .5rem 1.25rem; min-height: 0 }
@@ -346,6 +349,6 @@
 .fl-offer-cta:hover i { transform: translateX(3px) }
 
 #offers .vc-nav { background: var(--surface); color: var(--accent); border: 1px solid var(--border) }
-#offers .vc-nav:hover { background: var(--surface-2); color: #FFFFFF; border-color: transparent }
-#offers .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--surface-2); transition: all .3s ease }
-#offers .vc-dot.active { width: 26px; background: var(--surface-2) }
+#offers .vc-nav:hover { background: var(--surface-2); color: var(--accent); border-color: var(--border) }
+#offers .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--border-strong); transition: all .3s ease }
+#offers .vc-dot.active { width: 26px; background: var(--accent) }

@@ -13,14 +13,14 @@
 .tx-hero > .container { z-index: 3 !important }
 .tx-hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 20px; z-index: 2; pointer-events: none }
 .tx-hero-watermark { position: absolute; left: -40px; bottom: 10px; z-index: 1; font-size: 22rem; line-height: 1; color: rgba(255,255,255,.04); pointer-events: none }
-.tx-hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 8px; font-size: .85rem; font-weight: 800; color: var(--accent); background: rgba(22,22,26,0.55) }
+.tx-hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 8px; font-size: .85rem; font-weight: 800; color: #FFFFFF; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.3) }
 .tx-hero-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none; letter-spacing: -1.2px; line-height: 1.1 }
 .tx-hero-accent { background: none; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: currentColor; color: var(--accent) }
 .tx-hero-lead { color: rgba(255,255,255,.86); line-height: 1.7 }
 .tx-hero-points { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center }
 @media (min-width: 992px) { .tx-hero-points { justify-content: flex-start } }
 .tx-hero-points li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: #FFFFFF; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.22) }
-.tx-hero-points i { color: var(--accent) }
+.tx-hero-points i { color: var(--accent-soft) }
 
 /* Kotak pencarian taksi: hanya warna */
 .tx-hero .col-lg-6 > .card { position: relative; border: 1px solid rgba(255,255,255,.4) !important }
@@ -32,8 +32,8 @@
 #taxiSearchForm .search-box-item:focus-within { border-color: var(--accent) !important; background-color: var(--surface) !important }
 #taxiSearchForm .btn-primary { background: var(--accent) !important; border: 0 !important; color: #FFFFFF !important }
 #taxiSearchForm .btn-primary:hover { background: var(--accent) !important }
-#taxiSearchForm > .btn-primary.btn-lg { background: var(--accent) !important; color: var(--accent) !important }
-#taxiSearchForm > .btn-primary.btn-lg:hover { background: var(--accent) !important }
+#taxiSearchForm > .btn-primary.btn-lg { background: var(--accent) !important; color: #FFFFFF !important }
+#taxiSearchForm > .btn-primary.btn-lg:hover { background: var(--accent-hover) !important; color: #FFFFFF !important }
 .flatpickr-day.selected, .flatpickr-day.startRange, .flatpickr-day.endRange, .flatpickr-day.selected:hover { background: var(--accent) !important; border-color: var(--accent) !important; color: #FFFFFF !important }
 .flatpickr-day.today { border-color: var(--accent) !important }
 .flatpickr-day:not(.selected):not(.flatpickr-disabled):hover { background: var(--surface); border-color: var(--border) }
@@ -45,8 +45,8 @@
 .tx-meter { padding: 1.75rem; border-radius: 8px; background: var(--ink); border: 2px solid var(--accent); transition: transform .35s cubic-bezier(0.165, 0.84, 0.44, 1) }
 .tx-meter:hover { transform: translateY(-6px) }
 .tx-meter-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.4rem }
-.tx-meter-icon { width: 54px; height: 54px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent); border: 1.5px solid rgba(163,230,53,.5); background: rgba(163,230,53,.08) }
-.tx-meter-led { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 2.3rem; font-weight: 700; letter-spacing: 4px; color: var(--accent) }
+.tx-meter-icon { width: 54px; height: 54px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent-soft); border: 1.5px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08) }
+.tx-meter-led { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 2.3rem; font-weight: 700; letter-spacing: 4px; color: var(--accent-soft) }
 .tx-meter-title { margin: 0 0 .65rem; font-size: 1.15rem; font-weight: 800; color: #FFFFFF; -webkit-text-fill-color: #FFFFFF; background: none }
 .tx-meter-text { font-size: .9rem; line-height: 1.7; color: rgba(255,255,255,.72) }
 
@@ -65,12 +65,12 @@
 .tx-stat { padding: 16px 20px }
 .tx-stat + .tx-stat { border-left: 1px dashed rgba(255,255,255,.3) }
 .tx-stat-value { font-size: 1.5rem; font-weight: 800; line-height: 1.1; color: #FFFFFF }
-.tx-stat-value-sm { font-size: 1.2rem; color: var(--accent) }
+.tx-stat-value-sm { font-size: 1.2rem; color: var(--accent-soft) }
 .tx-stat-label { margin: 3px 0 6px; font-size: .72rem; font-weight: 600; color: rgba(255,255,255,.7) }
-.tx-stat-source { font-size: .78rem; font-weight: 700; color: var(--accent) }
-.tx-stat-year { display: inline-block; padding: 1px 10px; border-radius: 8px; font-size: .7rem; font-weight: 800; color: var(--accent); background: var(--accent) }
-.tx-btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; border-radius: 6px; font-weight: 800; color: var(--accent) !important; text-decoration: none; background: var(--accent); transition: all .3s ease }
-.tx-btn:hover { color: var(--accent) !important; transform: translateY(-3px) !important }
+.tx-stat-source { font-size: .78rem; font-weight: 700; color: var(--accent-soft) }
+.tx-stat-year { display: inline-block; padding: 1px 10px; border-radius: 8px; font-size: .7rem; font-weight: 800; color: #FFFFFF; background: var(--accent) }
+.tx-btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 32px; border-radius: 6px; font-weight: 800; color: #FFFFFF !important; text-decoration: none; background: var(--accent); transition: all .3s ease }
+.tx-btn:hover { color: #FFFFFF !important; background: var(--accent-hover); transform: translateY(-3px) !important }
 .tx-btn i { transition: transform .3s ease }
 .tx-btn:hover i { transform: translateX(4px) }
 
@@ -92,13 +92,13 @@
 
 /* ---------- DOWNLOAD APP: peta jalan + kartu pesanan ---------- */
 .tx-app { position: relative; overflow: hidden; padding: clamp(1.75rem, 4vw, 3.5rem); border-radius: 8px; color: #FFFFFF; background-color: var(--accent); background: var(--ink); background-size: 44px 44px, 44px 44px, 100% 100% }
-.tx-app::before { content: ''; position: absolute; top: -160px; right: -120px; width: 440px; height: 440px; border-radius: 50%; pointer-events: none; background: var(--surface-2) }
+.tx-app::before { content: ''; position: absolute; top: -160px; right: -120px; width: 440px; height: 440px; border-radius: 50%; pointer-events: none; background: rgba(255,255,255,.06) }
 .tx-app-tag { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 8px; font-size: .82rem; font-weight: 800; color: var(--accent); background: var(--surface-2) }
 .tx-app-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -1px; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none }
 .tx-app-text { max-width: 500px; line-height: 1.75; color: rgba(255,255,255,.82) }
-.tx-app-text strong { color: var(--accent) }
+.tx-app-text strong { color: var(--accent-soft) }
 .tx-app-list li { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: .95rem; font-weight: 600; color: rgba(255,255,255,.92) }
-.tx-app-list i { width: 32px; height: 32px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; color: var(--accent); background: rgba(163,230,53,.12); border: 1px solid rgba(163,230,53,.35) }
+.tx-app-list i { width: 32px; height: 32px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; color: var(--accent-soft); background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25) }
 .tx-store { border-radius: 6px; transition: transform .3s ease }
 .tx-store:hover { transform: translateY(-4px) !important }
 .tx-store img { display: block }
@@ -122,7 +122,7 @@
 .tx-ride-avatar { width: 40px; height: 40px; flex-shrink: 0; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF; background: var(--ink) }
 .tx-ride-driver b { display: block; font-size: .84rem; line-height: 1.15 }
 .tx-ride-driver small { font-size: .68rem; color: var(--ink-3) }
-.tx-ride-eta { margin-left: auto; padding: 4px 11px; border-radius: 8px; font-size: .76rem; font-weight: 800; color: var(--accent); background: var(--accent); white-space: nowrap }
+.tx-ride-eta { margin-left: auto; padding: 4px 11px; border-radius: 8px; font-size: .76rem; font-weight: 800; color: #FFFFFF; background: var(--accent); white-space: nowrap }
 .tx-app-chip { position: absolute; z-index: 3; display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 8px; font-size: .8rem; font-weight: 700; color: var(--accent); background: var(--surface); white-space: nowrap }
 .tx-app-chip-top { top: 18px; left: -6px }
 .tx-app-chip-bottom { bottom: 18px; right: -6px }
@@ -134,15 +134,15 @@
 .tx-news-strip-top { top: 0 }
 .tx-news-strip-bottom { bottom: 0 }
 .tx-news-body { position: relative; z-index: 1; margin: 0; padding: clamp(2.75rem, 5vw, 4rem) clamp(1.5rem, 4vw, 3.25rem) }
-.tx-news-sign { position: absolute; top: 20px; left: clamp(1.5rem, 4vw, 3.25rem); z-index: 3; display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px 8px; border-radius: 0 0 8px 8px; font-size: .8rem; font-weight: 800; letter-spacing: 1px; color: var(--accent); background: var(--accent) }
+.tx-news-sign { position: absolute; top: 20px; left: clamp(1.5rem, 4vw, 3.25rem); z-index: 3; display: inline-flex; align-items: center; gap: 8px; padding: 6px 16px 8px; border-radius: 0 0 8px 8px; font-size: .8rem; font-weight: 800; letter-spacing: 1px; color: #FFFFFF; background: var(--accent) }
 .tx-news-title { font-size: clamp(1.5rem, 2.8vw, 2.2rem); font-weight: 800; line-height: 1.25; letter-spacing: -.6px; padding-top: 1.25rem; color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none }
 .tx-news-field { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 20px; border-radius: 8px; background: var(--surface); border: 2px solid var(--border-strong); transition: transform .25s ease }
 .tx-news-field:focus-within { transform: translate(3px, 3px) }
 .tx-news-icon { color: var(--accent); font-size: 1.1rem }
 .tx-news-input { flex: 1; min-width: 0; padding: .75rem .25rem; border: 0; outline: 0; background: transparent; font-size: .95rem; font-weight: 500; color: var(--accent) }
 .tx-news-input::placeholder { color: var(--ink-3) }
-.tx-news-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 24px; border: 0; border-radius: 6px; cursor: pointer; font-weight: 800; font-size: .9rem; color: var(--accent); background: var(--accent); transition: all .3s ease }
-.tx-news-btn:hover { background: var(--accent); transform: translateY(-2px) }
+.tx-news-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 50px; height: 50px; padding: 0 24px; border: 0; border-radius: 6px; cursor: pointer; font-weight: 800; font-size: .9rem; color: #FFFFFF; background: var(--accent); transition: all .3s ease }
+.tx-news-btn:hover { background: var(--accent-hover); transform: translateY(-2px) }
 .tx-news-btn i { transition: transform .3s ease }
 .tx-news-btn:hover i { transform: translate(3px, -3px) }
 .tx-news-note { display: flex; align-items: flex-start; gap: 10px; margin-top: 1.1rem; font-size: .82rem; line-height: 1.5; color: var(--accent) }
@@ -183,10 +183,10 @@
 .tx-rv-right { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 16px }
 @media (min-width: 992px) { .tx-rv-right { justify-content: flex-end } }
 .tx-rv-meter { display: flex; align-items: center; gap: 18px; padding: 1rem 1.4rem; border-radius: 8px; background: var(--ink); border: 2px solid var(--accent) }
-.tx-rv-led { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: clamp(2.8rem, 5vw, 3.6rem); font-weight: 700; line-height: 1; letter-spacing: 3px; color: var(--accent) }
+.tx-rv-led { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: clamp(2.8rem, 5vw, 3.6rem); font-weight: 700; line-height: 1; letter-spacing: 3px; color: var(--accent-soft) }
 .tx-rv-stars { color: var(--warn); letter-spacing: 3px; font-size: 1rem; margin-bottom: 4px }
 .tx-rv-meter-text { display: flex; align-items: center; gap: 8px; max-width: 230px; font-size: .8rem; font-weight: 600; line-height: 1.4; color: rgba(255,255,255,.85) }
-.tx-rv-meter-text i { color: var(--accent); font-size: 1.1rem }
+.tx-rv-meter-text i { color: var(--accent-soft); font-size: 1.1rem }
 .tx-rv-badges { display: flex; gap: 12px; align-items: center }
 
 /* Kartu gelembung chat */
@@ -197,12 +197,12 @@
 .tx-reviews .vc-item .card > * { position: relative; z-index: 1 }
 .tx-reviews .vc-item .text-success { color: var(--warn) !important }
 .tx-reviews .vc-item .card h5 { color: var(--accent); font-weight: 800; -webkit-text-fill-color: var(--accent); background: none }
-.tx-reviews .vc-item .card .btn-light { color: var(--accent) !important; background: var(--accent); border: 0 !important }
-.tx-reviews .vc-item .card .btn-light:hover { background: var(--accent); color: var(--accent) !important }
+.tx-reviews .vc-item .card .btn-light { color: var(--accent) !important; background: var(--surface-2) !important; border: 0 !important }
+.tx-reviews .vc-item .card .btn-light:hover { background: var(--accent) !important; color: #FFFFFF !important }
 .tx-reviews .vc-item .card .border-top { border-top: 2px dashed var(--border) !important }
 .tx-reviews .vc-item .card .image-shimmer-effect {  }
 
-.tx-reviews .vc-nav { background: var(--accent); color: var(--accent); border: 0 }
+.tx-reviews .vc-nav { background: var(--accent); color: #FFFFFF; border: 0 }
 .tx-reviews .vc-nav:hover { background: var(--surface-2); color: var(--accent) }
 .tx-reviews .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--surface-2); transition: all .3s ease }
 .tx-reviews .vc-dot.active { width: 28px; background: var(--accent) }

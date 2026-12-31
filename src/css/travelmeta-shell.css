@@ -288,11 +288,9 @@ a:hover, a:focus { color: var(--accent) !important; transform: none !important; 
 .modern-footer h5::after { background: var(--accent) !important; width: 24px; height: 2px; }
 .modern-footer .bi { color: inherit; }
 .modern-footer .text-white { color: #FFFFFF !important; }
-.social-btn { width: 36px; height: 36px; background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.2) !important; border-radius: 6px; color: #FFFFFF !important; box-shadow: none !important; }
-.social-btn:hover { background: rgba(255, 255, 255, 0.08) !important; border-color: rgba(255, 255, 255, 0.35) !important; color: #FFFFFF !important; transform: none !important; box-shadow: none !important; }
-.footer-badge-green, .footer-badge-red { width: auto; height: auto; min-height: 64px; border-radius: 8px !important; background: var(--surface) !important; border: 1px solid var(--border) !important; color: var(--ink) !important; box-shadow: none !important; padding: 8px 12px; font-size: 10px; letter-spacing: 0; gap: 2px; }
-.footer-badge-green strong, .footer-badge-red strong { color: var(--ink) !important; }
-.footer-badge-green span, .footer-badge-red span { color: var(--ink-2) !important; }
+.modern-footer .social-btn { width: 36px; height: 36px; background: transparent !important; border: 1px solid rgba(255, 255, 255, 0.2) !important; border-radius: 6px; color: #FFFFFF !important; box-shadow: none !important; }
+.modern-footer .social-btn:hover { background: rgba(255, 255, 255, 0.08) !important; border-color: rgba(255, 255, 255, 0.35) !important; color: #FFFFFF !important; transform: none !important; box-shadow: none !important; }
+.footer-badge-green, .footer-badge-red { box-shadow: none !important; }
 .payment-strip { background: var(--surface) !important; border: 1px solid var(--border) !important; border-radius: 8px !important; box-shadow: none !important; padding: 16px 20px !important; color: var(--ink); }
 .payment-chip { background: var(--surface-2) !important; border: 1px solid var(--border) !important; border-radius: 6px !important; color: var(--ink-2) !important; font-weight: 500; font-size: 12.5px; height: 32px; padding: 0 12px; }
 .payment-chip .bi { color: var(--ink-3) !important; }

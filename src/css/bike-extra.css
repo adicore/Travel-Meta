@@ -14,15 +14,15 @@
 .bk-hero-speed { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: rgba(22,22,26,0.55); -webkit-mask: rgba(22,22,26,0.55); mask: rgba(22,22,26,0.55) }
 .bk-hero > .container { z-index: 3 !important }
 .bk-hero::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 14px; z-index: 2; pointer-events: none; background: rgba(22,22,26,0.55) }
-.bk-hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 8px; font-size: .85rem; font-weight: 700; color: #FFFFFF; background: rgba(217,70,239,.22); border: 1px solid rgba(232,121,249,.55) }
-.bk-hero-badge i { color: var(--accent) }
+.bk-hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 8px; font-size: .85rem; font-weight: 700; color: #FFFFFF; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35) }
+.bk-hero-badge i { color: var(--accent-soft) }
 .bk-hero-title { color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none; letter-spacing: -1.2px; line-height: 1.1 }
 .bk-hero-accent { background: none; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: currentColor; color: var(--accent) }
 .bk-hero-lead { color: rgba(255,255,255,.86); line-height: 1.7 }
 .bk-hero-points { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center }
 @media (min-width: 992px) { .bk-hero-points { justify-content: flex-start } }
 .bk-hero-points li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: .8rem; font-weight: 700; color: #FFFFFF; background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.24) }
-.bk-hero-points i { color: var(--accent) }
+.bk-hero-points i { color: var(--accent-soft) }
 
 .bk-hero .col-lg-6 > .card { position: relative; border: 1px solid rgba(255,255,255,.4) !important }
 .bk-hero .col-lg-6 > .card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 5px; border-radius: 8px 8px 0 0; pointer-events: none; background: rgba(22,22,26,0.55) }
@@ -39,11 +39,11 @@
 .flatpickr-day:not(.selected):not(.flatpickr-disabled):hover { background: var(--surface); border-color: var(--border) }
 
 /* ---------- KEUNGGULAN: kartu sudut terpotong + ikon segi enam ---------- */
-.bk-perk-wrap { filter: ); transition: transform .35s ease }
+.bk-perk-wrap { transition: transform .35s ease }
 .bk-perk-wrap:hover { transform: translateY(-6px) }
 .bk-perk { position: relative; padding: 2.25rem 1.75rem 1.9rem; background: var(--surface-2); clip-path: polygon(0 0, calc(100% - 34px) 0, 100% 34px, 100% 100%, 0 100%) }
-.bk-perk::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--surface-2) }
-.bk-hex { display: inline-flex; align-items: center; justify-content: center; width: 68px; height: 76px; margin-bottom: 1.25rem; font-size: 1.7rem; color: #FFFFFF; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: var(--surface-2) }
+.bk-perk::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 5px; background: var(--accent) }
+.bk-hex { display: inline-flex; align-items: center; justify-content: center; width: 68px; height: 76px; margin-bottom: 1.25rem; font-size: 1.7rem; color: #FFFFFF; clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); background: var(--accent) }
 .bk-perk-title { margin: 0 0 .6rem; font-size: 1.15rem; font-weight: 800; color: var(--accent) }
 .bk-perk-text { font-size: .9rem; line-height: 1.7; color: var(--ink-2) }
 
@@ -62,8 +62,8 @@
 .bk-slat-3 { transform: translateY(28px) }
 .bk-statbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; padding: 1.25rem 1.75rem; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border) }
 .bk-stat { display: flex; align-items: center; gap: 14px }
-.bk-stat-icon { width: 54px; height: 54px; flex-shrink: 0; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: #FFFFFF; background: var(--surface-2) }
-.bk-stat-icon-pink { background: var(--surface-2) }
+.bk-stat-icon { width: 54px; height: 54px; flex-shrink: 0; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.5rem; color: var(--accent); background: var(--accent-soft) }
+.bk-stat-icon-pink { background: var(--accent-soft) }
 .bk-stat-value { font-size: 1.6rem; font-weight: 800; line-height: 1.1; color: var(--accent) }
 .bk-stat-value-sm { font-size: 1.3rem }
 .bk-stat-label { margin-top: 3px; font-size: .78rem; font-weight: 600; color: var(--ink-3) }
@@ -75,7 +75,7 @@
 .bk-btn:hover i { transform: translateX(4px) }
 
 /* ---------- ABOUT FEATURES: panah chevron kecepatan ---------- */
-.bk-chev-row { display: grid; grid-template-columns: repeat(4, 1fr); filter: ) }
+.bk-chev-row { display: grid; grid-template-columns: repeat(4, 1fr) }
 .bk-chev { position: relative; margin-left: -20px; transition: transform .35s ease; clip-path: polygon(0 0, calc(100% - 36px) 0, 100% 50%, calc(100% - 36px) 100%, 0 100%, 36px 50%) }
 .bk-chev-1 { margin-left: 0; clip-path: polygon(0 0, calc(100% - 36px) 0, 100% 50%, calc(100% - 36px) 100%, 0 100%) }
 .bk-chev:hover { transform: translateY(-6px) }
@@ -84,7 +84,7 @@
 .bk-chev-1 .bk-chev-inner { padding-left: 2rem }
 .bk-chev-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.1rem }
 .bk-chev-icon { width: 50px; height: 50px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1.35rem; color: var(--accent); background: var(--surface) }
-.bk-chev-num { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1.9rem; font-weight: 700; color: rgba(46,16,101,.28) }
+.bk-chev-num { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 1.9rem; font-weight: 700; color: var(--ink-3) }
 .bk-chev-title { margin: 0 0 .6rem; font-size: 1.02rem; font-weight: 800; line-height: 1.35; color: var(--accent) }
 .bk-chev-text { font-size: .86rem; line-height: 1.65; color: var(--ink-2) }
 .bk-chev-text strong { color: var(--accent) }
@@ -93,16 +93,16 @@
 .bk-reviews { background: var(--surface) }
 .bk-reviews::before { content: ''; position: absolute; top: -140px; left: -8%; width: 62%; height: 340px; pointer-events: none; transform: skewY(-8deg); background: var(--surface-2) }
 .bk-reviews > .container { position: relative; z-index: 1 }
-.bk-rv-kicker { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: #FFFFFF; background: var(--surface-2) }
+.bk-rv-kicker { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: var(--accent); background: var(--accent-soft) }
 .bk-rv-title { color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none; letter-spacing: -1px; font-weight: 800 }
 .bk-rv-sub { color: var(--ink-2) }
-.bk-reviews .bg-primary { background: var(--surface-2) !important }
+.bk-reviews .bg-primary { background: var(--accent) !important }
 .bk-reviews .image-shimmer-effect.rounded-circle { border-color: var(--border) !important }
 .bk-rv-right { display: flex; flex-wrap: wrap; align-items: center; gap: 18px }
 @media (min-width: 992px) { .bk-rv-right { justify-content: flex-end } }
-.bk-rv-sticker { width: 124px; height: 124px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; color: #FFFFFF; transform: rotate(-8deg); background: var(--surface-2); border: 5px solid var(--border) }
+.bk-rv-sticker { width: 124px; height: 124px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; color: #FFFFFF; transform: rotate(-8deg); background: var(--accent); border: 5px solid var(--accent-soft) }
 .bk-rv-sticker b { font-family: var(--font-sans); font-size: 2.6rem; font-weight: 800; line-height: 1 }
-.bk-rv-sticker span { font-size: .62rem; letter-spacing: 2px; color: var(--accent); margin-top: 4px }
+.bk-rv-sticker span { font-size: .62rem; letter-spacing: 2px; color: var(--accent-soft); margin-top: 4px }
 .bk-rv-sticker-text { display: flex; align-items: center; gap: 8px; max-width: 190px; font-size: .82rem; font-weight: 700; line-height: 1.4; color: var(--accent) }
 .bk-rv-sticker-text i { color: var(--accent); font-size: 1.15rem }
 .bk-rv-badges { display: flex; gap: 12px; align-items: center }
@@ -113,14 +113,14 @@
 .bk-reviews .vc-item .card > * { position: relative; z-index: 1 }
 .bk-reviews .vc-item .text-success { color: var(--warn) !important }
 .bk-reviews .vc-item .card h5 { color: var(--accent); font-weight: 800; -webkit-text-fill-color: var(--accent); background: none }
-.bk-reviews .vc-item .card .btn-light { color: #FFFFFF !important; background: var(--accent); border: 0 !important }
-.bk-reviews .vc-item .card .btn-light:hover { background: var(--accent) }
+.bk-reviews .vc-item .card .btn-light { color: #FFFFFF !important; background: var(--accent) !important; border: 0 !important }
+.bk-reviews .vc-item .card .btn-light:hover { background: var(--accent-hover) !important }
 .bk-reviews .vc-item .card .border-top { border-top: 2px dashed var(--border) !important }
 .bk-reviews .vc-item .card .image-shimmer-effect {  }
-.bk-reviews .vc-nav { background: var(--surface-2); color: #FFFFFF; border: 0 }
-.bk-reviews .vc-nav:hover { background: var(--accent) }
-.bk-reviews .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--surface-2); transition: all .3s ease }
-.bk-reviews .vc-dot.active { width: 28px; background: var(--surface-2) }
+.bk-reviews .vc-nav { background: var(--surface); color: var(--ink-2); border: 1px solid var(--border) }
+.bk-reviews .vc-nav:hover { background: var(--accent); color: #FFFFFF }
+.bk-reviews .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--border-strong); transition: all .3s ease }
+.bk-reviews .vc-dot.active { width: 28px; background: var(--accent) }
 
 /* ---------- DOWNLOAD APP: banner kecepatan + foto miring ---------- */
 .bk-app { position: relative; overflow: hidden; padding: clamp(1.75rem, 4vw, 3.5rem); border-radius: 8px; color: #FFFFFF; background: var(--ink) }
@@ -129,7 +129,7 @@
 .bk-app-text { max-width: 500px; line-height: 1.75; color: rgba(255,255,255,.88) }
 .bk-app-text strong { color: #FFFFFF }
 .bk-app-list li { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: .95rem; font-weight: 600; color: #FFFFFF }
-.bk-app-list i { width: 32px; height: 32px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; color: var(--accent); background: rgba(255,255,255,.14) }
+.bk-app-list i { width: 32px; height: 32px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; color: var(--accent-soft); background: rgba(255,255,255,.14) }
 .bk-store { border-radius: 6px; transition: transform .3s ease }
 .bk-store:hover { transform: translateY(-4px) !important }
 .bk-store img { display: block }
@@ -162,19 +162,21 @@
 .bk-tips-title { margin: 0; font-size: clamp(1.9rem, 3.6vw, 2.7rem); font-weight: 800; letter-spacing: -.8px; color: var(--accent) !important; -webkit-text-fill-color: var(--accent); background: none }
 .bk-tips-title .bk-grad { -webkit-text-fill-color: currentColor }
 .bk-tips-all { display: inline-flex; align-items: center; gap: 8px; padding: 11px 26px; border-radius: 8px; font-weight: 700; font-size: .88rem; color: var(--accent) !important; text-decoration: none; background: var(--surface); border: 1.5px solid var(--border); transition: all .3s ease }
+.bk-tips-all i { color: var(--accent) !important }
 .bk-tips-all:hover { background: var(--accent); border-color: var(--accent); color: #FFFFFF !important; transform: translateY(-2px) !important }
+.bk-tips-all:hover i { color: #FFFFFF !important }
 .bk-tip { height: 100%; overflow: hidden; background: var(--surface); border: 1px solid var(--border); border-radius: 8px; transition: transform .35s cubic-bezier(0.165, 0.84, 0.44, 1) }
 .bk-tip:hover { transform: translateY(-6px) }
 .bk-tip-media { position: relative; height: 250px; clip-path: polygon(0 0, 100% 0, 100% 86%, 0 100%); background: var(--surface-2) }
 .bk-tip-media .image-shimmer-effect { width: 100%; height: 100% }
 .bk-tip-media img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .8s ease }
 .bk-tip:hover .bk-tip-media img { transform: scale(1.07) }
-.bk-tip-chip { position: absolute; top: 16px; left: 16px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 8px; font-size: .76rem; font-weight: 700; color: #FFFFFF; background: var(--surface-2) }
+.bk-tip-chip { position: absolute; top: 16px; left: 16px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 8px; font-size: .76rem; font-weight: 700; color: var(--accent); background: rgba(255,255,255,.94) }
 .bk-tip-body { padding: 0 1.5rem 1.6rem; margin-top: -8px }
 .bk-tip-title { margin: 0 0 .6rem; font-size: 1.1rem; font-weight: 800; line-height: 1.4; color: var(--accent) }
 .bk-tip-text { margin: 0 0 1.1rem; font-size: .88rem; line-height: 1.65; color: var(--ink-3) }
 .bk-tip-link { display: inline-flex; align-items: center; gap: 10px; font-size: .88rem; font-weight: 700; color: var(--accent) !important; text-decoration: none }
-.bk-tip-link span { width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF; background: var(--surface-2); transition: transform .3s ease }
+.bk-tip-link span { width: 34px; height: 34px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF; background: var(--accent); transition: transform .3s ease }
 .bk-tip-link:hover { color: var(--accent) !important; transform: none !important }
 .bk-tip-link:hover span { transform: translateX(5px) }
 
@@ -183,7 +185,7 @@
 .bk-news-left { position: relative; z-index: 2; padding: clamp(2rem, 4vw, 3.5rem); padding-right: 7rem; color: #FFFFFF; background: var(--ink); clip-path: polygon(0 0, 100% 0, 88% 100%, 0 100%) }
 .bk-news-tag { display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 8px; font-size: .8rem; font-weight: 800; letter-spacing: 1px; color: var(--accent); background: var(--surface-2) }
 .bk-news-title { font-size: clamp(1.5rem, 2.8vw, 2.1rem); font-weight: 800; line-height: 1.25; letter-spacing: -.6px; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none }
-.bk-news-right { display: flex; flex-direction: column; justify-content: center; padding: clamp(2rem, 4vw, 3.25rem); padding-left: 2.5rem; color: #FFFFFF }
+.bk-news-right { display: flex; flex-direction: column; justify-content: center; padding: clamp(2rem, 4vw, 3.25rem); padding-left: 2.5rem; color: var(--ink) }
 .bk-news-field { display: flex; align-items: center; gap: 8px; padding: 6px 6px 6px 22px; background: var(--surface); border-radius: 8px; transform: skewX(-10deg) }
 .bk-news-field > i, .bk-news-field > input { transform: skewX(10deg) }
 .bk-news-icon { color: var(--accent); font-size: 1.1rem }
@@ -193,8 +195,8 @@
 .bk-news-btn { display: inline-flex; align-items: center; justify-content: center; min-width: 50px; height: 50px; padding: 0 26px; border: 0; border-radius: 6px; cursor: pointer; font-weight: 800; font-size: .9rem; color: #FFFFFF; background: var(--accent); transition: background .3s ease }
 .bk-news-btn > * { display: inline-block; transform: skewX(10deg) }
 .bk-news-btn > i { margin-left: 8px }
-.bk-news-btn:hover { background: var(--accent) }
-.bk-news-note { display: flex; align-items: flex-start; gap: 10px; margin-top: 1rem; font-size: .82rem; line-height: 1.5; color: rgba(255,255,255,.88) }
+.bk-news-btn:hover { background: var(--accent-hover) }
+.bk-news-note { display: flex; align-items: flex-start; gap: 10px; margin-top: 1rem; font-size: .82rem; line-height: 1.5; color: var(--ink-2) }
 .bk-news-note i { color: var(--accent); font-size: 1.15rem; margin-top: -1px }
 
 @media (max-width: 991.98px) {

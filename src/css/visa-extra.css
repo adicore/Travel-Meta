@@ -19,10 +19,10 @@
 .vs-btn:hover i { transform: translateX(4px) }
 
 /* ---------- HERO ---------- */
-.vs-hero { position: relative; isolation: isolate; overflow: hidden; min-height: 560px; padding: 4.5rem 0 10.5rem; display: flex; align-items: center; background: rgba(22,22,26,0.55) }
+.vs-hero { position: relative; isolation: isolate; overflow: hidden; min-height: 560px; padding: 4.5rem 0 10.5rem; display: flex; align-items: center; background: var(--ink) }
 .vs-hero-guilloche { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: rgba(22,22,26,0.55) }
 .vs-hero-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 8px; font-size: .85rem; font-weight: 800; color: #FFFFFF; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.35) }
-.vs-hero-badge i { color: var(--accent) }
+.vs-hero-badge i { color: var(--accent-soft) }
 .vs-hero-title { font-size: clamp(2.1rem, 4.4vw, 3.3rem); font-weight: 800; letter-spacing: -1.3px; line-height: 1.12; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none }
 .vs-hero-accent { background: none; -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: currentColor; color: var(--accent) }
 .vs-hero-lead { max-width: 560px; color: rgba(255,255,255,.86); font-size: 1.08rem; line-height: 1.75 }
@@ -30,7 +30,7 @@
 .vs-hero-points { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center }
 @media (min-width: 992px) { .vs-hero-points { justify-content: flex-start } }
 .vs-hero-points li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px; font-size: .82rem; font-weight: 700; color: #FFFFFF; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.26) }
-.vs-hero-points i { color: var(--accent) }
+.vs-hero-points i { color: var(--accent-soft) }
 
 .vs-visa-stage { display: flex; justify-content: center }
 .vs-visa { position: relative; width: 380px; max-width: 100%; overflow: hidden; border-radius: 8px; transform: rotate(-4deg); color: var(--accent); background: var(--surface-2); border: 1px solid rgba(255,255,255,.6) }
@@ -105,7 +105,7 @@
 
 /* ---------- ABOUT: buku paspor terbuka ---------- */
 .vs-book { position: relative; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; border-radius: 6px; border: 1px solid var(--border); background: var(--surface) }
-.vs-book::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 70px; margin-left: -35px; z-index: 3; pointer-events: none; background: var(--accent) }
+.vs-book::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 70px; margin-left: -35px; z-index: 3; pointer-events: none; background: var(--border-strong) }
 .vs-page { position: relative; padding: clamp(1.75rem, 4vw, 3.25rem) }
 .vs-page-left { background: var(--surface-2) }
 .vs-page-right { background: var(--surface-2); display: flex; flex-direction: column; align-items: center }
@@ -166,12 +166,12 @@
 .vs-reviews .vc-item .card > * { position: relative; z-index: 1 }
 .vs-reviews .vc-item .text-success { color: var(--accent) !important }
 .vs-reviews .vc-item .card h5 { color: var(--accent); font-weight: 800; -webkit-text-fill-color: var(--accent); background: none }
-.vs-reviews .vc-item .card .btn-light { color: #FFFFFF !important; background: var(--accent); border: 0 !important }
-.vs-reviews .vc-item .card .btn-light:hover { background: var(--accent) }
+.vs-reviews .vc-item .card .btn-light { color: #FFFFFF !important; background: var(--accent) !important; border: 0 !important }
+.vs-reviews .vc-item .card .btn-light:hover { background: var(--accent-hover) !important }
 .vs-reviews .vc-item .card .border-top { border-top: 2px dashed var(--border) !important }
 .vs-reviews .vc-item .card .image-shimmer-effect {  }
-.vs-reviews .vc-nav { background: var(--accent); color: var(--accent); border: 0 }
-.vs-reviews .vc-nav:hover { background: var(--surface-2); color: #FFFFFF }
+.vs-reviews .vc-nav { background: var(--accent); color: #FFFFFF; border: 0 }
+.vs-reviews .vc-nav:hover { background: var(--surface-2); color: var(--accent) }
 .vs-reviews .vc-dot { width: 8px; height: 8px; border-radius: 999px; background: var(--surface-2); transition: all .3s ease }
 .vs-reviews .vc-dot.active { width: 28px; background: var(--accent) }
 
@@ -180,9 +180,9 @@
 .vs-app-tag { display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px; border-radius: 8px; font-size: .82rem; font-weight: 800; color: var(--accent); background: var(--surface-2) }
 .vs-app-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -1px; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none }
 .vs-app-text { max-width: 500px; line-height: 1.75; color: rgba(255,255,255,.86) }
-.vs-app-text strong { color: var(--accent) }
+.vs-app-text strong { color: var(--accent-soft) }
 .vs-app-list li { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; font-size: .95rem; font-weight: 600; color: rgba(255,255,255,.94) }
-.vs-app-list i { width: 32px; height: 32px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; color: var(--accent); background: rgba(255,255,255,.1); border: 1px solid rgba(254,205,211,.4) }
+.vs-app-list i { width: 32px; height: 32px; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; border-radius: 6px; color: var(--accent-soft); background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25) }
 .vs-store { border-radius: 6px; transition: transform .3s ease }
 .vs-store:hover { transform: translateY(-4px) !important }
 .vs-store img { display: block }
@@ -209,7 +209,7 @@
 
 /* ---------- TIPS: panel judul + daftar penanda buku ---------- */
 .vs-tips-panel { position: sticky; top: 110px; overflow: hidden; min-height: 380px; padding: 2.5rem 2rem; border-radius: 8px; color: #FFFFFF; background: var(--ink) }
-.vs-tips-kicker { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 1rem; padding: 6px 14px; border-radius: 8px; font-size: .8rem; font-weight: 700; color: var(--accent); background: rgba(255,255,255,.1); border: 1px solid rgba(254,205,211,.4) }
+.vs-tips-kicker { display: inline-flex; align-items: center; gap: 8px; margin-bottom: 1rem; padding: 6px 14px; border-radius: 8px; font-size: .8rem; font-weight: 700; color: var(--accent-soft); background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.25) }
 .vs-tips-title { margin: 0 0 1.75rem; font-size: clamp(1.9rem, 3vw, 2.5rem); font-weight: 800; letter-spacing: -.8px; line-height: 1.2; color: #FFFFFF !important; -webkit-text-fill-color: #FFFFFF; background: none }
 .vs-tips-all { display: inline-flex; align-items: center; gap: 8px; padding: 11px 24px; border-radius: 8px; font-weight: 800; font-size: .88rem; color: var(--accent) !important; text-decoration: none; background: var(--surface); transition: all .3s ease }
 .vs-tips-all:hover { color: var(--accent) !important; background: var(--surface-2); transform: translateY(-2px) !important }
@@ -229,7 +229,7 @@
 .vs-tip-link:hover { color: var(--accent) !important; transform: none !important }
 .vs-tip-link i { transition: transform .3s ease }
 .vs-tip-link:hover i { transform: translateX(4px) }
-.vs-tip-mark { position: absolute; top: -3px; right: 22px; font-size: 2.1rem; line-height: 1; color: var(--accent); filter: ) }
+.vs-tip-mark { position: absolute; top: -3px; right: 22px; font-size: 2.1rem; line-height: 1; color: var(--accent) }
 
 /* ---------- NEWSLETTER: stiker visa ---------- */
 .vs-news { overflow: hidden; border-radius: 8px; border: 2px solid var(--border); background: var(--surface-2) }
